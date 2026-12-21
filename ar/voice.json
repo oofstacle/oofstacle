@@ -2,30 +2,61 @@
   "death": {
     "death-01": "أوف!",
     "death-02": "ليس مجددًا!",
-    "death-03": "هذا كان تدريبًا فقط."
+    "death-03": "هذا كان تدريبًا فقط.",
+    "death-04": "كنت أقصد ذلك.",
+    "death-05": "آي، كل شيء يؤلمني!",
+    "death-06": "ألم. ألم خالص.",
+    "death-07": "جارٍ استعادة كرامتي…",
+    "death-08": "لم أرَ ذلك قادمًا!"
   },
   "trap-surprise": {
     "trap-surprise-01": "إنه فخ!",
-    "trap-surprise-02": "من وضع هذا هنا؟!"
+    "trap-surprise-02": "من وضع هذا هنا؟!",
+    "trap-surprise-03": "منذ متى؟!",
+    "trap-surprise-04": "يا للوقاحة!",
+    "trap-surprise-05": "لا، هذا ظلم!",
+    "trap-surprise-06": "لا لا لا لا!",
+    "trap-surprise-07": "الأرضية كذبت!"
   },
   "falling": {
     "falling-01": "النجدة!",
-    "falling-02": "الأرض بعيدة جدًا…"
+    "falling-02": "الأرض بعيدة جدًا…",
+    "falling-03": "لماذا يا جاذبية؟!",
+    "falling-04": "لا، ليس الحفرة!",
+    "falling-05": "أخبروا قبعتي أنني أحببتها!",
+    "falling-06": "آآآآآآ—"
   },
   "repeated-deaths": {
     "repeated-deaths-01": "مرة أخرى؟ حقًا؟",
-    "repeated-deaths-02": "لن أستسلم!"
+    "repeated-deaths-02": "لن أستسلم!",
+    "repeated-deaths-03": "هل هذه المرحلة قانونية أصلًا؟",
+    "repeated-deaths-04": "محاولة أخيرة. حسنًا، خمس محاولات.",
+    "repeated-deaths-05": "أنا لا أبكي، أنت من يبكي.",
+    "repeated-deaths-06": "سأتصل بمحاميّ.",
+    "repeated-deaths-07": "حسنًا، خطة جديدة: ألّا أموت."
   },
   "level-complete": {
     "level-complete-01": "فعلتها!",
-    "level-complete-02": "أرأيت؟ كان سهلًا."
+    "level-complete-02": "أرأيت؟ كان سهلًا.",
+    "level-complete-03": "ياهوو! بيب فاز!",
+    "level-complete-04": "حان وقت رقصة النصر!",
+    "level-complete-05": "أسطوري!",
+    "level-complete-06": "سجّلوا هذا في التاريخ!"
   },
   "oof-shift": {
     "oof-shift-01": "ماذا تغيّر الآن؟!",
-    "oof-shift-02": "كل شيء انقلب!"
+    "oof-shift-02": "كل شيء انقلب!",
+    "oof-shift-03": "المرحلة تسخر مني!",
+    "oof-shift-04": "OOF SHIFT؟! مجددًا؟!",
+    "oof-shift-05": "من حرّك الأثاث؟!",
+    "oof-shift-06": "لا يعجبني هذا أبدًا!"
   },
   "difficult-jump": {
     "difficult-jump-01": "يا لها من قفزة!",
-    "difficult-jump-02": "نجوت بأعجوبة!"
+    "difficult-jump-02": "نجوت بأعجوبة!",
+    "difficult-jump-03": "ها! نجحت!",
+    "difficult-jump-04": "ناعمة كالحرير.",
+    "difficult-jump-05": "هبوط بعلامة عشرة من عشرة!",
+    "difficult-jump-06": "مهارة خالصة!"
   }
 }

@@ -2,30 +2,61 @@
   "death": {
     "death-01": "उफ़!",
     "death-02": "अरे यार, फिर से!",
-    "death-03": "ये तो प्रैक्टिस थी।"
+    "death-03": "ये तो प्रैक्टिस थी।",
+    "death-04": "मैंने जानबूझकर किया!",
+    "death-05": "हाय रे मेरी किस्मत!",
+    "death-06": "दर्द। बस दर्द।",
+    "death-07": "मेरी इज़्ज़त लोड हो रही है…",
+    "death-08": "आह, मेरी हड्डियाँ!"
   },
   "trap-surprise": {
     "trap-surprise-01": "ये तो जाल है!",
-    "trap-surprise-02": "किसने रखा ये यहाँ?!"
+    "trap-surprise-02": "किसने रखा ये यहाँ?!",
+    "trap-surprise-03": "ये कब से यहाँ था?!",
+    "trap-surprise-04": "ये क्या बदतमीज़ी है!",
+    "trap-surprise-05": "अरे, हद है यार!",
+    "trap-surprise-06": "ना ना ना ना!",
+    "trap-surprise-07": "फ़र्श झूठा निकला!"
   },
   "falling": {
     "falling-01": "बचाओ!",
-    "falling-02": "नीचे बहुत दूर है…"
+    "falling-02": "नीचे बहुत दूर है…",
+    "falling-03": "गुरुत्वाकर्षण, क्यों?!",
+    "falling-04": "गड्ढा नहीं, प्लीज़!",
+    "falling-05": "टोपी से कहना, मैंने उसे बहुत चाहा!",
+    "falling-06": "आआआआआ—"
   },
   "repeated-deaths": {
     "repeated-deaths-01": "फिर से? सच में?",
-    "repeated-deaths-02": "मैं हार नहीं मानूँगा!"
+    "repeated-deaths-02": "मैं हार नहीं मानूँगा!",
+    "repeated-deaths-03": "ये लेवल कानूनी भी है क्या?",
+    "repeated-deaths-04": "बस एक बार और। अच्छा, पाँच बार और।",
+    "repeated-deaths-05": "मैं रो नहीं रहा, आँख में कचरा गया है।",
+    "repeated-deaths-06": "ठीक है, नया प्लान: मरना नहीं।",
+    "repeated-deaths-07": "स्किल की कमी? कभी नहीं।"
   },
   "level-complete": {
     "level-complete-01": "हो गया!",
-    "level-complete-02": "देखा? आसान था।"
+    "level-complete-02": "देखा? आसान था।",
+    "level-complete-03": "बाएँ हाथ का खेल! …लगभग।",
+    "level-complete-04": "अब तो जीत का डांस बनता है!",
+    "level-complete-05": "पिप ज़िंदाबाद!",
+    "level-complete-06": "कमाल कर दिया!"
   },
   "oof-shift": {
     "oof-shift-01": "अरे, ये क्या बदल गया?!",
-    "oof-shift-02": "सब उल्टा-पुल्टा!"
+    "oof-shift-02": "सब उल्टा-पुल्टा!",
+    "oof-shift-03": "लेवल मुझे ट्रोल कर रहा है!",
+    "oof-shift-04": "OOF SHIFT?! फिर से?!",
+    "oof-shift-05": "फ़र्नीचर किसने खिसकाया?!",
+    "oof-shift-06": "ये मुझे ज़रा भी पसंद नहीं!"
   },
   "difficult-jump": {
     "difficult-jump-01": "वाह, क्या छलांग!",
-    "difficult-jump-02": "बाल-बाल बचे!"
+    "difficult-jump-02": "बाल-बाल बचे!",
+    "difficult-jump-03": "हा! पहुँच गया!",
+    "difficult-jump-04": "मक्खन जैसी लैंडिंग।",
+    "difficult-jump-05": "दस में से दस!",
+    "difficult-jump-06": "क्या सफ़ाई है!"
   }
 }

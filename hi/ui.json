@@ -158,8 +158,8 @@
   "howto.beat.die": "तुम मरोगे। रीस्टार्ट तुरंत होता है।",
   "complete.newBest": "नया बेस्ट!",
   "complete.bestTime": "बेस्ट {time}",
-  "complete.worldCleared": "{world} पूरी!",
-  "complete.nextWorld": "अगली: {world}",
+  "complete.worldCleared": "{world} पार!",
+  "complete.nextWorld": "अगली दुनिया: {world}",
   "complete.comingSoon": "{world}: और लेवल जल्द आ रहे हैं।",
   "complete.lastForNow": "फ़िलहाल बस इतने ही लेवल। और जल्द आ रहे हैं।",
   "complete.firstClear": "पहली बार पूरा!"
