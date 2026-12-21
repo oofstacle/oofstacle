@@ -1,0 +1,31 @@
+{
+  "death": {
+    "death-01": "उफ़!",
+    "death-02": "अरे यार, फिर से!",
+    "death-03": "ये तो प्रैक्टिस थी।"
+  },
+  "trap-surprise": {
+    "trap-surprise-01": "ये तो जाल है!",
+    "trap-surprise-02": "किसने रखा ये यहाँ?!"
+  },
+  "falling": {
+    "falling-01": "बचाओ!",
+    "falling-02": "नीचे बहुत दूर है…"
+  },
+  "repeated-deaths": {
+    "repeated-deaths-01": "फिर से? सच में?",
+    "repeated-deaths-02": "मैं हार नहीं मानूँगा!"
+  },
+  "level-complete": {
+    "level-complete-01": "हो गया!",
+    "level-complete-02": "देखा? आसान था।"
+  },
+  "oof-shift": {
+    "oof-shift-01": "अरे, ये क्या बदल गया?!",
+    "oof-shift-02": "सब उल्टा-पुल्टा!"
+  },
+  "difficult-jump": {
+    "difficult-jump-01": "वाह, क्या छलांग!",
+    "difficult-jump-02": "बाल-बाल बचे!"
+  }
+}

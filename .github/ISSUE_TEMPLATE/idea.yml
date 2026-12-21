@@ -1,0 +1,14 @@
+name: Idea
+description: A funnier line, a better word, or a way to make translating easier.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language (if it is about one language)

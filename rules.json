@@ -1,0 +1,71 @@
+{
+  "$comment": "Length limits (user-perceived characters; the most specific * pattern wins) and words that may stay in Latin letters. Used by check.mjs and by the game. See TRANSLATING.md.",
+  "limits": {
+    "ui": {
+      "default": 80,
+      "keys": {
+        "menu.play": 16,
+        "menu.levelSelect": 16,
+        "menu.settings": 16,
+        "menu.howToPlay": 16,
+        "menu.deathsChip": 10,
+        "menu.version": 16,
+        "menu.quip.*": 60,
+        "common.*": 16,
+        "pause.resume": 20,
+        "pause.restart": 20,
+        "pause.levelSelect": 20,
+        "pause.settings": 20,
+        "pause.mainMenu": 20,
+        "pause.quip.*": 60,
+        "complete.next": 20,
+        "complete.replay": 20,
+        "complete.levelSelect": 20,
+        "complete.deathsLabel": 12,
+        "complete.timeLabel": 12,
+        "complete.newBest": 18,
+        "complete.firstClear": 18,
+        "complete.bestTime": 24,
+        "complete.quip.*": 60,
+        "error.back": 20,
+        "orientation.dismiss": 20,
+        "hud.*": 16,
+        "howto.key.*": 10,
+        "howto.jumpShort": 10,
+        "howto.beat.*": 48,
+        "settings.*": 24,
+        "settings.hint": 60,
+        "levelSelect.title": 24,
+        "checkpoint.reached": 20,
+        "oofshift.warning": 20,
+        "page.*": 24,
+        "death.*": 60,
+        "debug.*": 24,
+        "debug.help": 160
+      }
+    },
+    "levels": {
+      "default": 80,
+      "keys": {
+        "worlds.*.name": 24,
+        "worlds.*.description": 80,
+        "levels.*.title": 40,
+        "levels.*.description": 200,
+        "levels.*.signs.*": 18,
+        "levels.*.shifts.*": 60
+      }
+    },
+    "voice": {
+      "default": 48,
+      "keys": {}
+    }
+  },
+  "keepInLatin": [
+    "OofStacle",
+    "OOF SHIFT",
+    "OOF",
+    "DEBUG",
+    "Shift",
+    "Esc"
+  ]
+}

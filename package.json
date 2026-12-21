@@ -1,0 +1,9 @@
+{
+  "name": "oofstacle-locales",
+  "private": true,
+  "description": "Translations for the OofStacle game: text only, no game code.",
+  "type": "module",
+  "scripts": {
+    "check": "node check.mjs"
+  }
+}

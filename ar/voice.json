@@ -1,0 +1,31 @@
+{
+  "death": {
+    "death-01": "أوف!",
+    "death-02": "ليس مجددًا!",
+    "death-03": "هذا كان تدريبًا فقط."
+  },
+  "trap-surprise": {
+    "trap-surprise-01": "إنه فخ!",
+    "trap-surprise-02": "من وضع هذا هنا؟!"
+  },
+  "falling": {
+    "falling-01": "النجدة!",
+    "falling-02": "الأرض بعيدة جدًا…"
+  },
+  "repeated-deaths": {
+    "repeated-deaths-01": "مرة أخرى؟ حقًا؟",
+    "repeated-deaths-02": "لن أستسلم!"
+  },
+  "level-complete": {
+    "level-complete-01": "فعلتها!",
+    "level-complete-02": "أرأيت؟ كان سهلًا."
+  },
+  "oof-shift": {
+    "oof-shift-01": "ماذا تغيّر الآن؟!",
+    "oof-shift-02": "كل شيء انقلب!"
+  },
+  "difficult-jump": {
+    "difficult-jump-01": "يا لها من قفزة!",
+    "difficult-jump-02": "نجوت بأعجوبة!"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "$comment": "OofStacle language registry: pure data, validated by the game when it loads. See CONTRIBUTING.md \"Add a new language\".",
+  "defaultLanguage": "en",
+  "scripts": {
+    "latin": {
+      "ranges": [
+        [
+          "0041",
+          "005A"
+        ],
+        [
+          "0061",
+          "007A"
+        ],
+        [
+          "00C0",
+          "024F"
+        ]
+      ],
+      "dir": "ltr",
+      "sample": "OofStacle",
+      "fonts": {
+        "display": {
+          "family": "Baloo 2",
+          "weights": [
+            600,
+            800
+          ]
+        },
+        "body": {
+          "family": "Baloo 2",
+          "weights": [
+            600
+          ]
+        }
+      },
+      "metrics": {
+        "padTop": 0.18,
+        "padBottom": 0.12,
+        "lineSpacing": 0.02,
+        "labelDy": 0,
+        "labelDyPx": 1,
+        "statDy": 0,
+        "bubblePad": 0
+      }
+    },
+    "bengali": {
+      "ranges": [
+        [
+          "0980",
+          "09FF"
+        ]
+      ],
+      "dir": "ltr",
+      "sample": "খেলুন",
+      "fonts": {
+        "display": {
+          "family": "Baloo Da 2",
+          "weights": [
+            600,
+            800
+          ]
+        },
+        "body": {
+          "family": "Hind Siliguri",
+          "weights": [
+            500,
+            700
+          ]
+        }
+      },
+      "metrics": {
+        "padTop": 0.18,
+        "padBottom": 0.12,
+        "lineSpacing": 0.12,
+        "labelDy": -0.06,
+        "labelDyPx": 0,
+        "statDy": -0.08,
+        "bubblePad": 2
+      }
+    },
+    "devanagari": {
+      "ranges": [
+        [
+          "0900",
+          "097F"
+        ],
+        [
+          "A8E0",
+          "A8FF"
+        ]
+      ],
+      "dir": "ltr",
+      "sample": "खेलें",
+      "fonts": {
+        "display": {
+          "family": "Baloo 2",
+          "weights": [
+            600,
+            800
+          ]
+        },
+        "body": {
+          "family": "Hind",
+          "weights": [
+            600
+          ]
+        }
+      },
+      "metrics": {
+        "padTop": 0.18,
+        "padBottom": 0.12,
+        "lineSpacing": 0.1,
+        "labelDy": -0.03,
+        "labelDyPx": 1,
+        "statDy": -0.04,
+        "bubblePad": 2
+      }
+    },
+    "arabic": {
+      "ranges": [
+        [
+          "0600",
+          "06FF"
+        ],
+        [
+          "0750",
+          "077F"
+        ],
+        [
+          "08A0",
+          "08FF"
+        ],
+        [
+          "FB50",
+          "FDFF"
+        ],
+        [
+          "FE70",
+          "FEFF"
+        ]
+      ],
+      "dir": "rtl",
+      "sample": "العب",
+      "fonts": {
+        "display": {
+          "family": "Baloo Bhaijaan 2",
+          "weights": [
+            600,
+            800
+          ]
+        },
+        "body": {
+          "family": "Noto Sans Arabic",
+          "weights": [
+            600
+          ]
+        }
+      },
+      "metrics": {
+        "padTop": 0.18,
+        "padBottom": 0.12,
+        "lineSpacing": 0.08,
+        "labelDy": -0.02,
+        "labelDyPx": 1,
+        "statDy": 0,
+        "bubblePad": 2
+      }
+    }
+  },
+  "languages": [
+    {
+      "code": "en",
+      "englishName": "English",
+      "nativeName": "English",
+      "dir": "ltr",
+      "script": "latin",
+      "digits": "0123456789"
+    },
+    {
+      "code": "bn",
+      "englishName": "Bangla",
+      "nativeName": "বাংলা",
+      "dir": "ltr",
+      "script": "bengali",
+      "digits": "০১২৩৪৫৬৭৮৯"
+    },
+    {
+      "code": "hi",
+      "englishName": "Hindi",
+      "nativeName": "हिन्दी",
+      "dir": "ltr",
+      "script": "devanagari",
+      "digits": "0123456789"
+    },
+    {
+      "code": "ar",
+      "englishName": "Arabic",
+      "nativeName": "العربية",
+      "dir": "rtl",
+      "script": "arabic",
+      "digits": "0123456789"
+    }
+  ]
+}

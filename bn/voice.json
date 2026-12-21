@@ -1,0 +1,62 @@
+{
+  "death": {
+    "death-01": "আরে ভাই! আবার মরলাম!",
+    "death-02": "উফ!",
+    "death-03": "এইটা প্র্যাকটিস ছিল, সিরিয়াস না!",
+    "death-04": "ইচ্ছা করেই মরছি, বুঝছো?",
+    "death-05": "আবার?!",
+    "death-06": "কী কপাল আমার!",
+    "death-07": "ব্যথা পাইছি কিন্তু!",
+    "death-08": "কে রাখছে এইটা এখানে?!"
+  },
+  "trap-surprise": {
+    "trap-surprise-01": "এটা তো ফাঁদ!",
+    "trap-surprise-02": "এইটা আবার কী ছিল?!",
+    "trap-surprise-03": "কবে থেকে এইখানে?!",
+    "trap-surprise-04": "চিটিং! পুরাই চিটিং!",
+    "trap-surprise-05": "মেঝেও মিথ্যা বলে!",
+    "trap-surprise-06": "না না না না!",
+    "trap-surprise-07": "এইটা কোনো কথা?!"
+  },
+  "falling": {
+    "falling-01": "বাঁচাও!",
+    "falling-02": "ওরে বাবা!",
+    "falling-03": "আম্মু গো!",
+    "falling-04": "মাগো!",
+    "falling-05": "গেলাম রে!",
+    "falling-06": "নিচে কিছু নাই কেন?!"
+  },
+  "repeated-deaths": {
+    "repeated-deaths-01": "ভাই, আর খেলবো না!",
+    "repeated-deaths-02": "শেষবার… সত্যি শেষবার!",
+    "repeated-deaths-03": "এই লেভেল আমার সাথে শত্রুতা করে!",
+    "repeated-deaths-04": "আমি কাঁদছি না, চোখে ধুলা গেছে।",
+    "repeated-deaths-05": "মাথা ঠান্ডা… মাথা ঠান্ডা…",
+    "repeated-deaths-06": "কেউ দেখে ফেলেনি তো?",
+    "repeated-deaths-07": "আচ্ছা, নতুন প্ল্যান: মরবো না।"
+  },
+  "level-complete": {
+    "level-complete-01": "এইবার পারছি!",
+    "level-complete-02": "ইয়েস! জিতে গেছি!",
+    "level-complete-03": "দেখলা? এইটাই স্কিল!",
+    "level-complete-04": "সোজা ছিল… মোটামুটি!",
+    "level-complete-05": "এখন একটু নাচ হবে!",
+    "level-complete-06": "পিপ জিন্দাবাদ!"
+  },
+  "oof-shift": {
+    "oof-shift-01": "এইটা কী হইলো?!",
+    "oof-shift-02": "সব জায়গা বদলায় গেছে!",
+    "oof-shift-03": "লেভেলটা আমার সাথে মজা নিচ্ছে!",
+    "oof-shift-04": "আবার ওফ শিফট?!",
+    "oof-shift-05": "আমার রাস্তা কই গেল?!",
+    "oof-shift-06": "এইটা তো ঠিক না ভাই!"
+  },
+  "difficult-jump": {
+    "difficult-jump-01": "দেখছো লাফটা?!",
+    "difficult-jump-02": "একদম পারফেক্ট!",
+    "difficult-jump-03": "হা! পার হয়ে গেলাম!",
+    "difficult-jump-04": "মাখনের মতো ল্যান্ডিং!",
+    "difficult-jump-05": "কে আটকাবে আমাকে?",
+    "difficult-jump-06": "দশে দশ!"
+  }
+}

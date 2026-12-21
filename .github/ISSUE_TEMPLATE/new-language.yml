@@ -1,0 +1,33 @@
+name: New language
+description: Ask for OofStacle in a language it does not have yet.
+labels: [new-language]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language (English name, own name and code if you know it)
+      placeholder: e.g. Portuguese (Brazil), Português, pt-BR
+    validations:
+      required: true
+  - type: input
+    id: script
+    attributes:
+      label: Writing system (script)
+      placeholder: e.g. Latin, Cyrillic, Tamil, Arabic
+    validations:
+      required: true
+  - type: dropdown
+    id: help
+    attributes:
+      label: Can you help translate it?
+      options:
+        - Yes, I can translate all of it
+        - Yes, some of it
+        - No, I am only asking
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Right-to-left text, special digits, regional variants, words that are hard to translate.

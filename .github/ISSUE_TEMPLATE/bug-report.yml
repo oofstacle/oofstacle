@@ -1,0 +1,29 @@
+name: Bug report
+description: Something in the game looks broken (text overlapping, wrong letters, missing words).
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: The game code is not in this repository, but the maintainers read these reports. Please do not include personal information.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it?
+      description: Language, screen or level, and what you did just before.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: e.g. Android phone, Chrome
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)

@@ -1,0 +1,33 @@
+name: Translation problem
+description: A string is wrong, unclear, too long, cut off or untranslated.
+labels: [translation]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: e.g. bn (Bangla)
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: File and key (if you know them)
+      placeholder: e.g. bn/ui.json, menu.play
+  - type: textarea
+    id: screen
+    attributes:
+      label: Where in the game do you see it?
+      description: The screen, level or moment. A screenshot helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What it says now
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What it should say (if you have a suggestion)

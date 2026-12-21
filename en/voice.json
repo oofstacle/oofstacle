@@ -1,0 +1,62 @@
+{
+  "death": {
+    "death-01": "Oof.",
+    "death-02": "Ow, my everything!",
+    "death-03": "That counts as practice.",
+    "death-04": "I meant to do that.",
+    "death-05": "Not again!",
+    "death-06": "Pain. Just pain.",
+    "death-07": "Respawning my dignity…",
+    "death-08": "Who put that there?!"
+  },
+  "trap-surprise": {
+    "trap-surprise-01": "That's a trap!",
+    "trap-surprise-02": "Excuse me?!",
+    "trap-surprise-03": "Since when?!",
+    "trap-surprise-04": "Rude!",
+    "trap-surprise-05": "Oh, come ON!",
+    "trap-surprise-06": "Nope nope nope!",
+    "trap-surprise-07": "The floor lied!"
+  },
+  "falling": {
+    "falling-01": "Waaaah!",
+    "falling-02": "Bye-bye!",
+    "falling-03": "Gravity, why?!",
+    "falling-04": "Not the pit!",
+    "falling-05": "Tell my hat I loved it!",
+    "falling-06": "Aaaaaa—"
+  },
+  "repeated-deaths": {
+    "repeated-deaths-01": "I'm not crying, you're crying.",
+    "repeated-deaths-02": "Okay, new plan: don't die.",
+    "repeated-deaths-03": "Is this level even legal?",
+    "repeated-deaths-04": "One more try. Okay, five more.",
+    "repeated-deaths-05": "My ancestors are watching…",
+    "repeated-deaths-06": "I'm calling my lawyer.",
+    "repeated-deaths-07": "Skill issue? Never."
+  },
+  "level-complete": {
+    "level-complete-01": "Nailed it!",
+    "level-complete-02": "Woo-hoo! Pip wins!",
+    "level-complete-03": "Too easy! …Kind of.",
+    "level-complete-04": "Victory dance time!",
+    "level-complete-05": "Did you see that?!",
+    "level-complete-06": "Legendary!"
+  },
+  "oof-shift": {
+    "oof-shift-01": "Wait, what changed?!",
+    "oof-shift-02": "Everything moved!",
+    "oof-shift-03": "The level is trolling me!",
+    "oof-shift-04": "OOF SHIFT?! Again?!",
+    "oof-shift-05": "Who moved the furniture?!",
+    "oof-shift-06": "I don't like this one bit!"
+  },
+  "difficult-jump": {
+    "difficult-jump-01": "Did you see that jump?!",
+    "difficult-jump-02": "Pure skill!",
+    "difficult-jump-03": "Ha! Made it!",
+    "difficult-jump-04": "Smooth like butter.",
+    "difficult-jump-05": "Ten out of ten landing!",
+    "difficult-jump-06": "Too clean!"
+  }
+}
