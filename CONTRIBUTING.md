@@ -13,13 +13,14 @@ to be a programmer. The game code is not in this repository: only its words.
 ## The files and how they look
 
 Each language has a folder named after its language code (`bn` = Bangla,
-`hi` = Hindi, `ar` = Arabic, …) with three files:
+`hi` = Hindi, `ar` = Arabic, …) with three files, plus one optional file:
 
 | File | What it contains | Context |
 | --- | --- | --- |
 | `ui.json` | Menus, buttons, settings, the pause and level-complete screens, death messages, help text | Each key says where it is used: `pause.resume` is the Resume button of the pause screen. |
 | `levels.json` | World names and descriptions, level titles and descriptions, signs inside levels, OOF SHIFT banners, quiz questions, answer labels and facts | Grouped by world id and level id. `signs` and `shifts` are keyed by the sign's or banner's id inside that level; `questions` and `facts` by the quiz's id, `answers` by the answer's id. |
 | `voice.json` | Short exclamations Pip says (in a speech bubble) when something happens | Grouped by moment: `death`, `trap-surprise`, `falling`, `repeated-deaths`, `level-complete`, `oof-shift`, `difficult-jump`. |
+| `roast.json` (optional) | Cheekier lines that tease the player, used instead of `voice.json` when the player switches on Roast mode in Settings | Grouped by moment: `death`, `trap-surprise`, `falling`, `repeated-deaths`, `level-complete`. It has its own tone rules: read [TRANSLATING.md](TRANSLATING.md#roastjson-roast-mode) first. |
 
 [TRANSLATING.md](TRANSLATING.md) lists every group of strings with where it
 appears on screen and how long it may be.
@@ -88,6 +89,7 @@ same work twice and the maintainers can prepare fonts if needed.
    - `ui.json`: copy `en/ui.json` and translate every value. It must have exactly the same keys.
    - `levels.json`: start with `{ "worlds": {}, "levels": {} }` and add translations from `en/levels.json` (any part of it; untranslated parts show in English).
    - `voice.json`: start with `{}` and add lines from `en/voice.json` (same categories and line ids; you may translate freely to sound natural).
+   - `roast.json` is optional. Without it, Roast mode simply uses the normal lines in your language. See [TRANSLATING.md](TRANSLATING.md#roastjson-roast-mode) if you want to write them.
 
 3. Run the checker (or let the pull request run it) until it says "All good".
 
@@ -127,6 +129,10 @@ friend would after watching them fall into the same pit for the tenth time.
   name and the name of a game event); you may transliterate "Pip".
 - **Kind to everyone.** Use gender-neutral wording where your language allows it.
 
+Roast mode (`roast.json`) is the one place that teases harder. It is opt-in
+and has its own, stricter list of what is and is not allowed: see
+[TRANSLATING.md](TRANSLATING.md#roastjson-roast-mode).
+
 ## Rules the checker enforces
 
 The checker (`check.mjs`) runs on every pull request. It reports each problem
@@ -137,6 +143,9 @@ with the file and the key. It checks that:
   three files, and every language folder is listed in it;
 - `ui.json` has exactly the same keys as `en/ui.json`;
 - `levels.json` and `voice.json` only use keys that exist in English;
+- `roast.json`, when a language has it, only uses categories and line ids that
+  exist in `en/roast.json`, and a category you started has every line id that
+  English has in it (a category you left out is fine);
 - `{placeholders}` are exactly the same as in English;
 - no string is empty, and none is longer than its limit (see below);
 - there are no HTML tags, links, line breaks, tabs or invisible

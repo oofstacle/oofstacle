@@ -1,0 +1,37 @@
+{
+  "death": {
+    "roast-death-01": "أحسنت! عدت لنقطة الصفر.",
+    "roast-death-02": "يا سلام، جولة قصيرة جدًا!",
+    "roast-death-03": "مرة ثانية؟ صار هذا روتينك.",
+    "roast-death-04": "أصابعك في إجازة اليوم؟",
+    "roast-death-05": "زر القفز موجود، سمعت به؟",
+    "roast-death-06": "إعادة سريعة، كأنك مستعجل.",
+    "roast-death-07": "حتى الأرض تألمت من أجلك.",
+    "roast-death-08": "أتحداك أن تفوز. هيا، جرّب!"
+  },
+  "falling": {
+    "roast-falling-01": "ماذا كنت تبحث عنه في الأسفل؟",
+    "roast-falling-02": "الطيران ليس من مهاراتك.",
+    "roast-falling-03": "سلّم لي على الحفرة.",
+    "roast-falling-04": "الجاذبية واحد، وأنت صفر."
+  },
+  "trap-surprise": {
+    "roast-trap-surprise-01": "وقعت في الفخ! هاها!",
+    "roast-trap-surprise-02": "تصدّق أي شيء بسهولة؟",
+    "roast-trap-surprise-03": "رأيت الفخ ودست عليه؟ عبقري!",
+    "roast-trap-surprise-04": "ضحكت عليك! كيف الشعور؟"
+  },
+  "repeated-deaths": {
+    "roast-repeated-deaths-01": "خذ استراحة واشرب كوب شاي.",
+    "roast-repeated-deaths-02": "من جديد؟ أسطورة، تقريبًا.",
+    "roast-repeated-deaths-03": "هل تلعب أم تتدرب على البكاء؟",
+    "roast-repeated-deaths-04": "تحاول تحطم رقم الموت؟",
+    "roast-repeated-deaths-05": "نسيت العد. إنجاز!",
+    "roast-repeated-deaths-06": "حتى المرحلة ملت من محاولاتك."
+  },
+  "level-complete": {
+    "roast-level-complete-01": "أخيرًا! كدت أشيخ وأنا أنتظر.",
+    "roast-level-complete-02": "فزت؟ الحظ وقف معك اليوم.",
+    "roast-level-complete-03": "كل هذا الوقت لمرحلة واحدة؟"
+  }
+}

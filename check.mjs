@@ -16,6 +16,11 @@
  *   - ui.json has exactly the keys of en/ui.json; levels.json and voice.json
  *     only use keys that exist in the English files (missing ones are fine:
  *     the game shows English for them);
+ *   - roast.json (Roast mode lines) is optional: a language without it, or
+ *     without one of its categories, uses the normal voice lines. When it is
+ *     there, it uses only the five roast categories and ids that start with
+ *     "roast-" and exist in en/roast.json, and a category that is there must
+ *     have every line id English has in that category;
  *   - every {placeholder} matches English exactly;
  *   - no empty strings, no string longer than its limit (rules.json);
  *   - no HTML tags, links, control characters or invisible direction overrides;
@@ -33,6 +38,10 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 
 /** The files every language folder has. */
 export const LANGUAGE_FILES = ['ui.json', 'levels.json', 'voice.json'];
+/** Roast mode lines: optional per language (see TRANSLATING.md, "roast.json"). */
+export const ROAST_FILE = 'roast.json';
+/** The voice categories that can have Roast mode lines. The others always use voice.json. */
+export const ROAST_CATEGORIES = ['death', 'falling', 'trap-surprise', 'repeated-deaths', 'level-complete'];
 /** Script metric fields of languages.json (all small numbers). */
 export const METRIC_KEYS = ['padTop', 'padBottom', 'lineSpacing', 'labelDy', 'labelDyPx', 'statDy', 'bubblePad'];
 
@@ -382,8 +391,35 @@ function flattenVoice(raw, file, add) {
   return out;
 }
 
-const FLATTEN = { 'ui.json': flattenUi, 'levels.json': flattenLevels, 'voice.json': flattenVoice };
-const KIND = { 'ui.json': 'ui', 'levels.json': 'levels', 'voice.json': 'voice' };
+/** Flat { "<category>.<line id>": value } of a roast.json: roast categories only, ids that start with "roast-". */
+function flattenRoast(raw, file, add) {
+  const out = {};
+  if (!isObj(raw)) {
+    add(file, '', 'must be a JSON object of categories');
+    return out;
+  }
+  for (const [cat, lines] of Object.entries(raw)) {
+    if (isComment(cat)) continue;
+    if (!ROAST_CATEGORIES.includes(cat)) {
+      add(file, cat, `is not a Roast mode category (allowed: ${ROAST_CATEGORIES.join(', ')})`);
+      continue;
+    }
+    if (!isObj(lines)) {
+      add(file, cat, 'must be an object of "line id": "text" pairs');
+      continue;
+    }
+    for (const [id, text] of Object.entries(lines)) {
+      if (isComment(id)) continue;
+      if (!ITEM_ID.test(id) || !id.startsWith('roast-')) add(file, `${cat}.${id}`, 'is not a valid roast line id (roast line ids start with "roast-")');
+      out[`${cat}.${id}`] = text;
+    }
+  }
+  return out;
+}
+
+const FLATTEN = { 'ui.json': flattenUi, 'levels.json': flattenLevels, 'voice.json': flattenVoice, 'roast.json': flattenRoast };
+/** Roast lines share the voice limits: they appear in the same speech bubble. */
+const KIND = { 'ui.json': 'ui', 'levels.json': 'levels', 'voice.json': 'voice', 'roast.json': 'voice' };
 
 /**
  * Checks the locales folder `dir`. Returns every problem found (and per-file
@@ -436,13 +472,13 @@ export function checkLocales({ dir = HERE, language = null } = {}) {
 
   // English (the source) first: every other language is compared against it.
   const english = {};
-  const load = (code, file) => {
+  const load = (code, file, optional = false) => {
     const path = join(dir, code, file);
     const rel = `${code}/${file}`;
     const report = language === null || language === code;
     const addIf = (f, k, m) => report && add(f, k, m);
     if (!existsSync(path)) {
-      addIf(rel, '', `is missing (every language needs ${LANGUAGE_FILES.join(', ')})`);
+      if (!optional) addIf(rel, '', `is missing (every language needs ${LANGUAGE_FILES.join(', ')})`);
       return null;
     }
     const r = readJson(path);
@@ -454,9 +490,11 @@ export function checkLocales({ dir = HERE, language = null } = {}) {
     return { rel, flat: FLATTEN[file](r.value, rel, addIf), raw: r.value, addIf };
   };
 
-  for (const file of LANGUAGE_FILES) {
+  const isOptional = (file) => file === ROAST_FILE;
+  const files = [...LANGUAGE_FILES, ROAST_FILE];
+  for (const file of files) {
     const kind = KIND[file];
-    const en = codes.includes(source) ? load(source, file) : null;
+    const en = codes.includes(source) ? load(source, file, isOptional(file)) : null;
     english[file] = en?.flat ?? {};
     if (en) {
       for (const [k, v] of Object.entries(en.flat)) for (const p of stringProblems(v, { limit: limitFor(rules, kind, k) })) en.addIf(en.rel, k, p);
@@ -469,14 +507,14 @@ export function checkLocales({ dir = HERE, language = null } = {}) {
     if (l.code === source) continue;
     if (language !== null && language !== l.code) continue;
     const script = registry.scripts[l.script];
-    for (const file of LANGUAGE_FILES) {
+    for (const file of files) {
       const kind = KIND[file];
-      const got = load(l.code, file);
+      const got = load(l.code, file, isOptional(file));
       if (!got) continue;
       const ref = english[file];
       for (const [k, v] of Object.entries(got.flat)) {
         if (!(k in ref)) {
-          add(got.rel, k, file === 'ui.json' ? `is not in ${source}/ui.json (check the spelling, or remove it)` : `is not in ${source}/${file} (unknown ${kind === 'levels' ? 'world, level, sign, OOF SHIFT, quiz or answer id' : 'category or line id'})`);
+          add(got.rel, k, file === 'ui.json' ? `is not in ${source}/ui.json (check the spelling, or remove it)` : `is not in ${source}/${file} (unknown ${file === 'levels.json' ? 'world, level, sign, OOF SHIFT, quiz or answer id' : 'category or line id'})`);
           continue;
         }
         const ps = stringProblems(v, { limit: limitFor(rules, kind, k), english: ref[k] });
@@ -487,6 +525,11 @@ export function checkLocales({ dir = HERE, language = null } = {}) {
       }
       const missing = Object.keys(ref).filter((k) => !(k in got.flat));
       if (file === 'ui.json') for (const k of missing) add(got.rel, k, `is missing (English: ${JSON.stringify(ref[k])})`);
+      // Roast: a category may be left out (the normal lines play), but one that is there must be complete.
+      if (file === ROAST_FILE) {
+        const started = new Set(Object.keys(got.flat).map((k) => k.slice(0, k.indexOf('.'))));
+        for (const k of missing) if (started.has(k.slice(0, k.indexOf('.')))) add(got.rel, k, `is missing: this Roast mode category has some lines but not all (English: ${JSON.stringify(ref[k])})`);
+      }
       summary.push({ code: l.code, file, strings: Object.keys(got.flat).length, translated: Object.keys(ref).length - missing.length, total: Object.keys(ref).length });
     }
   }

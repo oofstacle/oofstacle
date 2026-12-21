@@ -1,0 +1,37 @@
+{
+  "death": {
+    "roast-death-01": "Skill issue.",
+    "roast-death-02": "Bold move. Wrong, but bold.",
+    "roast-death-03": "The level says thanks.",
+    "roast-death-04": "Are your thumbs on holiday?",
+    "roast-death-05": "You do know there's a jump button?",
+    "roast-death-06": "Beautiful. Do it again.",
+    "roast-death-07": "Even the floor felt that.",
+    "roast-death-08": "I dare you to win. Go on."
+  },
+  "falling": {
+    "roast-falling-01": "Looking for something down there?",
+    "roast-falling-02": "Flying is not a feature.",
+    "roast-falling-03": "Say hi to the pit for me.",
+    "roast-falling-04": "Gravity: 1. You: 0."
+  },
+  "trap-surprise": {
+    "roast-trap-surprise-01": "Gotcha!",
+    "roast-trap-surprise-02": "You trust too easily.",
+    "roast-trap-surprise-03": "You saw a trap and stepped on it.",
+    "roast-trap-surprise-04": "Fooled you. How does it feel?"
+  },
+  "repeated-deaths": {
+    "roast-repeated-deaths-01": "Take a break. Have some tea.",
+    "roast-repeated-deaths-02": "Again? You're a legend, sort of.",
+    "roast-repeated-deaths-03": "Is this a game or crying practice?",
+    "roast-repeated-deaths-04": "Going for the death record?",
+    "roast-repeated-deaths-05": "I've lost count. Well done.",
+    "roast-repeated-deaths-06": "Even the level is tired of you."
+  },
+  "level-complete": {
+    "roast-level-complete-01": "Finally! I was getting old.",
+    "roast-level-complete-02": "You did it. Luck counts too.",
+    "roast-level-complete-03": "That took you how long?"
+  }
+}

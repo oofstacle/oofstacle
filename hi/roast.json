@@ -1,0 +1,37 @@
+{
+  "death": {
+    "roast-death-01": "स्किल इश्यू है भाई।",
+    "roast-death-02": "वाह! क्या शान से मरा तू!",
+    "roast-death-03": "फिर वही नतीजा, तू फिर ढेर।",
+    "roast-death-04": "उँगलियाँ छुट्टी पर हैं क्या?",
+    "roast-death-05": "जंप बटन भी होता है, पता है ना?",
+    "roast-death-06": "चल, एक बार और बेइज़्ज़ती करवा।",
+    "roast-death-07": "आँखें खोल के खेल, भाई।",
+    "roast-death-08": "तुझसे ना हो पाएगा।"
+  },
+  "falling": {
+    "roast-falling-01": "नीचे क्या ढूँढने गया था?",
+    "roast-falling-02": "उड़ना आता नहीं, फिर भी कूद गया?",
+    "roast-falling-03": "गड्ढे को मेरा सलाम कहना।",
+    "roast-falling-04": "ग्रैविटी एक, तू ज़ीरो।"
+  },
+  "trap-surprise": {
+    "roast-trap-surprise-01": "पकड़ा गया! हा हा!",
+    "roast-trap-surprise-02": "इतनी जल्दी भरोसा कर लेता है?",
+    "roast-trap-surprise-03": "जाल दिखा और तूने पैर रख दिया।",
+    "roast-trap-surprise-04": "उल्लू बना दिया! कैसा लगा?"
+  },
+  "repeated-deaths": {
+    "roast-repeated-deaths-01": "ब्रेक ले ले, चाय पी ले।",
+    "roast-repeated-deaths-02": "फिर से? तू तो लेजेंड है यार!",
+    "roast-repeated-deaths-03": "खेल रहा है या रोने की प्रैक्टिस?",
+    "roast-repeated-deaths-04": "मरने का रिकॉर्ड बनाएगा क्या?",
+    "roast-repeated-deaths-05": "मैं तो गिनती भूल गया। शाबाश।",
+    "roast-repeated-deaths-06": "अब तो लेवल भी तुझसे थक गया।"
+  },
+  "level-complete": {
+    "roast-level-complete-01": "आख़िरकार! मैं तो बूढ़ा हो गया।",
+    "roast-level-complete-02": "हो गया? चल, किस्मत अच्छी थी।",
+    "roast-level-complete-03": "इतना टाइम लगता है इसमें?"
+  }
+}

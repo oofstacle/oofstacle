@@ -43,7 +43,8 @@ en/                English, the source language
   ui.json          menus, buttons, messages
   levels.json      world names, level titles and descriptions, signs, OOF SHIFT banners, quizzes (generated, see below)
   voice.json       what Pip says (shown in a speech bubble)
-bn/  hi/  ar/      Bangla, Hindi, Arabic: the same three files
+  roast.json       cheekier lines for Roast mode, an opt-in setting (optional)
+bn/  hi/  ar/      Bangla, Hindi, Arabic: the same files
 ```
 
 ## How the game uses these files

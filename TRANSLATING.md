@@ -70,6 +70,60 @@ of the English line ids is fine; each category should have at least two lines.
 | `oof-shift` | An OOF SHIFT just changed the level. | 48 |
 | `difficult-jump` | Landing a hard jump. | 48 |
 
+## roast.json (Roast mode)
+
+Roast mode is a switch in Settings, off by default. When a player turns it on,
+the lines in a speech bubble after a death, a fall, a sprung trap, a run of
+deaths or a finished level come from `roast.json` instead of `voice.json`.
+They are cheekier: instead of Pip complaining about his own luck, the bubble
+teases the player at the controls. Think of a friend on the sofa next to you,
+laughing every time you fall into the same pit.
+
+```json
+{
+  "death": { "roast-death-01": "…", "roast-death-02": "…" },
+  "falling": { "roast-falling-01": "…" }
+}
+```
+
+- **Write it in roast style, do not translate it.** Use the teasing a
+  teenager in your language would really say to a friend: street words,
+  double meanings, local memes and sayings. A line that sounds made for your
+  language beats a faithful copy of the English one. The ids only line the
+  languages up; the lines do not need to mean the same thing.
+- **Categories:** `death`, `falling`, `trap-surprise`, `repeated-deaths` and
+  `level-complete` only. `oof-shift` and `difficult-jump` always use
+  `voice.json`.
+- **Ids** come from `en/roast.json` and start with `roast-`. A category you
+  start must have every id English has in it (the checker reports the missing
+  ones). You may leave a whole category out, or leave out the whole file: the
+  game then uses the normal `voice.json` lines for it, so nothing breaks.
+- **Limit:** 48 characters per line, the same speech bubble as `voice.json`.
+
+### Tone rules for Roast mode (these are strict)
+
+- Tease the attempt, never the person. Street-style teasing and double
+  meanings are fine.
+- No real swear words, and no swear words hidden with stars, dots or
+  misspellings either.
+- Nothing sexual, even as a double meaning.
+- No insults about family, religion, body, region or disability, and no
+  slurs.
+- No em dashes.
+- Informal address is allowed here, and only here. See the per-language notes
+  below for which form.
+
+| Category | When it shows | Limit |
+| --- | --- | --- |
+| `death` | Right after dying. | 48 |
+| `trap-surprise` | A trap springs out of nowhere. | 48 |
+| `falling` | Falling into a pit. | 48 |
+| `repeated-deaths` | Dying again and again (five or more in a row). | 48 |
+| `level-complete` | Reaching the exit. | 48 |
+
+The Hindi and Arabic roast lines are first drafts. They are waiting for a
+native speaker: if you speak one of them, please improve them.
+
 ## ui.json
 
 Every key of `en/ui.json` must be translated (same keys, same `{placeholders}`).
@@ -86,7 +140,7 @@ Every key of `en/ui.json` must be translated (same keys, same `{placeholders}`).
 | `menu.quip.*` | Rotating one-line jokes at the bottom of the main menu (`{count}` = total deaths). | 60 |
 | `common.*` | Small shared words: On / Off switches, Back, Loading…. | 16 |
 | `levelSelect.*` | The level select screen: title, locked hints, empty-world message, progress. | 24 for the title, 80 otherwise |
-| `settings.*` | Settings screen row labels and buttons (`settings.hint` is the one-line note at the bottom). | 24 (hint: 60) |
+| `settings.*` | Settings screen row labels and buttons (`settings.hint` is the one-line note at the bottom). `settings.roast` is the label of the Roast mode switch (see roast.json above). | 24 (hint: 60) |
 | `howto.*` | The How to Play screen: section titles, key names on keycaps (`howto.key.*`, 10), the short labels on the touch diagram (`howto.jumpShort`, 10), and four one-line rules (`howto.beat.*`, 48). | 80 unless noted |
 | `hud.*` | The in-game bar: `hud.levelTag` is "world-level" (like "1-3"); `hud.touch*` are the names of the on-screen touch buttons. | 16 |
 | `pause.resume`, `pause.restart`, `pause.levelSelect`, `pause.settings`, `pause.mainMenu` | Pause screen buttons. | 20 |
@@ -112,7 +166,17 @@ Every key of `en/ui.json` must be translated (same keys, same `{placeholders}`).
   sign-in page, level text, death messages): never আপনি or তুই. Think of a
   friend teasing a friend. Respectful third person for characters such as the
   quiz host ("প্রফেসর টুকু প্রশ্ন করবেন") is fine, and Pip's own first-person
-  lines ("আবার মরলাম!") are not affected.
+  lines ("আবার মরলাম!") are not affected. The one exception is `roast.json`:
+  Roast mode lines address the player as **তুই** ("তোরে চ্যালেঞ্জ দিলাম"). The
+  Roast mode label in `ui.json` still uses তুমি.
+- **Hindi (`hi`):** jokes and game text talk to the player with **तुम**;
+  buttons and the sign-in page use the polite form (करें, आप). The one
+  exception is `roast.json`: Roast mode lines may use **तू** ("तुझसे ना हो
+  पाएगा"). Never तू anywhere else.
+- **Arabic (`ar`):** Modern Standard Arabic that reads casual. The game
+  addresses the player in the masculine singular ("اضغط", "متأكد؟"), and
+  `roast.json` follows the same form. Write numbers as words in voice and
+  roast lines, as the existing lines do.
 
 ## Tips
 
