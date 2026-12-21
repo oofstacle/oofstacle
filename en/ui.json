@@ -197,5 +197,9 @@
   "account.deleting": "Deleting…",
   "account.deleteFailed": "Couldn't delete the account. Please try again later.",
   "account.deleted": "Your account was deleted. Progress on this device stays.",
-  "account.privacy": "Privacy"
+  "account.privacy": "Privacy",
+  "analytics.title": "Analytics",
+  "analytics.ask": "Can we use Google Analytics cookies to see how the game is played?",
+  "analytics.allow": "Allow",
+  "analytics.deny": "No thanks"
 }

@@ -197,5 +197,9 @@
   "account.deleting": "মুছে ফেলা হচ্ছে…",
   "account.deleteFailed": "অ্যাকাউন্ট মোছা গেল না। পরে আবার চেষ্টা করো।",
   "account.deleted": "তোমার অ্যাকাউন্ট মুছে ফেলা হয়েছে। এই ডিভাইসের অগ্রগতি থেকে গেছে।",
-  "account.privacy": "গোপনীয়তা"
+  "account.privacy": "গোপনীয়তা",
+  "analytics.title": "অ্যানালিটিক্স",
+  "analytics.ask": "গেমটা কীভাবে খেলা হয় তা দেখতে আমরা কি Google Analytics-এর কুকি ব্যবহার করতে পারি?",
+  "analytics.allow": "অনুমতি দাও",
+  "analytics.deny": "না, থাক"
 }

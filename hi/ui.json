@@ -197,5 +197,9 @@
   "account.deleting": "मिटाया जा रहा है…",
   "account.deleteFailed": "खाता नहीं मिट पाया। बाद में फिर कोशिश करें।",
   "account.deleted": "आपका खाता मिटा दिया गया। इस डिवाइस की प्रगति बनी रहेगी।",
-  "account.privacy": "गोपनीयता"
+  "account.privacy": "गोपनीयता",
+  "analytics.title": "एनालिटिक्स",
+  "analytics.ask": "गेम कैसे खेला जाता है, यह देखने के लिए क्या हम Google Analytics की कुकी इस्तेमाल करें?",
+  "analytics.allow": "अनुमति दें",
+  "analytics.deny": "नहीं, रहने दें"
 }

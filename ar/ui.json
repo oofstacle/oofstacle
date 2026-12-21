@@ -197,5 +197,9 @@
   "account.deleting": "جارٍ الحذف…",
   "account.deleteFailed": "تعذّر حذف الحساب. حاول مجددًا لاحقًا.",
   "account.deleted": "حُذف حسابك. يبقى التقدّم على هذا الجهاز.",
-  "account.privacy": "الخصوصية"
+  "account.privacy": "الخصوصية",
+  "analytics.title": "التحليلات",
+  "analytics.ask": "هل تسمح باستخدام ملفات تعريف الارتباط من Google Analytics لنعرف كيف تُلعب اللعبة؟",
+  "analytics.allow": "أسمح",
+  "analytics.deny": "لا، شكرًا"
 }

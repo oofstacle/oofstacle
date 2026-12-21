@@ -52,6 +52,9 @@
         "account.back": 24,
         "account.lastSynced": 40,
         "account.neverSynced": 40,
+        "analytics.title": 24,
+        "analytics.allow": 20,
+        "analytics.deny": 20,
         "death.*": 60,
         "debug.*": 24,
         "debug.help": 160
