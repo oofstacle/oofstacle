@@ -94,6 +94,7 @@ Every key of `en/ui.json` must be translated (same keys, same `{placeholders}`).
 | `complete.next`, `complete.replay`, `complete.levelSelect` | Level-complete buttons. | 20 |
 | `complete.deathsLabel`, `complete.timeLabel` | Tiny labels under the big numbers. | 12 |
 | `complete.newBest`, `complete.firstClear`, `complete.bestTime` | Badges next to the time. | 18 / 18 / 24 |
+| `complete.assisted` | One quiet line under the time, in place of the best time, after a run in which the player paid a booth for help (a bought checkpoint). It says the run counts but its time was not saved as a record. About 200 points wide, one line. | 36 |
 | `complete.quip.*` | One line about how many deaths it took (`{count}`). | 60 |
 | `complete.worldCleared`, `complete.nextWorld`, `complete.comingSoon`, `complete.lastForNow` | The band at the bottom after the last level of a world (`{world}` = a world name). | 80 |
 | `checkpoint.reached`, `oofshift.warning` | Short pop-up words in the level. Keep "OOF SHIFT!" as it is. | 20 |

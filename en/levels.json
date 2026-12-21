@@ -16,6 +16,10 @@
     "world-4": {
       "name": "Professor Tuku",
       "description": "A street quiz: physics laws, answer doors, no partial credit."
+    },
+    "world-6": {
+      "name": "Mr. Feast",
+      "description": "A game show with silly tasks and shiny coins. Terms apply."
     }
   },
   "levels": {
@@ -353,6 +357,18 @@
         "q-drop": "Free fall ignores mass: same height, same landing time.",
         "q-boat": "You push the boat back, so the boat pushes you forward.",
         "q-belt": "2 m/s forward minus 2 m/s back: you are jogging on the spot."
+      }
+    },
+    "world-6-level-01": {
+      "title": "Free Money (Terms Apply)",
+      "description": "Mr. Feast is giving away coins! Carry them to the exit to keep them. Die and you drop the ones you grabbed since the last flag. Booths sell help. You never need to buy any.",
+      "signs": {
+        "free-money": "Free money!",
+        "net-sign": "Safety net ↑",
+        "free-flag-sign": "Free flag!"
+      },
+      "shifts": {
+        "show-open": "OOF SHIFT! Mr. Feast says: grab the coins!"
       }
     }
   }

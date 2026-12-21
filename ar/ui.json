@@ -164,6 +164,7 @@
   "complete.comingSoon": "{world}: مراحل جديدة قريبًا.",
   "complete.lastForNow": "هذه كل المراحل حاليًا. المزيد قريبًا.",
   "complete.firstClear": "أول إنجاز!",
+  "complete.assisted": "استعنت بمساعدة، فلم يُحتسب الوقت",
   "account.login": "تسجيل الدخول",
   "account.title": "احتفظ بتقدّمك",
   "account.optional": "تسجيل الدخول اختياري، واللعبة تعمل بالكامل من دونه.",

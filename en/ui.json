@@ -164,6 +164,7 @@
   "complete.comingSoon": "{world}: more levels coming soon.",
   "complete.lastForNow": "That's every level, for now. More coming soon.",
   "complete.firstClear": "First clear!",
+  "complete.assisted": "Helped run: time not saved",
   "account.login": "Login",
   "account.title": "Keep your progress",
   "account.optional": "Signing in is optional. The game works fully without it.",

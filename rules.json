@@ -26,6 +26,7 @@
         "complete.newBest": 18,
         "complete.firstClear": 18,
         "complete.bestTime": 24,
+        "complete.assisted": 36,
         "complete.quip.*": 60,
         "error.back": 20,
         "orientation.dismiss": 20,
