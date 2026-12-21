@@ -124,7 +124,7 @@
       },
       "shifts": {
         "punish-hammer": "OOF SHIFT! Gravity Fizz: you and the floor fall together.",
-        "exit-drop": "OOF SHIFT! Class dismissed. The exit dropped out."
+        "exit-drop": "OOF SHIFT! Gravity Fizz: the exit took the fast way down."
       },
       "questions": {
         "q-freefall": "No air. A hammer and a feather drop together. Which lands first?"
@@ -135,6 +135,224 @@
       },
       "facts": {
         "q-freefall": "No air, no drag: everything falls at the same rate."
+      }
+    },
+    "world-4-level-02": {
+      "title": "Slippery Slope",
+      "description": "Professor Tuku iced the street. Anything that starts sliding here has no plans to stop. That includes pucks. That includes you.",
+      "signs": {
+        "wet-floor": "Wet floor",
+        "puck-crossing": "Puck crossing"
+      },
+      "shifts": {
+        "punish-stops": "OOF SHIFT! Inertia Ice: no friction, no stopping.",
+        "exit-slide": "OOF SHIFT! Inertia Ice: the exit forgot to stop."
+      },
+      "questions": {
+        "q-inertia": "A puck slides on ice with no friction and no push. What does it do?"
+      },
+      "answers": {
+        "a-stops": "Stops soon",
+        "a-keeps": "Keeps going"
+      },
+      "facts": {
+        "q-inertia": "No net force, no change: same speed, same direction."
+      }
+    },
+    "world-4-level-03": {
+      "title": "The Wall Pushes Back",
+      "description": "Professor Tuku wants you to push a wall. Around here the walls have read Newton: they push back just as hard. Some of them push first.",
+      "signs": {
+        "do-not-push": "Do not push",
+        "exit-this-way": "Exit →"
+      },
+      "shifts": {
+        "punish-0n": "OOF SHIFT! Reaction Cola: push a wall, it pushes back."
+      },
+      "questions": {
+        "q-wall": "You push a wall with 10 N. How hard does the wall push you?"
+      },
+      "answers": {
+        "a-10n": "10 N",
+        "a-0n": "0 N"
+      },
+      "facts": {
+        "q-wall": "Every push gets an equal push back, the opposite way."
+      }
+    },
+    "world-4-level-04": {
+      "title": "Moon Diet",
+      "description": "Professor Tuku turned this street's gravity down to half. You weigh half as much and jump twice as high. You are exactly as much Pip as before. Mind the ceilings.",
+      "signs": {
+        "low-gravity": "Low gravity",
+        "mind-head": "Mind your head"
+      },
+      "shifts": {
+        "punish-smaller": "OOF SHIFT! Weightless Pop: weight flips, mass stays put.",
+        "exit-float": "OOF SHIFT! Weightless Pop: the exit floats. Go fetch it."
+      },
+      "questions": {
+        "q-mass": "You fly to the Moon. What happens to your mass?"
+      },
+      "answers": {
+        "a-smaller": "Gets smaller",
+        "a-same": "Stays the same"
+      },
+      "facts": {
+        "q-mass": "Mass stays the same anywhere. Only your weight changes."
+      }
+    },
+    "world-4-level-05": {
+      "title": "Table Manners",
+      "description": "Professor Tuku has set the table: three floors, three doors, one question. Mind the flying peas, and take small bites.",
+      "signs": {
+        "mind-peas": "Mind the peas",
+        "small-bites": "Small bites only",
+        "three-floors": "3 floors, 3 doors",
+        "last-pea": "Last pea, promise"
+      },
+      "shifts": {
+        "punish-table": "OOF SHIFT! Sideways Soda: sideways speed never slows a fall."
+      },
+      "questions": {
+        "q-table": "One ball is dropped, one rolls off the same table. No air. Which lands first?"
+      },
+      "answers": {
+        "a-dropped": "Dropped",
+        "a-rolled": "Rolled",
+        "a-same": "Same time"
+      },
+      "facts": {
+        "q-table": "Sideways speed changes where it lands, not when."
+      }
+    },
+    "world-4-level-06": {
+      "title": "What Goes Up",
+      "description": "Professor Tuku is asking about bouncing balls, and the street is full of springs. A spring never asks permission. Watch where you land.",
+      "signs": {
+        "hop-in": "Hop in",
+        "mind-step": "Mind the step",
+        "trust-spring": "Trust the spring",
+        "going-up": "Going up?"
+      },
+      "shifts": {
+        "punish-yes": "OOF SHIFT! Bounce Brew: extra energy in, extra height out.",
+        "exit-down": "OOF SHIFT! What goes up must come down. Even exits."
+      },
+      "questions": {
+        "q-bounce": "A ball is dropped, not thrown, from 1 m. Can it bounce higher than 1 m?"
+      },
+      "answers": {
+        "a-yes": "Yes",
+        "a-no": "No"
+      },
+      "facts": {
+        "q-bounce": "Every bounce loses energy, so it never beats the drop."
+      }
+    },
+    "world-4-level-07": {
+      "title": "Spin Cycle",
+      "description": "A stone on a string, and Professor Tuku wants to know where it goes when the string snaps. Stand back from anything that spins. Or might.",
+      "signs": {
+        "do-not-disturb": "Do not disturb",
+        "count-swings": "Count the swings",
+        "mind-gaps": "Mind the gaps"
+      },
+      "shifts": {
+        "punish-out": "OOF SHIFT! Tangent Tonic: not outward. Straight on.",
+        "punish-circle": "OOF SHIFT! Tangent Tonic: no string, no circle. Straight on."
+      },
+      "questions": {
+        "q-string": "You whirl a stone on a string. The string snaps. Where does the stone go?"
+      },
+      "answers": {
+        "a-out": "Straight outward",
+        "a-circle": "Keeps circling",
+        "a-ahead": "Straight ahead"
+      },
+      "facts": {
+        "q-string": "No string, no pull: it flies off along the tangent."
+      }
+    },
+    "world-4-level-08": {
+      "title": "Shocking Behaviour",
+      "description": "Professor Tuku brought a question and a lot of loose wiring. One door conducts you onward. The other two conduct something else.",
+      "signs": {
+        "mind-sparks": "Mind the sparks",
+        "bonus-flag-sign": "Bonus flag →",
+        "three-doors": "3 doors, 1 brain",
+        "exit-earthed": "Exit (earthed)"
+      },
+      "shifts": {
+        "punish-rubber": "OOF SHIFT! Current Crush: rubber insulates. The floor won't.",
+        "punish-wood": "OOF SHIFT! Current Crush: dry wood insulates. You conduct."
+      },
+      "questions": {
+        "q-current": "Which lets electric current pass easily?"
+      },
+      "answers": {
+        "a-rubber": "Rubber",
+        "a-wood": "Dry wood",
+        "a-copper": "Copper"
+      },
+      "facts": {
+        "q-current": "Copper is a conductor: its free electrons carry the current."
+      }
+    },
+    "world-4-level-09": {
+      "title": "Straight Talk",
+      "description": "Light never takes the scenic route. Professor Tuku wants to know which way it goes. Pick the wrong corridor and it will show you, at full speed.",
+      "signs": {
+        "jump-photons": "Jump the photons",
+        "floor-is-laser": "Floor is laser",
+        "easy-way": "Easy way →"
+      },
+      "shifts": {
+        "punish-curves": "OOF SHIFT! Photon Punch: light goes straight. Right at you."
+      },
+      "questions": {
+        "q-light": "In empty space, light travels in…"
+      },
+      "answers": {
+        "a-curves": "Curves",
+        "a-straight": "Straight lines"
+      },
+      "facts": {
+        "q-light": "Light travels in straight lines. That is why shadows form."
+      }
+    },
+    "world-4-level-10": {
+      "title": "Final Exam (Bring a Helmet)",
+      "description": "Three questions, three doors, zero retakes. Professor Tuku promises two of them are revision. The anvils are not on the syllabus.",
+      "signs": {
+        "bring-helmet": "Helmets on",
+        "mind-gap": "Mind the gap",
+        "try-jogging": "Try jogging",
+        "stand-here": "Stand here"
+      },
+      "shifts": {
+        "punish-brick": "OOF SHIFT! Gravity Fizz: the anvil falls as fast as you did.",
+        "punish-stays": "OOF SHIFT! Reaction Cola: push the world and it pushes back.",
+        "punish-four": "OOF SHIFT! Belt Bitter: the belt is back at full speed. Bye.",
+        "full-marks": "OOF SHIFT! Full marks. For once, the exit comes to you."
+      },
+      "questions": {
+        "q-drop": "No air. A brick and a banana fall off the same roof. Which lands first?",
+        "q-boat": "You leap off a small boat onto the shore. What does the boat do?",
+        "q-belt": "A belt moves back at 2 m/s. You walk forward on it at 2 m/s. Your speed over the ground?"
+      },
+      "answers": {
+        "a-brick": "The brick",
+        "a-both": "Both at once",
+        "a-stays": "Stays put",
+        "a-back": "Slides back",
+        "a-four": "4 m/s",
+        "a-zero": "0 m/s"
+      },
+      "facts": {
+        "q-drop": "Free fall ignores mass: same height, same landing time.",
+        "q-boat": "You push the boat back, so the boat pushes you forward.",
+        "q-belt": "2 m/s forward minus 2 m/s back: you are jogging on the spot."
       }
     }
   }
