@@ -317,7 +317,7 @@ function flattenUi(raw, file, add) {
   return out;
 }
 
-const LEVEL_FIELDS = { title: 'text', description: 'text', signs: 'map', shifts: 'map' };
+const LEVEL_FIELDS = { title: 'text', description: 'text', signs: 'map', shifts: 'map', questions: 'map', answers: 'map', facts: 'map' };
 const WORLD_FIELDS = { name: 'text', description: 'text' };
 
 /** Flat { "levels.<id>.title": value, … } of a levels.json, reporting structure problems. */
@@ -476,7 +476,7 @@ export function checkLocales({ dir = HERE, language = null } = {}) {
       const ref = english[file];
       for (const [k, v] of Object.entries(got.flat)) {
         if (!(k in ref)) {
-          add(got.rel, k, file === 'ui.json' ? `is not in ${source}/ui.json (check the spelling, or remove it)` : `is not in ${source}/${file} (unknown ${kind === 'levels' ? 'world, level, sign or OOF SHIFT id' : 'category or line id'})`);
+          add(got.rel, k, file === 'ui.json' ? `is not in ${source}/ui.json (check the spelling, or remove it)` : `is not in ${source}/${file} (unknown ${kind === 'levels' ? 'world, level, sign, OOF SHIFT, quiz or answer id' : 'category or line id'})`);
           continue;
         }
         const ps = stringProblems(v, { limit: limitFor(rules, kind, k), english: ref[k] });

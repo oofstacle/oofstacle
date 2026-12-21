@@ -12,6 +12,10 @@
     "world-3": {
       "name": "Glitch Dimension",
       "description": "Up is down. Down is also down. Sometimes."
+    },
+    "world-4": {
+      "name": "Professor Tuku",
+      "description": "A street quiz: physics laws, answer doors, no partial credit."
     }
   },
   "levels": {
@@ -19,7 +23,7 @@
       "title": "Legs: A Tutorial",
       "description": "Walk. Jump. Jump a bit more. Nothing here wants you dead. Yet.",
       "signs": {
-        "walk-jump": "→ walk  ↑ jump",
+        "walk-jump": "→ walk ↑ jump",
         "easy-right": "Easy, right?"
       }
     },
@@ -107,8 +111,30 @@
       "title": "First Shift",
       "description": "Welcome to the Broken Factory. Belts that drag you back, lasers on a timetable, and machines that move when you get close. Bait them, then use them.",
       "signs": {
-        "clock-in": "Clock in →",
+        "clock-in": "Clock in →",
         "mind-the-wall": "Mind the wall"
+      }
+    },
+    "world-4-level-01": {
+      "title": "Drop Everything",
+      "description": "Welcome to the street quiz. Professor Tuku asks, you answer by walking through a door. Around here everything falls. Even grades.",
+      "signs": {
+        "pop-quiz": "Pop quiz ahead",
+        "doors-answers": "Doors = answers"
+      },
+      "shifts": {
+        "punish-hammer": "OOF SHIFT! Gravity Fizz: you and the floor fall together.",
+        "exit-drop": "OOF SHIFT! Class dismissed. The exit dropped out."
+      },
+      "questions": {
+        "q-freefall": "No air. A hammer and a feather drop together. Which lands first?"
+      },
+      "answers": {
+        "a-hammer": "Hammer",
+        "a-same": "Same time"
+      },
+      "facts": {
+        "q-freefall": "No air, no drag: everything falls at the same rate."
       }
     }
   }

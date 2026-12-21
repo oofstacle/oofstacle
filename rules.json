@@ -39,6 +39,19 @@
         "checkpoint.reached": 20,
         "oofshift.warning": 20,
         "page.*": 24,
+        "account.login": 14,
+        "account.title": 40,
+        "account.signedInTitle": 40,
+        "account.savedTitle": 40,
+        "account.googleTitle": 40,
+        "account.saved.*": 24,
+        "account.google.*": 32,
+        "account.signIn": 32,
+        "account.notNow": 20,
+        "account.signOut": 20,
+        "account.back": 24,
+        "account.lastSynced": 40,
+        "account.neverSynced": 40,
         "death.*": 60,
         "debug.*": 24,
         "debug.help": 160
@@ -52,7 +65,10 @@
         "levels.*.title": 40,
         "levels.*.description": 200,
         "levels.*.signs.*": 18,
-        "levels.*.shifts.*": 60
+        "levels.*.shifts.*": 60,
+        "levels.*.questions.*": 90,
+        "levels.*.answers.*": 16,
+        "levels.*.facts.*": 60
       }
     },
     "voice": {

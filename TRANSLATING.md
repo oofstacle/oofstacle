@@ -26,14 +26,18 @@ leave out shows in English.
       "title": "…",
       "description": "…",
       "signs":  { "walk-jump": "…", "easy-right": "…" },
-      "shifts": { "door-runs": "…" }
+      "shifts": { "door-runs": "…" },
+      "questions": { "q-freefall": "…" },
+      "answers":   { "a-hammer": "…", "a-same": "…" },
+      "facts":     { "q-freefall": "…" }
     }
   }
 }
 ```
 
 Copy the ids (`world-1`, `world-1-level-01`, `walk-jump`, …) exactly from
-English. Only the text after the colon is translated.
+English. Only the text after the colon is translated. A level has only the
+groups it uses: most levels have no `questions`, `answers` or `facts`.
 
 | Key | Where it appears | Limit |
 | --- | --- | --- |
@@ -41,8 +45,11 @@ English. Only the text after the colon is translated.
 | `worlds.<id>.description` | One line under the level cards when a world tab is selected. | 80 |
 | `levels.<id>.title` | Level cards (two short lines), the in-game title pill at the top, the intro card when a level starts, the pause screen and "Next up: …" in the main menu. Titles are puns; translate the joke, not the words. | 40 |
 | `levels.<id>.description` | The intro card at the start of a level (about five short lines) and the info line on the level select screen. It hints at the level's trick without spoiling it. | 200 |
-| `levels.<id>.signs.<id>` | A small wooden sign standing in the level, about 70 points wide: two very short lines. Arrows such as → and ↑ point at real things in the level; keep them. | 18 |
-| `levels.<id>.shifts.<id>` | A banner across the top of the screen when an OOF SHIFT happens (the level suddenly changes). Keep "OOF SHIFT!" as it is at the start. | 60 |
+| `levels.<id>.signs.<id>` | A small wooden sign standing in the level, about 70 points wide: two very short lines. Arrows such as → and ↑ point at real things in the level; keep them. The game breaks the line at a space wherever the first line fills up, so join words that must stay on one line with a no-break space (U+00A0, written `\u00a0` in the file): an arrow and its word (`"→\u00a0walk ↑\u00a0jump"`), or two words that read wrong apart (`"لا\u00a0بأس"`: "لا" alone at the end of a line reads "no"). It counts as one character. | 18 |
+| `levels.<id>.shifts.<id>` | A banner across the top of the screen when an OOF SHIFT happens (the level suddenly changes). Keep "OOF SHIFT!" as it is at the start. A long banner is made smaller, then split onto two lines at a space, preferably after punctuation ("OOF SHIFT!", a colon, a full stop); a no-break space (U+00A0) keeps two words together. Shorter reads bigger. | 60 |
+| `levels.<id>.questions.<id>` | Quiz levels only. A question card at the top of the screen while Pip stands near a quiz host. The player answers by running through one of two or three doorways, so the question has to make sense on its own, in one or two lines. | 90 |
+| `levels.<id>.answers.<id>` | Quiz levels only. A short label on a plate above a doorway: one answer to the question. These are short labels where clarity beats a joke: the player must be able to tell the answers apart at a glance while running. Keep numbers and units exact. | 16 |
+| `levels.<id>.facts.<id>` | Quiz levels only. One line shown in the question card for a few seconds after a correct answer: the real fact behind the question. | 60 |
 
 ## voice.json
 
@@ -93,8 +100,17 @@ Every key of `en/ui.json` must be translated (same keys, same `{placeholders}`).
 | `death.*` | The message that pops up when Pip dies, grouped by cause (`spikes`, `lava`, `fell`, …), plus `first` (first death), `streak` (many in a row) and `many` (milestones; `{count}` = deaths). One line, big letters. | 60 |
 | `error.*` | Shown only if a level fails to load. `error.back` is a button. | 80 (button: 20) |
 | `orientation.*` | Phone held upright: "turn your device" overlay; `orientation.dismiss` is a button. | 80 (button: 20) |
-| `page.*` | The web page around the game: the fullscreen button and its tooltip, and the small "Ad" label over an advert slot. | 24 |
+| `page.*` | The web page around the game: the fullscreen button and its tooltip, the small "Ad" label over an advert slot, and the small "Contact" link next to the fullscreen button (it opens the contact page for sponsors, which is in English only). | 24 |
+| `account.*` | Optional sign-in (not switched on for players yet). `account.login` is a small button in the top-right corner of the main menu (keep it very short). The rest is the sign-in page: a heading (`account.title`), one sentence saying sign-in is optional (`account.optional`), two short lists, "what gets saved" (`account.savedTitle`, `account.saved.*`) and "what the game gets from Google" (`account.googleTitle`, `account.google.*`), two buttons (`account.signIn`, `account.notNow`), and a one-line message under them (`account.unavailable`, `account.signingIn`, `account.failed`). Signed in: `account.signedInTitle`, `account.signedInNote`, the last-sync line (`account.lastSynced`, `{time}` is a date and time the game fills in; `account.neverSynced`) and two buttons (`account.signOut`, `account.back`). Keep **Google** in Latin letters. The page is plain and honest: say exactly what is saved and what is shared, no jokes here. | 14 for `account.login`; 20 for `account.notNow`, `account.signOut`; 24 for `account.back`, `account.saved.*`; 32 for `account.signIn`, `account.google.*`; 40 for the titles and the sync lines; 80 otherwise |
 | `debug.*` | Developer tools, hidden from players. Translate if you like; key letters (B, I, M, …) stay as they are. | 24 (`debug.help`: 160) |
+
+## Per-language notes
+
+- **Bangla (`bn`):** address the player as **তুমি** everywhere (buttons, the
+  sign-in page, level text, death messages): never আপনি or তুই. Think of a
+  friend teasing a friend. Respectful third person for characters such as the
+  quiz host ("প্রফেসর টুকু প্রশ্ন করবেন") is fine, and Pip's own first-person
+  lines ("আবার মরলাম!") are not affected.
 
 ## Tips
 

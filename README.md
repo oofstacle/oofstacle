@@ -1,4 +1,19 @@
-# OofStacle translations
+<h1 align="center">
+  <img src=".github/logo.png" width="96" height="96" alt="OofStacle icon: Pip, the game's character, smiling"><br>
+  OofStacle
+</h1>
+
+<p align="center">
+  Jump. Die. Laugh. Repeat.<br>
+  The translations of a rage platformer that runs in the web browser.
+</p>
+
+<p align="center">
+  <a href="https://oofstacle.com">Play</a> ·
+  <a href="CONTRIBUTING.md">Contribute</a> ·
+  <a href="TRANSLATING.md">Translating guide</a> ·
+  <a href="#sponsorship-and-contact">Sponsor</a>
+</p>
 
 **OofStacle** is a small rage platformer that runs in the web browser: you guide
 Pip through levels where the floor lies, doors bite and nothing is what it seems.
@@ -26,7 +41,7 @@ check.mjs          a checker that finds mistakes (runs automatically on every pu
 package.json       lets you run the checker with `npm run check` (installs nothing)
 en/                English, the source language
   ui.json          menus, buttons, messages
-  levels.json      world names, level titles and descriptions, signs, OOF SHIFT banners (generated, see below)
+  levels.json      world names, level titles and descriptions, signs, OOF SHIFT banners, quizzes (generated, see below)
   voice.json       what Pip says (shown in a speech bubble)
 bn/  hi/  ar/      Bangla, Hindi, Arabic: the same three files
 ```
@@ -58,6 +73,17 @@ run it yourself from this folder:
 node check.mjs                  # all languages
 node check.mjs --language bn    # only Bangla
 ```
+
+## Sponsorship and contact
+
+OofStacle is free to play. If you would like to sponsor the game (an advert beside the
+game, a sponsored world or level, or something we have not thought of), get in touch:
+
+- **X (fastest):** [@obydulx](https://x.com/obydulx)
+- **Email:** [b2b@oofstacle.com](mailto:b2b@oofstacle.com)
+- **More:** [oofstacle.com/contact](https://oofstacle.com/contact)
+
+For a problem in the game or in a translation, please [open an issue](../../issues/new/choose) instead.
 
 ## Licence
 

@@ -18,7 +18,7 @@ Each language has a folder named after its language code (`bn` = Bangla,
 | File | What it contains | Context |
 | --- | --- | --- |
 | `ui.json` | Menus, buttons, settings, the pause and level-complete screens, death messages, help text | Each key says where it is used: `pause.resume` is the Resume button of the pause screen. |
-| `levels.json` | World names and descriptions, level titles and descriptions, signs inside levels, OOF SHIFT banners | Grouped by world id and level id. `signs` and `shifts` are keyed by the sign's or banner's id inside that level. |
+| `levels.json` | World names and descriptions, level titles and descriptions, signs inside levels, OOF SHIFT banners, quiz questions, answer labels and facts | Grouped by world id and level id. `signs` and `shifts` are keyed by the sign's or banner's id inside that level; `questions` and `facts` by the quiz's id, `answers` by the answer's id. |
 | `voice.json` | Short exclamations Pip says (in a speech bubble) when something happens | Grouped by moment: `death`, `trap-surprise`, `falling`, `repeated-deaths`, `level-complete`, `oof-shift`, `difficult-jump`. |
 
 [TRANSLATING.md](TRANSLATING.md) lists every group of strings with where it
