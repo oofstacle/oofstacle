@@ -200,6 +200,14 @@
       "dir": "rtl",
       "script": "arabic",
       "digits": "0123456789"
+    },
+    {
+      "code": "ur",
+      "englishName": "Urdu",
+      "nativeName": "اردو",
+      "dir": "rtl",
+      "script": "arabic",
+      "digits": "0123456789"
     }
   ]
 }

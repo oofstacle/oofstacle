@@ -1,0 +1,28 @@
+{
+  "host-ask": {
+    "host-ask-01": "Know your physics? Answer and move on!",
+    "host-ask-02": "Think first. No rush.",
+    "host-ask-03": "This one is easy. For me.",
+    "host-ask-04": "Pick a door. Choose wisely!",
+    "host-ask-05": "Quick question for you, my friend!",
+    "host-ask-06": "Pop quiz! Show me what you know.",
+    "host-ask-07": "Only one door is right. Which one?",
+    "host-ask-08": "Physics time! Put that brain to work."
+  },
+  "host-right": {
+    "host-right-01": "Correct!",
+    "host-right-02": "Wow, someone studied!",
+    "host-right-03": "Right answer! Full marks.",
+    "host-right-04": "Exactly! I taught you well.",
+    "host-right-05": "Yes! Physics is proud of you.",
+    "host-right-06": "Spot on! Gold star for you."
+  },
+  "host-wrong": {
+    "host-wrong-01": "Wrong! Back to the books.",
+    "host-wrong-02": "Newton is sad now.",
+    "host-wrong-03": "Nope! Physics does not agree.",
+    "host-wrong-04": "Oh dear. See me after class.",
+    "host-wrong-05": "No, no! Read chapter one again.",
+    "host-wrong-06": "Wrong! But I love the confidence."
+  }
+}

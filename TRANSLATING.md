@@ -70,6 +70,42 @@ of the English line ids is fine; each category should have at least two lines.
 | `oof-shift` | An OOF SHIFT just changed the level. | 48 |
 | `difficult-jump` | Landing a hard jump. | 48 |
 
+## host.json (the quiz host)
+
+On quiz levels a host stands next to the answer doors, asks the question and
+reacts to the answer. These are his lines. They appear in a speech bubble
+above the host (about 210 points wide, two lines at most) while a lower
+cartoon "babble" plays, or a recording later. He is a cheerful street-quiz
+physics professor: a little smug, never mean. Tease the answer, not the
+player.
+
+```json
+{
+  "host-ask": { "host-ask-01": "…" },
+  "host-right": { "host-right-01": "…" },
+  "host-wrong": { "host-wrong-01": "…" }
+}
+```
+
+- **Write what a quiz host in your language would say**, not a word-for-word
+  copy. The ids only line the languages up.
+- **Every line must fit every question.** There are many quizzes (falling
+  objects, friction, light, sound and more) and the game picks a line at
+  random. Never name a law, a topic or an answer. Never say how many doors
+  there are beyond "one is right".
+- **Ids** come from `en/host.json` and start with `host-`. Any subset of the
+  English ids is fine; each category should have at least two lines. Without
+  the file the host stays quiet in your language.
+- **Address:** the normal game form (Bangla তুমি, Hindi तुम, Arabic masculine
+  singular, Urdu تم), never the Roast mode forms. Family-safe, no em dashes.
+- **Limit:** 48 characters per line, the same as `voice.json`.
+
+| Category | When the host says it | Limit |
+| --- | --- | --- |
+| `host-ask` | Pip reaches a quiz and the question card appears. Once per approach. | 48 |
+| `host-right` | Pip walked through the correct door. | 48 |
+| `host-wrong` | Pip walked through a wrong door (a trap or a fall usually follows). | 48 |
+
 ## roast.json (Roast mode)
 
 Roast mode is a switch in Settings, off by default. When a player turns it on,
@@ -121,7 +157,7 @@ laughing every time you fall into the same pit.
 | `repeated-deaths` | Dying again and again (five or more in a row). | 48 |
 | `level-complete` | Reaching the exit. | 48 |
 
-The Hindi and Arabic roast lines are first drafts. They are waiting for a
+The Hindi, Arabic and Urdu roast lines are first drafts. They are waiting for a
 native speaker: if you speak one of them, please improve them.
 
 ## ui.json
@@ -140,6 +176,7 @@ Every key of `en/ui.json` must be translated (same keys, same `{placeholders}`).
 | `menu.quip.*` | Rotating one-line jokes at the bottom of the main menu (`{count}` = total deaths). | 60 |
 | `common.*` | Small shared words: On / Off switches, Back, Loading…. | 16 |
 | `levelSelect.*` | The level select screen: title, locked hints, empty-world message, progress. The locked hints also show on the world screen. | 24 for the title, 80 otherwise |
+| `levelSelect.walletFull.*` | The one line under the level cards when the player's wallet is full and this world would pay nothing: `coins` in the coin world, `bolts` in the speed world. Bolts are the speed currency (one bolt buys one speed boost); keep the same word for them everywhere. | 70 |
 | `worldSelect.*` | The world screen, where the player picks a world before its levels. `title` is the screen title. `earnButton` is a button under the worlds that opens the worlds where you earn coins to spend on powers: a short, friendly question. `earn` is the title of that page (a short verb or noun). `soon` sits on a world with no levels yet. `progress` ("7/10") and `hardcoreCount` sit at the foot of a small card: keep them as short as English. `lockedCount` says how many more levels open a world (`.one` is the form for 1). | 24 for the title, 28 for `earnButton`, 12 for `earn`, 18 for `soon`, 40 for `lockedCount` |
 | `settings.*` | Settings screen row labels and buttons (`settings.hint` is the one-line note at the bottom). `settings.roast` is the label of the Roast mode switch (see roast.json above). | 24 (hint: 60) |
 | `howto.*` | The How to Play screen: section titles, key names on keycaps (`howto.key.*`, 10), the short labels on the touch diagram (`howto.jumpShort`, 10), and four one-line rules (`howto.beat.*`, 48). | 80 unless noted |
@@ -151,6 +188,8 @@ Every key of `en/ui.json` must be translated (same keys, same `{placeholders}`).
 | `complete.newBest`, `complete.firstClear`, `complete.bestTime` | Badges next to the time. | 18 / 18 / 24 |
 | `complete.assisted` | One quiet line under the time, in place of the best time, after a run in which the player paid a booth for help (a bought checkpoint). It says the run counts but its time was not saved as a record. About 200 points wide, one line. | 36 |
 | `complete.quip.*` | One line about how many deaths it took (`{count}`). | 60 |
+| `complete.parBeat`, `complete.parMissed` | The band at the bottom after a level of the speed world, which has a target time ("par", `{time}` like 0:12.0). Beating it earns one more bolt (the speed currency). `parBeat`: the run was faster; `parMissed`: it was slower. | 60 |
+| `complete.walletFull.*` | The band at the bottom when the wallet was already full, so the clear paid nothing (or less): `coins` or `bolts`. | 60 |
 | `complete.worldCleared`, `complete.nextWorld`, `complete.comingSoon`, `complete.lastForNow` | The band at the bottom after the last level of a world (`{world}` = a world name). | 80 |
 | `checkpoint.reached`, `oofshift.warning` | Short pop-up words in the level. Keep "OOF SHIFT!" as it is. | 20 |
 | `death.*` | The message that pops up when Pip dies, grouped by cause (`spikes`, `lava`, `fell`, …), plus `first` (first death), `streak` (many in a row) and `many` (milestones; `{count}` = deaths). One line, big letters. | 60 |
@@ -178,12 +217,22 @@ Every key of `en/ui.json` must be translated (same keys, same `{placeholders}`).
   addresses the player in the masculine singular ("اضغط", "متأكد؟"), and
   `roast.json` follows the same form. Write numbers as words in voice and
   roast lines, as the existing lines do.
+- **Urdu (`ur`):** everyday Urdu that reads casual, written in the Arabic
+  script (the game shows it in a Naskh-style font, not Nastaliq). Address the
+  player as **تم** everywhere (buttons, the sign-in page, level text, death
+  messages), so buttons use the تم command form ("کھیلو", "جاری رکھو"):
+  never آپ and never تو. Think of a friend teasing a friend, the
+  same as Bangla তুমি. The one exception is `roast.json`: Roast mode lines
+  address the player as **تو** (تجھے، تیرا). The Roast mode label in
+  `ui.json` still uses تم. Use Urdu punctuation (full stop ۔, question mark ؟,
+  comma ،). Numbers the game puts in are Western digits (0 to 9), as in
+  Arabic and Hindi.
 
 ## Tips
 
 - Search the English file for a key to see the source text, then translate.
-- Keep punctuation natural for your language (Arabic question mark ؟, Hindi
-  full stop ।, Bangla দাঁড়ি ।).
+- Keep punctuation natural for your language (Arabic question mark ؟, Urdu
+  full stop ۔, Hindi full stop ।, Bangla দাঁড়ি ।).
 - Numbers are put in by the game in your language's digits (from
   `languages.json`); do not write digits for placeholders yourself.
 - Right-to-left languages: just write the text naturally; the game sets the

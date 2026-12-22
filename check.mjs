@@ -21,6 +21,10 @@
  *     there, it uses only the five roast categories and ids that start with
  *     "roast-" and exist in en/roast.json, and a category that is there must
  *     have every line id English has in that category;
+ *   - host.json (the quiz host's lines) is optional too: a language without
+ *     it has a silent host. When it is there, it uses only the three host
+ *     categories and ids that start with "host-" and exist in en/host.json
+ *     (any subset of them, like voice.json);
  *   - every {placeholder} matches English exactly;
  *   - no empty strings, no string longer than its limit (rules.json);
  *   - no HTML tags, links, control characters or invisible direction overrides;
@@ -42,6 +46,10 @@ export const LANGUAGE_FILES = ['ui.json', 'levels.json', 'voice.json'];
 export const ROAST_FILE = 'roast.json';
 /** The voice categories that can have Roast mode lines. The others always use voice.json. */
 export const ROAST_CATEGORIES = ['death', 'falling', 'trap-surprise', 'repeated-deaths', 'level-complete'];
+/** Quiz host lines: optional per language (see TRANSLATING.md, "host.json"). */
+export const HOST_FILE = 'host.json';
+/** The categories of host.json: when a quiz is asked, answered right, answered wrong. */
+export const HOST_CATEGORIES = ['host-ask', 'host-right', 'host-wrong'];
 /** Script metric fields of languages.json (all small numbers). */
 export const METRIC_KEYS = ['padTop', 'padBottom', 'lineSpacing', 'labelDy', 'labelDyPx', 'statDy', 'bubblePad'];
 
@@ -417,9 +425,35 @@ function flattenRoast(raw, file, add) {
   return out;
 }
 
-const FLATTEN = { 'ui.json': flattenUi, 'levels.json': flattenLevels, 'voice.json': flattenVoice, 'roast.json': flattenRoast };
-/** Roast lines share the voice limits: they appear in the same speech bubble. */
-const KIND = { 'ui.json': 'ui', 'levels.json': 'levels', 'voice.json': 'voice', 'roast.json': 'voice' };
+/** Flat { "<category>.<line id>": value } of a host.json: host categories only, ids that start with "host-". */
+function flattenHost(raw, file, add) {
+  const out = {};
+  if (!isObj(raw)) {
+    add(file, '', 'must be a JSON object of categories');
+    return out;
+  }
+  for (const [cat, lines] of Object.entries(raw)) {
+    if (isComment(cat)) continue;
+    if (!HOST_CATEGORIES.includes(cat)) {
+      add(file, cat, `is not a quiz host category (allowed: ${HOST_CATEGORIES.join(', ')})`);
+      continue;
+    }
+    if (!isObj(lines)) {
+      add(file, cat, 'must be an object of "line id": "text" pairs');
+      continue;
+    }
+    for (const [id, text] of Object.entries(lines)) {
+      if (isComment(id)) continue;
+      if (!ITEM_ID.test(id) || !id.startsWith('host-')) add(file, `${cat}.${id}`, 'is not a valid host line id (host line ids start with "host-")');
+      out[`${cat}.${id}`] = text;
+    }
+  }
+  return out;
+}
+
+const FLATTEN = { 'ui.json': flattenUi, 'levels.json': flattenLevels, 'voice.json': flattenVoice, 'roast.json': flattenRoast, 'host.json': flattenHost };
+/** Roast and host lines share the voice limits: they appear in the same kind of speech bubble. */
+const KIND = { 'ui.json': 'ui', 'levels.json': 'levels', 'voice.json': 'voice', 'roast.json': 'voice', 'host.json': 'voice' };
 
 /**
  * Checks the locales folder `dir`. Returns every problem found (and per-file
@@ -490,8 +524,8 @@ export function checkLocales({ dir = HERE, language = null } = {}) {
     return { rel, flat: FLATTEN[file](r.value, rel, addIf), raw: r.value, addIf };
   };
 
-  const isOptional = (file) => file === ROAST_FILE;
-  const files = [...LANGUAGE_FILES, ROAST_FILE];
+  const isOptional = (file) => file === ROAST_FILE || file === HOST_FILE;
+  const files = [...LANGUAGE_FILES, ROAST_FILE, HOST_FILE];
   for (const file of files) {
     const kind = KIND[file];
     const en = codes.includes(source) ? load(source, file, isOptional(file)) : null;

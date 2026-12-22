@@ -13,13 +13,14 @@ to be a programmer. The game code is not in this repository: only its words.
 ## The files and how they look
 
 Each language has a folder named after its language code (`bn` = Bangla,
-`hi` = Hindi, `ar` = Arabic, …) with three files, plus one optional file:
+`hi` = Hindi, `ar` = Arabic, `ur` = Urdu, …) with three files, plus one optional file:
 
 | File | What it contains | Context |
 | --- | --- | --- |
 | `ui.json` | Menus, buttons, settings, the pause and level-complete screens, death messages, help text | Each key says where it is used: `pause.resume` is the Resume button of the pause screen. |
 | `levels.json` | World names and descriptions, level titles and descriptions, signs inside levels, OOF SHIFT banners, quiz questions, answer labels and facts | Grouped by world id and level id. `signs` and `shifts` are keyed by the sign's or banner's id inside that level; `questions` and `facts` by the quiz's id, `answers` by the answer's id. |
 | `voice.json` | Short exclamations Pip says (in a speech bubble) when something happens | Grouped by moment: `death`, `trap-surprise`, `falling`, `repeated-deaths`, `level-complete`, `oof-shift`, `difficult-jump`. |
+| `host.json` (optional) | What the quiz host says on quiz levels (in a speech bubble above him) | Grouped by moment: `host-ask`, `host-right`, `host-wrong`. See [TRANSLATING.md](TRANSLATING.md#hostjson-the-quiz-host). |
 | `roast.json` (optional) | Cheekier lines that tease the player, used instead of `voice.json` when the player switches on Roast mode in Settings | Grouped by moment: `death`, `trap-surprise`, `falling`, `repeated-deaths`, `level-complete`. It has its own tone rules: read [TRANSLATING.md](TRANSLATING.md#roastjson-roast-mode) first. |
 
 [TRANSLATING.md](TRANSLATING.md) lists every group of strings with where it
@@ -89,6 +90,7 @@ same work twice and the maintainers can prepare fonts if needed.
    - `ui.json`: copy `en/ui.json` and translate every value. It must have exactly the same keys.
    - `levels.json`: start with `{ "worlds": {}, "levels": {} }` and add translations from `en/levels.json` (any part of it; untranslated parts show in English).
    - `voice.json`: start with `{}` and add lines from `en/voice.json` (same categories and line ids; you may translate freely to sound natural).
+   - `host.json` is optional. Without it, the quiz host stays quiet in your language.
    - `roast.json` is optional. Without it, Roast mode simply uses the normal lines in your language. See [TRANSLATING.md](TRANSLATING.md#roastjson-roast-mode) if you want to write them.
 
 3. Run the checker (or let the pull request run it) until it says "All good".
@@ -146,6 +148,8 @@ with the file and the key. It checks that:
 - `roast.json`, when a language has it, only uses categories and line ids that
   exist in `en/roast.json`, and a category you started has every line id that
   English has in it (a category you left out is fine);
+- `host.json`, when a language has it, only uses the three host categories and
+  line ids that exist in `en/host.json`;
 - `{placeholders}` are exactly the same as in English;
 - no string is empty, and none is longer than its limit (see below);
 - there are no HTML tags, links, line breaks, tabs or invisible

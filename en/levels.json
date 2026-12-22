@@ -17,9 +17,17 @@
       "name": "Professor Tuku",
       "description": "A street quiz: physics laws, answer doors, no partial credit."
     },
+    "world-5": {
+      "name": "iGoFast",
+      "description": "A live speedrun. Beat the clock for bolts, then spend them on a boost."
+    },
     "world-6": {
       "name": "Mr. Feast",
       "description": "A game show with silly tasks and shiny coins. Terms apply."
+    },
+    "world-7": {
+      "name": "Trust Issues",
+      "description": "Small rooms, tidy floors, polite doors. Nothing to worry about."
     }
   },
   "levels": {
@@ -50,6 +58,7 @@
       "title": "Floor Not Included",
       "description": "Cracks mean trouble. Some ground gives way, some platforms drop. Keep your feet moving.",
       "signs": {
+        "zoom-sign": "← Speed booth",
         "floor-ok": "Floor: ok-ish",
         "dont-stop": "Don't stop!"
       }
@@ -113,10 +122,9 @@
     },
     "world-2-level-11": {
       "title": "First Shift",
-      "description": "Welcome to the Broken Factory. Belts that drag you back, lasers on a timetable, and machines that move when you get close. Bait them, then use them.",
+      "description": "Welcome to the Broken Factory: belts, lasers and heavy machines that nobody has checked in years. Safety training was cancelled.",
       "signs": {
-        "clock-in": "Clock in →",
-        "mind-the-wall": "Mind the wall"
+        "clock-in": "Clock in →"
       }
     },
     "world-4-level-01": {
@@ -143,7 +151,7 @@
     },
     "world-4-level-02": {
       "title": "Slippery Slope",
-      "description": "Professor Tuku iced the street. Anything that starts sliding here has no plans to stop. That includes pucks. That includes you.",
+      "description": "Professor Tuku iced the street and brought a puck. Ice, a puck and a professor with a question. What could go wrong?",
       "signs": {
         "wet-floor": "Wet floor",
         "puck-crossing": "Puck crossing"
@@ -165,7 +173,7 @@
     },
     "world-4-level-03": {
       "title": "The Wall Pushes Back",
-      "description": "Professor Tuku wants you to push a wall. Around here the walls have read Newton: they push back just as hard. Some of them push first.",
+      "description": "Professor Tuku wants to talk about pushing walls. The walls around here sat in on his lectures. They took notes.",
       "signs": {
         "do-not-push": "Do not push",
         "exit-this-way": "Exit →"
@@ -186,10 +194,9 @@
     },
     "world-4-level-04": {
       "title": "Moon Diet",
-      "description": "Professor Tuku turned this street's gravity down to half. You weigh half as much and jump twice as high. You are exactly as much Pip as before. Mind the ceilings.",
+      "description": "Professor Tuku turned this street's gravity down to half. You weigh half as much and jump twice as high. Moon life is great. Mostly.",
       "signs": {
-        "low-gravity": "Low gravity",
-        "mind-head": "Mind your head"
+        "low-gravity": "Low gravity"
       },
       "shifts": {
         "punish-smaller": "OOF SHIFT! Weightless Pop: weight flips, mass stays put.",
@@ -208,10 +215,9 @@
     },
     "world-4-level-05": {
       "title": "Table Manners",
-      "description": "Professor Tuku has set the table: three floors, three doors, one question. Mind the flying peas, and take small bites.",
+      "description": "Professor Tuku has set the table: three floors, three doors, one question. Dinner is served, mostly in your direction.",
       "signs": {
         "mind-peas": "Mind the peas",
-        "small-bites": "Small bites only",
         "three-floors": "3 floors, 3 doors",
         "last-pea": "Last pea, promise"
       },
@@ -232,11 +238,9 @@
     },
     "world-4-level-06": {
       "title": "What Goes Up",
-      "description": "Professor Tuku is asking about bouncing balls, and the street is full of springs. A spring never asks permission. Watch where you land.",
+      "description": "Professor Tuku is asking about bouncing balls and the street is full of springs. A spring never asks permission.",
       "signs": {
         "hop-in": "Hop in",
-        "mind-step": "Mind the step",
-        "trust-spring": "Trust the spring",
         "going-up": "Going up?"
       },
       "shifts": {
@@ -256,10 +260,9 @@
     },
     "world-4-level-07": {
       "title": "Spin Cycle",
-      "description": "A stone on a string, and Professor Tuku wants to know where it goes when the string snaps. Stand back from anything that spins. Or might.",
+      "description": "Professor Tuku whirls a stone on a string and wants to know where it goes when the string snaps. He has tested it a lot. Ask his windows.",
       "signs": {
         "do-not-disturb": "Do not disturb",
-        "count-swings": "Count the swings",
         "mind-gaps": "Mind the gaps"
       },
       "shifts": {
@@ -305,9 +308,8 @@
     },
     "world-4-level-09": {
       "title": "Straight Talk",
-      "description": "Light never takes the scenic route. Professor Tuku wants to know which way it goes. Pick the wrong corridor and it will show you, at full speed.",
+      "description": "Professor Tuku switched the lights on and now he has questions. Pick the wrong corridor and the light will answer them, at full speed.",
       "signs": {
-        "jump-photons": "Jump the photons",
         "floor-is-laser": "Floor is laser",
         "easy-way": "Easy way →"
       },
@@ -359,6 +361,60 @@
         "q-belt": "2 m/s forward minus 2 m/s back: you are jogging on the spot."
       }
     },
+    "world-5-level-01": {
+      "title": "Keep Up",
+      "description": "iGoFast is live! The clock next to the timer is par. Reach the exit before it for an extra bolt. Dying does not stop the clock.",
+      "signs": {
+        "par-sign": "Beat the clock!",
+        "rest-sign": "Rest stop ahead",
+        "chat-sign": "Chat: GO GO GO"
+      },
+      "shifts": {
+        "going-live": "OOF SHIFT! iGoFast is live. Beat the clock!"
+      }
+    },
+    "world-5-level-02": {
+      "title": "Chat Is Chasing",
+      "description": "The chat wall follows you from the left. It has a lot to say and no indoor voice.",
+      "signs": {
+        "chat-sign": "Chat is coming",
+        "gg-sign": "GG"
+      },
+      "shifts": {
+        "chat-warning": "OOF SHIFT! The chat wants to say hi. Up close."
+      }
+    },
+    "world-5-level-03": {
+      "title": "Free Sample",
+      "description": "A free speed pad, courtesy of iGoFast! It is free, it is fast and it is totally safe. Two of those are true.",
+      "signs": {
+        "refill-sign": "Refills are free",
+        "close-sign": "Almost there!"
+      },
+      "shifts": {
+        "free-sample": "OOF SHIFT! Free speed today. Try it!"
+      }
+    },
+    "world-5-level-04": {
+      "title": "Too Fast",
+      "description": "iGoFast is feeling generous: free speed for everyone! Chat is already clipping it, just in case.",
+      "shifts": {
+        "gift": "OOF SHIFT! Free speed for everyone. What could go wrong?"
+      }
+    },
+    "world-5-level-05": {
+      "title": "Last Lap",
+      "description": "Everything at once: the chat wall, a floor that keeps up, wide gaps and free pads. iGoFast calls it a victory lap. Chat calls it content.",
+      "signs": {
+        "lap-sign": "Final lap!",
+        "floor-sign": "Floor: optional",
+        "safe-sign": "Chat stops here",
+        "thanks-sign": "Thanks, chat!"
+      },
+      "shifts": {
+        "last-lap": "OOF SHIFT! Last lap. Chat, do your thing!"
+      }
+    },
     "world-6-level-01": {
       "title": "Free Money (Terms Apply)",
       "description": "Mr. Feast is giving away coins! Carry them to the exit to keep them. Die and you drop the ones you grabbed since the last flag or the start. Booths sell help. You never need to buy any.",
@@ -369,6 +425,67 @@
       },
       "shifts": {
         "show-open": "OOF SHIFT! Mr. Feast says: grab the coins!"
+      }
+    },
+    "world-6-level-02": {
+      "title": "Highway Robbery",
+      "description": "Two roads to the same door. The low road is safe and pays one coin. The high road pays ten, over the spikes. Mr. Feast says both are fine.",
+      "signs": {
+        "rich-sign": "Rich road ↑",
+        "easy-sign": "Easy road →",
+        "still-one": "Still 1 coin"
+      },
+      "shifts": {
+        "show-open": "OOF SHIFT! Mr. Feast: easy road pays 1, rich road pays 10!"
+      }
+    },
+    "world-6-level-03": {
+      "title": "The Floor Is Lava (On Cue)",
+      "description": "Today's task: cross the studio without touching the red floor. Mr. Feast calls it a warm-up. The floor took that personally.",
+      "signs": {
+        "red-means-no": "Red = no",
+        "safe-spot": "Safe spot!"
+      },
+      "shifts": {
+        "show-open": "OOF SHIFT! Mr. Feast: don't touch the red floor!",
+        "speed-round": "OOF SHIFT! Speed round: the floor heats up faster!"
+      }
+    },
+    "world-6-level-04": {
+      "title": "Pick a Door, Any Door",
+      "description": "Three doors, one real exit. Mr. Feast promises the coins point the right way. Mr. Feast promises a lot of things.",
+      "signs": {
+        "door-1-sign": "Door 1",
+        "follow-money": "Follow the money",
+        "door-2-sign": "Door 2",
+        "door-3-sign": "Door 3"
+      },
+      "shifts": {
+        "show-open": "OOF SHIFT! Mr. Feast: pick a door! The coins know the way."
+      }
+    },
+    "world-6-level-05": {
+      "title": "Last Pip Standing",
+      "description": "The final round! Mr. Feast hung a prize door over the arena and promised it to the last Pip standing. The arena has other plans.",
+      "signs": {
+        "prize-sign": "Prize below!",
+        "net-sign": "Safety net ↑"
+      },
+      "shifts": {
+        "show-open": "OOF SHIFT! Mr. Feast: final round! Last Pip standing wins.",
+        "round-1": "OOF SHIFT! The floor is leaving. Keep up!",
+        "finale": "OOF SHIFT! And here comes the prize door!"
+      }
+    },
+    "world-7-level-01": {
+      "title": "Cold Feet",
+      "description": "Five small rooms, freshly painted. Please wipe your feet on the way in.",
+      "signs": {
+        "c1-day-one": "Day 1. Be brave.",
+        "c2-certified": "Floor: certified",
+        "c3-both-work": "Both doors work",
+        "c4-knock": "Please knock",
+        "c5-honest": "Last room. Honest."
       }
     }
   }

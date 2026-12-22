@@ -44,7 +44,8 @@ en/                English, the source language
   levels.json      world names, level titles and descriptions, signs, OOF SHIFT banners, quizzes (generated, see below)
   voice.json       what Pip says (shown in a speech bubble)
   roast.json       cheekier lines for Roast mode, an opt-in setting (optional)
-bn/  hi/  ar/      Bangla, Hindi, Arabic: the same files
+  host.json        what the quiz host says on quiz levels (optional)
+bn/  hi/  ar/  ur/  Bangla, Hindi, Arabic, Urdu: the same files
 ```
 
 ## How the game uses these files

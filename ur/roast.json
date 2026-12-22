@@ -1,0 +1,51 @@
+{
+  "death": {
+    "roast-death-01": "ہاتھ ابھی کچے ہیں تیرے۔",
+    "roast-death-02": "واہ! کیا شان سے مرا ہے تو!",
+    "roast-death-03": "پھر وہی کہانی، پھر تو ڈھیر۔",
+    "roast-death-04": "انگلیاں چھٹی پر ہیں کیا؟",
+    "roast-death-05": "جمپ کا بٹن بھی ہوتا ہے، پتا ہے نا؟",
+    "roast-death-06": "زبردست! ایک بار اور کر کے دکھا۔",
+    "roast-death-07": "فرش کو بھی درد ہوا ہوگا۔",
+    "roast-death-08": "جیت کے دکھا، ہمت ہے تو!",
+    "roast-death-09": "گیا تو کام سے!",
+    "roast-death-10": "ڈبل چیلنج ہے، واپس آ!",
+    "roast-death-11": "اوئے، ہوا نکل گئی؟",
+    "roast-death-12": "آج تجھے نہیں چھوڑوں گا۔"
+  },
+  "falling": {
+    "roast-falling-01": "نیچے کیا ڈھونڈنے گیا تھا؟",
+    "roast-falling-02": "اڑنا آتا نہیں، پھر بھی کود گیا؟",
+    "roast-falling-03": "گڑھے کو میرا سلام کہنا۔",
+    "roast-falling-04": "گریویٹی ایک، تو زیرو۔",
+    "roast-falling-05": "وہ گیا تو! ٹاٹا!",
+    "roast-falling-06": "پیراشوٹ گھر بھول آیا؟"
+  },
+  "trap-surprise": {
+    "roast-trap-surprise-01": "پکڑا گیا! ہاہا!",
+    "roast-trap-surprise-02": "اتنی جلدی بھروسا کر لیتا ہے؟",
+    "roast-trap-surprise-03": "پھندا دیکھا اور پاؤں رکھ دیا؟",
+    "roast-trap-surprise-04": "اُلو بنا دیا! کیسا لگا؟",
+    "roast-trap-surprise-05": "پھنس گیا! آگے بھی پھنسے گا۔",
+    "roast-trap-surprise-06": "بورڈ پڑھنا سیکھ لے بھائی۔"
+  },
+  "repeated-deaths": {
+    "roast-repeated-deaths-01": "بریک لے لے، چائے پی لے۔",
+    "roast-repeated-deaths-02": "پھر سے؟ تو تو لیجنڈ ہے یار!",
+    "roast-repeated-deaths-03": "کھیل رہا ہے یا رونے کی پریکٹس؟",
+    "roast-repeated-deaths-04": "مرنے کا ریکارڈ بنائے گا کیا؟",
+    "roast-repeated-deaths-05": "میں تو گنتی بھول گیا۔ شاباش۔",
+    "roast-repeated-deaths-06": "اب تو لیول بھی تجھ سے تھک گیا۔",
+    "roast-repeated-deaths-07": "آج رات تیری نیند اڑا دوں گا!",
+    "roast-repeated-deaths-08": "بھائی، آج تیرا دن نہیں ہے۔",
+    "roast-repeated-deaths-09": "فون رکھ، تھوڑا رو لے۔",
+    "roast-repeated-deaths-10": "ہار مت مان، مزہ آ رہا ہے۔"
+  },
+  "level-complete": {
+    "roast-level-complete-01": "آخرکار! میں تو بوڑھا ہو گیا۔",
+    "roast-level-complete-02": "ہو گیا؟ چل، قسمت اچھی تھی۔",
+    "roast-level-complete-03": "اتنا ٹائم لگتا ہے اس میں؟",
+    "roast-level-complete-04": "ارے واہ! تو نے کر دکھایا؟",
+    "roast-level-complete-05": "اب زیادہ ہوا میں مت اڑ۔"
+  }
+}
