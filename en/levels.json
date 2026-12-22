@@ -636,6 +636,71 @@
         "last-lap": "OOF SHIFT! Last lap. Chat, do your thing!"
       }
     },
+    "world-5-level-06": {
+      "title": "Green Wave",
+      "description": "iGoFast found a road where every light is green. The road has spikes instead of lights. Chat says that counts.",
+      "signs": {
+        "easy-sign": "Chat: easy mode",
+        "clip-sign": "Chat: clip that!",
+        "ten-sign": "Chat: 10/10 run"
+      },
+      "shifts": {
+        "green-lights": "OOF SHIFT! Green lights all the way. Allegedly."
+      }
+    },
+    "world-5-level-07": {
+      "title": "Chat Is Typing",
+      "description": "Five rooms and one very excited chat. iGoFast asked them to calm down. They typed faster.",
+      "signs": {
+        "c1-hi": "Chat: hi!!!",
+        "c2-ride": "Chat: free ride",
+        "c3-low": "Chat: low effort",
+        "c4-first": "Chat: first!",
+        "c5-boss": "Chat: final boss"
+      },
+      "shifts": {
+        "c1-typing": "OOF SHIFT! Chat is typing..."
+      }
+    },
+    "world-5-level-08": {
+      "title": "Speed Bumps",
+      "description": "iGoFast put speed bumps on the track to keep everyone safe. They were installed from above, a bit late and with a lot of feeling.",
+      "signs": {
+        "safety-sign": "Safety first!",
+        "brakes-sign": "Chat: no brakes",
+        "made-it-sign": "Chat: you made it!"
+      },
+      "shifts": {
+        "bumps-open": "OOF SHIFT! New safety feature. Chat voted for it."
+      }
+    },
+    "world-5-level-09": {
+      "title": "Emote Storm",
+      "description": "iGoFast switched chat to emote-only mode. Five rooms, a lot of feelings and no slow mode.",
+      "signs": {
+        "c1-hi": "Chat: hi!",
+        "c2-www": "Chat: W W W",
+        "c3-mods": "Mods: asleep",
+        "c4-safe": "Safe space",
+        "c5-gg": "Chat: GG?"
+      },
+      "shifts": {
+        "emotes-on": "OOF SHIFT! Emote-only mode is on. Chat is very excited."
+      }
+    },
+    "world-5-level-10": {
+      "title": "World Record Attempt",
+      "description": "The big one: a world record attempt, live, with the whole chat watching. iGoFast already wrote the victory post.",
+      "signs": {
+        "pace-sign": "WR pace!",
+        "split-sign": "Chat: no way",
+        "finish-sign": "Finish line",
+        "record-sign": "New record?"
+      },
+      "shifts": {
+        "record-run": "OOF SHIFT! Record run. No pressure, everyone is watching."
+      }
+    },
     "world-6-level-01": {
       "title": "Free Money (Terms Apply)",
       "description": "Mr. Feast is giving away coins! Carry them to the exit to keep them. Die and you drop the ones you grabbed since the last flag or the start. Booths sell help. You never need to buy any.",
@@ -696,6 +761,82 @@
         "show-open": "OOF SHIFT! Mr. Feast: final round! Last Pip standing wins.",
         "round-1": "OOF SHIFT! The floor is leaving. Keep up!",
         "finale": "OOF SHIFT! And here comes the prize door!"
+      }
+    },
+    "world-6-level-06": {
+      "title": "Ten Seconds in the Vault",
+      "description": "Mr. Feast opened his vault and said take whatever you like. He did not say for how long. He never does.",
+      "signs": {
+        "vault-sign": "Mr. Feast's vault",
+        "take-time": "Take your time",
+        "no-refunds": "No refunds"
+      },
+      "shifts": {
+        "show-open": "OOF SHIFT! Mr. Feast: the vault is open. Help yourself!",
+        "vault-lock": "OOF SHIFT! The vault locks. You have ten seconds. Ish.",
+        "time-up": "OOF SHIFT! Time's up! The vault keeps the change."
+      }
+    },
+    "world-6-level-07": {
+      "title": "House Rules (Subject to Change)",
+      "description": "Mr. Feast wrote one simple rule for this round. Then he found a pen that still works.",
+      "signs": {
+        "rule-one": "Rule 1: have fun",
+        "rules-final": "Rules are final",
+        "almost-there": "Almost there!"
+      },
+      "shifts": {
+        "show-open": "OOF SHIFT! Mr. Feast: one simple rule today. Reach the door!",
+        "rule-ice": "OOF SHIFT! New rule: the floor is now ice. Good luck!",
+        "door-swap": "OOF SHIFT! New rule: the door and the saw swap seats!"
+      }
+    },
+    "world-6-level-08": {
+      "title": "Just One More Coin",
+      "description": "Mr. Feast left coins all over the studio with a note that says take what you like. There is a second note. Nobody reads the second note.",
+      "signs": {
+        "no-catch": "No catch",
+        "sturdy-bridge": "Sturdy bridge",
+        "last-one": "Last one, promise"
+      },
+      "shifts": {
+        "show-open": "OOF SHIFT! Mr. Feast: every coin is free today!",
+        "price-1": "OOF SHIFT! Free coin! And here is the bill.",
+        "price-2": "OOF SHIFT! Greedy! Mr. Feast sold the bridge to pay you.",
+        "price-3": "OOF SHIFT! Greedy! Mr. Feast sends your change."
+      }
+    },
+    "world-6-level-09": {
+      "title": "The Wheel Deal",
+      "description": "Tonight on Mr. Feast: the prize wheels! Every spin is a winner, says Mr. Feast, who has never spun one.",
+      "signs": {
+        "spin-to-win": "Spin to win!",
+        "out-of-order": "Out of order",
+        "twice-the-fun": "Twice the fun",
+        "free-spin-sign": "Free spin!"
+      },
+      "shifts": {
+        "show-open": "OOF SHIFT! Mr. Feast: spin to win! Round and round we go!",
+        "wheel-fixed": "OOF SHIFT! Good news! Mr. Feast fixed the wheel!"
+      }
+    },
+    "world-6-level-10": {
+      "title": "The Grand Prize Is All Yours",
+      "description": "The season finale! Every trick of the season is back for one last show. The grand prize is huge. Mr. Feast insists you keep it.",
+      "signs": {
+        "last-episode": "Last episode",
+        "still-free": "Still free!",
+        "hot-seat": "Hot seat",
+        "cash-out-sign": "Cash out here",
+        "grand-prize-sign": "Grand prize →",
+        "roll-credits": "Roll credits"
+      },
+      "shifts": {
+        "show-open": "OOF SHIFT! Mr. Feast: season finale! Everything is back!",
+        "round-1": "OOF SHIFT! Stagehands, clear the set!",
+        "bridge-in": "OOF SHIFT! Roll out the bridge!",
+        "delivery": "OOF SHIFT! Mr. Feast: the grand prize! Catch!",
+        "season-end": "OOF SHIFT! The real prize was the friends we made!"
       }
     },
     "world-7-level-01": {
@@ -802,7 +943,8 @@
         "c2-plan-b": "Plan B",
         "c3-plan-c": "Plan C",
         "c4-plan-d": "Plan D",
-        "c5-plan-z": "Plan Z"
+        "c5-plan-e": "Plan E",
+        "c6-plan-z": "Plan Z"
       }
     }
   }
