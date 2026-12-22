@@ -283,6 +283,71 @@
         "works-now": "It works now"
       }
     },
+    "world-3-level-06": {
+      "title": "Swap Meet",
+      "description": "The glitch runs a flea market now. Everything is up for trade and nothing comes with a receipt.",
+      "signs": {
+        "c1-like-new": "Bridge: like new",
+        "c2-barely-used": "Door, barely used",
+        "c3-plank-day": "Plank of the day",
+        "c4-two-for-one": "Two for one",
+        "c5-last-call": "Last call"
+      },
+      "shifts": {
+        "c1-swap": "OOF SHIFT! Everything must go!",
+        "c2-swap": "OOF SHIFT! Fair trade.",
+        "c3-swap": "OOF SHIFT! Plank delivered.",
+        "c3-undo": "OOF SHIFT! Return to sender.",
+        "c4-swap": "OOF SHIFT! Trade accepted.",
+        "c5-swap": "OOF SHIFT! Sold!",
+        "c5-undo": "OOF SHIFT! Refund approved."
+      }
+    },
+    "world-3-level-07": {
+      "title": "Paste Special",
+      "description": "Somebody copied the first half of this level and pasted it upside down. They swear it is the exact same level.",
+      "signs": {
+        "original": "Original",
+        "copy-below": "Copy: 100% same",
+        "undo-disabled": "Ctrl+Z: off"
+      }
+    },
+    "world-3-level-08": {
+      "title": "Reply All",
+      "description": "The pads in these rooms run on office email. Everybody gets forwarded and nobody reads the whole thread.",
+      "signs": {
+        "c1-inbox": "Inbox (3)",
+        "c2-out-of-office": "Out of office",
+        "c3-read-receipt": "Read receipt",
+        "c4-spam": "Spam folder",
+        "c5-inbox-zero": "Inbox zero"
+      }
+    },
+    "world-3-level-09": {
+      "title": "Lag Spike",
+      "description": "Five rooms hosted on the cheapest server in the dimension. Please do not press anything twice.",
+      "signs": {
+        "c1-ping": "Ping: 999",
+        "c2-buffering": "Buffering...",
+        "c3-please-wait": "Please wait",
+        "c4-frame-skip": "Frame skip",
+        "c5-wifi": "Wi-Fi: 1 bar"
+      }
+    },
+    "world-3-level-10": {
+      "title": "Ctrl+Alt+Defeat",
+      "description": "The final build of the Glitch Dimension. Every known bug made it in. The release notes just say: works on my machine.",
+      "signs": {
+        "final-build": "Final build",
+        "elevator-fixed": "Elevator (fixed)",
+        "bridge-v2": "Bridge v2.0",
+        "patch-notes": "Patch notes",
+        "just-walk-in": "Just walk in"
+      },
+      "shifts": {
+        "redo": "OOF SHIFT! Undoing the undo."
+      }
+    },
     "world-4-level-01": {
       "title": "Drop Everything",
       "description": "Welcome to the street quiz. Professor Tuku asks, you answer by walking through a door. Around here everything falls. Even grades.",
@@ -642,6 +707,102 @@
         "c3-both-work": "Both doors work",
         "c4-knock": "Please knock",
         "c5-honest": "Last room. Honest."
+      }
+    },
+    "world-7-level-02": {
+      "title": "Fine Print",
+      "description": "Five rooms, five floors and one very tired lawyer. Sign here, here and here.",
+      "signs": {
+        "c1-made-it": "You made it!",
+        "c2-jump-for-joy": "Jump for joy!",
+        "c3-solid-rock": "Solid rock →",
+        "c4-penthouse": "Penthouse →",
+        "c5-signed": "Signed. Sealed."
+      }
+    },
+    "world-7-level-03": {
+      "title": "Playing Hard to Get",
+      "description": "The exit is not ready to commit. Give it some space.",
+      "signs": {
+        "exit-close": "Exit: 10 m →",
+        "last-stop": "Last stop!",
+        "no-really": "No, this one"
+      }
+    },
+    "world-7-level-04": {
+      "title": "Double Take",
+      "description": "Five rooms and a lot of doors that look alike. It runs in the family.",
+      "signs": {
+        "c1-one-door": "One door. Promise.",
+        "c2-bogo": "Buy one, get one",
+        "c3-twins": "Twins! Cute.",
+        "c4-floor-seats": "Floor seats only",
+        "c5-way-out": "This way out →"
+      }
+    },
+    "world-7-level-05": {
+      "title": "Copycat",
+      "description": "Five rooms, each with a door. Some of them have a bit more door than they need.",
+      "signs": {
+        "c1-approx": "Doors: 1 (approx.)",
+        "c2-rent": "Doors for rent",
+        "c3-back-soon": "Back in 5 min",
+        "c4-not-a-door": "Not a door",
+        "c5-home": "Home sweet home"
+      }
+    },
+    "world-7-level-06": {
+      "title": "Rush Job",
+      "description": "The ceiling has a meeting with the floor in a few seconds. You are on the agenda.",
+      "signs": {
+        "c1-headroom": "High ceilings",
+        "c2-rest-stop": "Rest stop",
+        "c3-express-lane": "Shortcut",
+        "c4-nearest": "Nearest exit",
+        "c5-overtime": "Unpaid overtime"
+      }
+    },
+    "world-7-level-07": {
+      "title": "Moving Day",
+      "description": "The door is moving out. It found a lovely new place, then another, then another. Please do not help it pack.",
+      "signs": {
+        "do-not-disturb": "Do not disturb",
+        "that-way": "It went that way →",
+        "new-address": "New address"
+      }
+    },
+    "world-7-level-08": {
+      "title": "Shell Game",
+      "description": "Five rooms, a few boxes and one very quick door. Step right up. The house always wins.",
+      "signs": {
+        "c1-step-up": "Step right up!",
+        "c2-no-peeking": "No peeking",
+        "c3-vip": "VIP boxes",
+        "c4-fair": "Totally fair",
+        "c5-final-offer": "Final offer"
+      }
+    },
+    "world-7-level-09": {
+      "title": "Round Trip",
+      "description": "A pleasant walk to the door at the end of the road. Pack light.",
+      "signs": {
+        "door-far": "Door: 2 km →",
+        "almost": "Almost!",
+        "no-returns": "No returns"
+      },
+      "shifts": {
+        "forgot-keys": "OOF SHIFT! The door forgot its keys."
+      }
+    },
+    "world-7-level-10": {
+      "title": "Exit Strategy",
+      "description": "The door has had enough of you. It wrote a plan, a backup plan and a few more. It is very committed.",
+      "signs": {
+        "c1-plan-a": "Plan A",
+        "c2-plan-b": "Plan B",
+        "c3-plan-c": "Plan C",
+        "c4-plan-d": "Plan D",
+        "c5-plan-z": "Plan Z"
       }
     }
   }
