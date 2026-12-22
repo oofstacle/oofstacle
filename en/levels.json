@@ -127,6 +127,109 @@
         "clock-in": "Clock in →"
       }
     },
+    "world-2-level-02": {
+      "title": "No Standing",
+      "description": "Welcome to the packing floor. The belts are on, the boss is out and the gym membership is free.",
+      "signs": {
+        "days-safe": "Days safe: 0",
+        "waiting-area": "Waiting area",
+        "free-gym": "Free gym",
+        "express-lane": "Express lane",
+        "fragile": "Fragile"
+      }
+    },
+    "world-2-level-03": {
+      "title": "Going Up",
+      "description": "The lift has been out of order since 1998. Please take the stairs. There are no stairs.",
+      "signs": {
+        "helmets": "Helmets optional",
+        "out-of-order": "Lift: out of order",
+        "built-1952": "Built in 1952"
+      }
+    },
+    "world-2-level-04": {
+      "title": "Personal Space",
+      "description": "Five rooms where the walls move. HR says they are just being friendly.",
+      "signs": {
+        "c1-push": "Push to start",
+        "c2-recycling": "Recycling",
+        "c3-headroom": "Headroom: plenty",
+        "c4-bridge-break": "Bridge: on break",
+        "c5-unpaid": "Overtime: unpaid"
+      }
+    },
+    "world-2-level-05": {
+      "title": "Press Here",
+      "description": "Five rooms, five hydraulic presses. The presses have never missed a day of work. Neither has the cleaner.",
+      "signs": {
+        "c1-press-here": "Press here",
+        "c2-staff-lift": "Staff lift",
+        "c3-going-up": "Top floor: snacks",
+        "c4-helmets": "Helmets: sold out",
+        "c5-last-room": "Almost home time"
+      }
+    },
+    "world-2-level-06": {
+      "title": "Overtime",
+      "description": "Five o'clock. Bag packed, coat on, one corridor between you and the weekend. Management has other plans.",
+      "signs": {
+        "home-time": "Home time!",
+        "punch-out": "Punch out"
+      },
+      "shifts": {
+        "overtime": "OOF SHIFT! Mandatory overtime."
+      }
+    },
+    "world-2-level-07": {
+      "title": "Door on the Line",
+      "description": "Five rooms at the end of the assembly line. Some of the doors are real. The rest are on strike.",
+      "signs": {
+        "c1-this-way": "This way out",
+        "c2-now-boarding": "Now boarding",
+        "c3-pick-one": "Pick a door",
+        "c4-express": "Express door",
+        "c5-promise": "Last door, honest"
+      },
+      "shifts": {
+        "c1-shift": "OOF SHIFT! The line is running.",
+        "c2-shift": "OOF SHIFT! Door coming through.",
+        "c3-shift": "OOF SHIFT! Doors are mixing.",
+        "c4-shift": "OOF SHIFT! Express delivery.",
+        "c5-shift": "OOF SHIFT! Last door of the day."
+      }
+    },
+    "world-2-level-08": {
+      "title": "Quality Control",
+      "description": "Today's product is you. Every product gets a stamp, a scan and a firm hug from the press. Smile for the camera.",
+      "signs": {
+        "fragile": "Handle with care",
+        "break-room": "Break room",
+        "ship-it": "Ship it",
+        "returns": "Returns"
+      }
+    },
+    "world-2-level-09": {
+      "title": "Hazard Pay",
+      "description": "Five rooms, five floors with a temper. The union has been informed. The floors have been informed too. They do not care.",
+      "signs": {
+        "c1-free-massage": "Free massage",
+        "c2-penthouse": "Penthouse",
+        "c3-two-for-one": "Two for one",
+        "c4-canteen": "Rooftop canteen",
+        "c5-night-shift": "Night shift"
+      }
+    },
+    "world-2-level-10": {
+      "title": "Everything Must Go",
+      "description": "The factory is closing for good. Everything must go: the belts, the lasers, the presses and, if possible, you.",
+      "signs": {
+        "closing-down": "Closing down",
+        "hard-hats": "Hard hat area",
+        "pancake-day": "Pancake day",
+        "way-out": "Way out",
+        "lights-off": "Lights off, please"
+      }
+    },
     "world-3-level-01": {
       "title": "Ceiling Fan",
       "description": "Welcome to the Glitch Dimension. Physics is on a short break. Nobody knows when it comes back.",
