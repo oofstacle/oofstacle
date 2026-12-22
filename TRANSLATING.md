@@ -183,6 +183,7 @@ Every key of `en/ui.json` must be translated (same keys, same `{placeholders}`).
 | `hud.*` | The in-game bar: `hud.levelTag` is "world-level" (like "1-3"); `hud.touch*` are the names of the on-screen touch buttons. | 16 |
 | `pause.resume`, `pause.restart`, `pause.levelSelect`, `pause.settings`, `pause.mainMenu` | Pause screen buttons. | 20 |
 | `pause.title`, `pause.quip.*` | Pause screen title and its rotating one-line joke. | 80 / 60 |
+| `cagePower.*` | Powers the player can buy inside a cage set (a level made of several fixed screens, the "cages"). `skip` (skip this cage, paid in coins) and `slow` (slow time in this cage, paid in bolts) are pause buttons; the game adds the price after them. The rest are short notes that pop up when a press buys nothing: `hold` (the small HUD button must be held down to buy), `broke.coins` / `broke.bolts` (the wallet is short), `used` (this run already used it up; a restart gives a new run), `active` (time is already slow), `notNow` (Pip is dying or the next cage is coming). | 14 for `skip` and `slow`, 24 otherwise |
 | `complete.next`, `complete.replay`, `complete.levelSelect` | Level-complete buttons. | 20 |
 | `complete.deathsLabel`, `complete.timeLabel` | Tiny labels under the big numbers. | 12 |
 | `complete.newBest`, `complete.firstClear`, `complete.bestTime` | Badges next to the time. | 18 / 18 / 24 |

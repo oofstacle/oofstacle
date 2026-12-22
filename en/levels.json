@@ -127,6 +127,59 @@
         "clock-in": "Clock in →"
       }
     },
+    "world-3-level-01": {
+      "title": "Ceiling Fan",
+      "description": "Welcome to the Glitch Dimension. Physics is on a short break. Nobody knows when it comes back.",
+      "signs": {
+        "gravity-on-duty": "Gravity: on duty",
+        "free-rides": "Free rides",
+        "puddle-dry": "Puddle (dry)",
+        "another-puddle": "Also dry"
+      }
+    },
+    "world-3-level-02": {
+      "title": "Upside Downstairs",
+      "description": "Five small rooms, back from the repair shop. Nobody checked which way up they go.",
+      "signs": {
+        "c1-ceiling-tested": "Ceiling: tested",
+        "c2-this-side-up": "This side up",
+        "c3-bridge-next-year": "Bridge: next year",
+        "c4-roof": "Roof: 100% roof",
+        "c5-almost-upright": "Almost upright"
+      }
+    },
+    "world-3-level-03": {
+      "title": "Copy, Paste, Oops",
+      "description": "Somebody copied this level and pasted it a little wrong. Then pressed undo. Then pasted again.",
+      "signs": {
+        "fast-travel": "Fast travel",
+        "elevator-beta": "Elevator (beta)",
+        "free-spikes": "Free spikes"
+      },
+      "shifts": {
+        "undo": "OOF SHIFT! Someone pressed undo."
+      }
+    },
+    "world-3-level-04": {
+      "title": "Drop the Beat",
+      "description": "Five rooms, one playlist. The DJ is gravity, and the DJ takes no requests.",
+      "signs": {
+        "c1-dance-floor": "Dance floor",
+        "c2-skylight": "Skylight",
+        "c3-staff-only": "Staff only",
+        "c4-easy-mode": "Easy mode",
+        "c5-encore": "Encore!"
+      }
+    },
+    "world-3-level-05": {
+      "title": "Turn It Off and On Again",
+      "description": "Support says to turn it off and on again. The level heard that and took it personally.",
+      "signs": {
+        "out-of-order": "Out of order",
+        "ticket-404": "Ticket #404",
+        "works-now": "It works now"
+      }
+    },
     "world-4-level-01": {
       "title": "Drop Everything",
       "description": "Welcome to the street quiz. Professor Tuku asks, you answer by walking through a door. Around here everything falls. Even grades.",
