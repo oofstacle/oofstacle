@@ -7,19 +7,27 @@
     "roast-death-05": "زر القفز موجود، سمعت به؟",
     "roast-death-06": "إعادة سريعة، كأنك مستعجل.",
     "roast-death-07": "حتى الأرض تألمت من أجلك.",
-    "roast-death-08": "أتحداك أن تفوز. هيا، جرّب!"
+    "roast-death-08": "أتحداك أن تفوز. هيا، جرّب!",
+    "roast-death-09": "انتهى أمرك!",
+    "roast-death-10": "أتحداك مرتين. ارجع!",
+    "roast-death-11": "ماذا؟ هل فرغ هواؤك؟",
+    "roast-death-12": "لن أتركك اليوم."
   },
   "falling": {
     "roast-falling-01": "ماذا كنت تبحث عنه في الأسفل؟",
     "roast-falling-02": "الطيران ليس من مهاراتك.",
     "roast-falling-03": "سلّم لي على الحفرة.",
-    "roast-falling-04": "الجاذبية واحد، وأنت صفر."
+    "roast-falling-04": "الجاذبية واحد، وأنت صفر.",
+    "roast-falling-05": "وها أنت تسقط! وداعًا!",
+    "roast-falling-06": "هل نسيت المظلة؟"
   },
   "trap-surprise": {
     "roast-trap-surprise-01": "وقعت في الفخ! هاها!",
     "roast-trap-surprise-02": "تصدّق أي شيء بسهولة؟",
     "roast-trap-surprise-03": "رأيت الفخ ودست عليه؟ عبقري!",
-    "roast-trap-surprise-04": "ضحكت عليك! كيف الشعور؟"
+    "roast-trap-surprise-04": "ضحكت عليك! كيف الشعور؟",
+    "roast-trap-surprise-05": "أمسكتك! وسأفعلها ثانية.",
+    "roast-trap-surprise-06": "تعلّم قراءة اللافتات."
   },
   "repeated-deaths": {
     "roast-repeated-deaths-01": "خذ استراحة واشرب كوب شاي.",
@@ -27,11 +35,17 @@
     "roast-repeated-deaths-03": "هل تلعب أم تتدرب على البكاء؟",
     "roast-repeated-deaths-04": "تحاول تحطم رقم الموت؟",
     "roast-repeated-deaths-05": "نسيت العد. إنجاز!",
-    "roast-repeated-deaths-06": "حتى المرحلة ملت من محاولاتك."
+    "roast-repeated-deaths-06": "حتى المرحلة ملت من محاولاتك.",
+    "roast-repeated-deaths-07": "سأحرمك النوم الليلة!",
+    "roast-repeated-deaths-08": "ليس يومك يا صديقي.",
+    "roast-repeated-deaths-09": "اترك الهاتف وابكِ قليلًا.",
+    "roast-repeated-deaths-10": "لا تستسلم، أنا مستمتع."
   },
   "level-complete": {
     "roast-level-complete-01": "أخيرًا! كدت أشيخ وأنا أنتظر.",
     "roast-level-complete-02": "فزت؟ الحظ وقف معك اليوم.",
-    "roast-level-complete-03": "كل هذا الوقت لمرحلة واحدة؟"
+    "roast-level-complete-03": "كل هذا الوقت لمرحلة واحدة؟",
+    "roast-level-complete-04": "حقًا؟ فعلتها أخيرًا؟",
+    "roast-level-complete-05": "لا تغترّ الآن."
   }
 }

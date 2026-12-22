@@ -41,8 +41,8 @@ groups it uses: most levels have no `questions`, `answers` or `facts`.
 
 | Key | Where it appears | Limit |
 | --- | --- | --- |
-| `worlds.<id>.name` | The world tabs at the top of the level select screen, and "<world> cleared!" on the level-complete screen. A tab is about 150 points wide. | 24 |
-| `worlds.<id>.description` | One line under the level cards when a world tab is selected. | 80 |
+| `worlds.<id>.name` | The world cards on the world screen (two short lines on a card about 150 points wide), the world's name above its level cards, and "<world> cleared!" on the level-complete screen. | 24 |
+| `worlds.<id>.description` | One line under the cards when a world card is chosen on the world screen, and on the level select screen. | 80 |
 | `levels.<id>.title` | Level cards (two short lines), the in-game title pill at the top, the intro card when a level starts, the pause screen and "Next up: …" in the main menu. Titles are puns; translate the joke, not the words. | 40 |
 | `levels.<id>.description` | The intro card at the start of a level (about five short lines) and the info line on the level select screen. It hints at the level's trick without spoiling it. | 200 |
 | `levels.<id>.signs.<id>` | A small wooden sign standing in the level, about 70 points wide: two very short lines. Arrows such as → and ↑ point at real things in the level; keep them. The game breaks the line at a space wherever the first line fills up, so join words that must stay on one line with a no-break space (U+00A0, written `\u00a0` in the file): an arrow and its word (`"→\u00a0walk ↑\u00a0jump"`), or two words that read wrong apart (`"لا\u00a0بأس"`: "لا" alone at the end of a line reads "no"). It counts as one character. | 18 |
@@ -139,7 +139,8 @@ Every key of `en/ui.json` must be translated (same keys, same `{placeholders}`).
 | `menu.version` | The tiny version label, e.g. "v0.1.0". | 16 |
 | `menu.quip.*` | Rotating one-line jokes at the bottom of the main menu (`{count}` = total deaths). | 60 |
 | `common.*` | Small shared words: On / Off switches, Back, Loading…. | 16 |
-| `levelSelect.*` | The level select screen: title, locked hints, empty-world message, progress. | 24 for the title, 80 otherwise |
+| `levelSelect.*` | The level select screen: title, locked hints, empty-world message, progress. The locked hints also show on the world screen. | 24 for the title, 80 otherwise |
+| `worldSelect.*` | The world screen, where the player picks a world before its levels. `title` is the screen title. `earnButton` is a button under the worlds that opens the worlds where you earn coins to spend on powers: a short, friendly question. `earn` is the title of that page (a short verb or noun). `soon` sits on a world with no levels yet. `progress` ("7/10") and `hardcoreCount` sit at the foot of a small card: keep them as short as English. `lockedCount` says how many more levels open a world (`.one` is the form for 1). | 24 for the title, 28 for `earnButton`, 12 for `earn`, 18 for `soon`, 40 for `lockedCount` |
 | `settings.*` | Settings screen row labels and buttons (`settings.hint` is the one-line note at the bottom). `settings.roast` is the label of the Roast mode switch (see roast.json above). | 24 (hint: 60) |
 | `howto.*` | The How to Play screen: section titles, key names on keycaps (`howto.key.*`, 10), the short labels on the touch diagram (`howto.jumpShort`, 10), and four one-line rules (`howto.beat.*`, 48). | 80 unless noted |
 | `hud.*` | The in-game bar: `hud.levelTag` is "world-level" (like "1-3"); `hud.touch*` are the names of the on-screen touch buttons. | 16 |

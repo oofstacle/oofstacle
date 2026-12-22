@@ -7,19 +7,27 @@
     "roast-death-05": "মামা, জাম্প বাটনটা চিনিস তো?",
     "roast-death-06": "এইভাবে মরলে মরাও লজ্জা পায়।",
     "roast-death-07": "বাহ্! কী সুন্দর মরলি!",
-    "roast-death-08": "চোখ খুইলা খেল, মামা।"
+    "roast-death-08": "চোখ খুইলা খেল, মামা।",
+    "roast-death-09": "তোরে খাইছি রে!",
+    "roast-death-10": "তোরে ডাবল চ্যালেঞ্জ, আবার আয়!",
+    "roast-death-11": "কিরে, হাওয়া বের হইয়া গেল?",
+    "roast-death-12": "আজ তোরে ছাড়তেছি না।"
   },
   "falling": {
     "roast-falling-01": "নিচে কী খুঁজতে গেলি?",
     "roast-falling-02": "উড়তে শিখিস নাই, লাফ দিলি ক্যান?",
     "roast-falling-03": "যা, নিচে গিয়া ঘুরে আয়।",
-    "roast-falling-04": "গর্তটারে আমার সালাম দিস।"
+    "roast-falling-04": "গর্তটারে আমার সালাম দিস।",
+    "roast-falling-05": "ওই যে গেলি! টা টা!",
+    "roast-falling-06": "প্যারাসুট আনিস নাই?"
   },
   "trap-surprise": {
     "roast-trap-surprise-01": "ধরা খাইছিস! হা হা!",
     "roast-trap-surprise-02": "এত সহজে বিশ্বাস করিস ক্যান?",
     "roast-trap-surprise-03": "ফাঁদ দেখলেই পা দিস, না?",
-    "roast-trap-surprise-04": "বোকা বানাইলাম, কেমন লাগে?"
+    "roast-trap-surprise-04": "বোকা বানাইলাম, কেমন লাগে?",
+    "roast-trap-surprise-05": "খাইছস ধরা! আবার খাবি।",
+    "roast-trap-surprise-06": "সাইনবোর্ড পড়তে শিখ, মামা।"
   },
   "repeated-deaths": {
     "roast-repeated-deaths-01": "খেলা ছাইড়া দে, চা খা।",
@@ -27,11 +35,17 @@
     "roast-repeated-deaths-03": "এইটা খেলা, নাকি কান্নার রিহার্সাল?",
     "roast-repeated-deaths-04": "মরার রেকর্ড করবি নাকি?",
     "roast-repeated-deaths-05": "গুনতে গুনতে আমিই ক্লান্ত।",
-    "roast-repeated-deaths-06": "তোর ধৈর্য দেখে লেভেলও ক্লান্ত।"
+    "roast-repeated-deaths-06": "তোর ধৈর্য দেখে লেভেলও ক্লান্ত।",
+    "roast-repeated-deaths-07": "তোর ঘুম হারাম করমু আজকে!",
+    "roast-repeated-deaths-08": "মামা, আজ তোর দিন না।",
+    "roast-repeated-deaths-09": "ফোনটা রাইখা একটু কাইন্দা নে।",
+    "roast-repeated-deaths-10": "ছাড়িস না, আমার মজা লাগতেছে।"
   },
   "level-complete": {
     "roast-level-complete-01": "অবশেষে! ভাবছিলাম বুড়া হইয়া যাবি।",
     "roast-level-complete-02": "পারলি তাহলে! কপাল ভালো।",
-    "roast-level-complete-03": "এইটা পারতে এতক্ষণ লাগে?"
+    "roast-level-complete-03": "এইটা পারতে এতক্ষণ লাগে?",
+    "roast-level-complete-04": "বাপরে! তুই পারলি শেষমেশ?",
+    "roast-level-complete-05": "এইবার বেশি ভাব নিস না।"
   }
 }

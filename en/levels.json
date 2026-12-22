@@ -102,7 +102,7 @@
     },
     "world-1-level-10": {
       "title": "Graduation Day (Bring a Helmet)",
-      "description": "Final exam of the Training Grounds. Everything you learned, in one long, rude walk. Two flags to save your progress.",
+      "description": "Final exam of the Training Grounds. Everything you learned, in one long, rude walk.",
       "signs": {
         "final-exam": "Final exam",
         "almost": "Almost!"
@@ -361,7 +361,7 @@
     },
     "world-6-level-01": {
       "title": "Free Money (Terms Apply)",
-      "description": "Mr. Feast is giving away coins! Carry them to the exit to keep them. Die and you drop the ones you grabbed since the last flag. Booths sell help. You never need to buy any.",
+      "description": "Mr. Feast is giving away coins! Carry them to the exit to keep them. Die and you drop the ones you grabbed since the last flag or the start. Booths sell help. You never need to buy any.",
       "signs": {
         "free-money": "Free money!",
         "net-sign": "Safety net ↑",
