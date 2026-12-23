@@ -1127,6 +1127,19 @@
         "c4-welcome": "You're welcome",
         "c5-shift": "Shift ends here"
       }
+    },
+    "world-11-level-04": {
+      "title": "Same Room, New Labels",
+      "description": "We only changed the labels. Then we changed the changes. The room is fine. The room was always fine.",
+      "signs": {
+        "head-office": "Head office",
+        "labels-1": "Fully labelled",
+        "labels-2": "Labels improved",
+        "labels-3": "Labels fixed",
+        "labels-4": "Fixed the fix",
+        "labels-5": "Fixed for good",
+        "labels-6": "Who fixed this?"
+      }
     }
   }
 }
