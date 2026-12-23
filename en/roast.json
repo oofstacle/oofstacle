@@ -149,5 +149,26 @@
     "roast-grudge-02": "Even the level didn't see that coming.",
     "roast-grudge-03": "Respect. A small one. Tiny.",
     "roast-grudge-04": "Screenshot it. Nobody will believe you."
+  },
+  "w12-open": {
+    "roast-w12-open-01": "One key. I believe in you. Barely."
+  },
+  "w12-lock": {
+    "roast-w12-lock-01": "Keep pushing. Doors love that."
+  },
+  "w12-key": {
+    "roast-w12-key-01": "Don't act like you planned that."
+  },
+  "w12-room": {
+    "roast-w12-room-01": "The room moved on. You haven't."
+  },
+  "w12-death": {
+    "roast-w12-death-01": "A map? You'd die reading it.",
+    "roast-w12-death-02": "Your file needs its own cabinet now.",
+    "roast-w12-death-03": "Death form. Three copies. Sign here."
+  },
+  "w12-clear": {
+    "roast-w12-clear-01": "You wore out your shoes for one signature.",
+    "roast-w12-clear-02": "Approved? The clerk was surely asleep."
   }
 }

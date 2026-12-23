@@ -130,5 +130,26 @@
   },
   "w11-clear": {
     "w11-clear-01": "I beat the buttons. I think."
+  },
+  "w12-open": {
+    "w12-open-01": "One key. How hard can it be?"
+  },
+  "w12-lock": {
+    "w12-lock-01": "Locked. Of course it is."
+  },
+  "w12-key": {
+    "w12-key-01": "Got the key! Now where?"
+  },
+  "w12-room": {
+    "w12-room-01": "This room looked different!"
+  },
+  "w12-death": {
+    "w12-death-01": "I should have drawn a map.",
+    "w12-death-02": "File that one under Ouch.",
+    "w12-death-03": "I died. Now there's paperwork."
+  },
+  "w12-clear": {
+    "w12-clear-01": "Done! And nobody said come tomorrow!",
+    "w12-clear-02": "My file moved! In this office!"
   }
 }
