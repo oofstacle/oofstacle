@@ -1151,6 +1151,19 @@
         "labels-5": "Fixed for good",
         "labels-6": "Who fixed this?"
       }
+    },
+    "world-11-level-05": {
+      "title": "All Hands on Deck",
+      "description": "Every liar in the building came to work today. Nobody told the safety inspector.",
+      "signs": {
+        "c1-keep": "Keep right",
+        "c2-counter": "Counter is closed",
+        "c3-bulbs": "Bulbs on order",
+        "c4-hurry": "Hurry up!",
+        "c5-break": "Break room",
+        "c6-wait": "Wait for it...",
+        "c6-trap": "Huge trap here"
+      }
     }
   }
 }
