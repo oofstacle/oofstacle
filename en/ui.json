@@ -37,6 +37,8 @@
   "levelSelect.cageLine.one": "{count} cage. {text}",
   "levelSelect.lapLine": "{count} laps. {text}",
   "levelSelect.lapLine.one": "{count} lap. {text}",
+  "levelSelect.roomLine": "{count} rooms. {text}",
+  "levelSelect.roomLine.one": "{count} room. {text}",
   "levelSelect.walletFull.coins": "Coins full! Spend some at a booth, then come back for more.",
   "levelSelect.walletFull.bolts": "Bolts full! Spend some at a speed booth, then come back for more.",
   "worldSelect.title": "Choose a World",
