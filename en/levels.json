@@ -1119,6 +1119,23 @@
         "floor-d": "Floor 2",
         "made-it": "You made it!"
       }
+    },
+    "world-9-level-02": {
+      "title": "Pull the Plug",
+      "description": "There is an emergency drain. It has waited years for an emergency.",
+      "signs": {
+        "monday": "Dry by Monday",
+        "drain-1": "Emergency drain",
+        "dry": "Nice and dry",
+        "what-ink": "Ink? What ink?",
+        "drain-2": "Spare drain",
+        "drain-3": "Definitely a drain"
+      },
+      "shifts": {
+        "plug": "OOF SHIFT! Glug, glug.",
+        "came-back": "OOF SHIFT! It came back.",
+        "tap-open": "OOF SHIFT! That was the tap."
+      }
     }
   }
 }
