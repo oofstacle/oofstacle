@@ -1130,6 +1130,22 @@
         "plan-lost": "তুমি হারিয়ে গেছ",
         "final-copy": "ফাইনাল_v2 (কপি)"
       }
+    },
+    "world-12-level-03": {
+      "title": "একদম নিচের ড্রয়ার",
+      "description": "বেরোনোর দরজা একদম নিচে। চাবি একদম উপরে। ফাঁক দেখে পা ফেলো।",
+      "signs": {
+        "jump-higher": "উঁচুতে লাফাও",
+        "not-what-i-meant": "এটা বলিনি তো",
+        "also-a-hole": "এটাও একটা গর্ত",
+        "solid-floor": "শক্ত মেঝে",
+        "the-bottom": "এটাই সবার নিচে",
+        "still-the-bottom": "এখনো সবার নিচে"
+      },
+      "shifts": {
+        "going-down": "OOF SHIFT! নিচে নামছি!",
+        "after-me": "OOF SHIFT! আমার পেছনে এসো!"
+      }
     }
   }
 }

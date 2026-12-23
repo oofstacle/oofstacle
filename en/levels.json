@@ -1131,6 +1131,22 @@
         "plan-lost": "You are lost",
         "final-copy": "Final_v2 (copy)"
       }
+    },
+    "world-12-level-03": {
+      "title": "Bottom Drawer",
+      "description": "The exit is at the very bottom. The key is at the very top. Mind the gaps.",
+      "signs": {
+        "jump-higher": "Just jump higher",
+        "not-what-i-meant": "Not what I meant",
+        "also-a-hole": "Also a hole",
+        "solid-floor": "Solid floor",
+        "the-bottom": "This is the bottom",
+        "still-the-bottom": "Still the bottom"
+      },
+      "shifts": {
+        "going-down": "OOF SHIFT! Going down!",
+        "after-me": "OOF SHIFT! After me!"
+      }
     }
   }
 }

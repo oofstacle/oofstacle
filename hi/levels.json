@@ -1130,6 +1130,22 @@
         "plan-lost": "तुम खो गए हो",
         "final-copy": "फ़ाइनल_v2 (कॉपी)"
       }
+    },
+    "world-12-level-03": {
+      "title": "सबसे नीचे की दराज़",
+      "description": "बाहर का दरवाज़ा सबसे नीचे है। चाबी सबसे ऊपर है। गड्ढों का ध्यान रखना।",
+      "signs": {
+        "jump-higher": "थोड़ा और ऊँचा कूदो",
+        "not-what-i-meant": "मेरा मतलब यह नहीं था",
+        "also-a-hole": "यह भी गड्ढा है",
+        "solid-floor": "पक्का फ़र्श",
+        "the-bottom": "यही सबसे नीचे है",
+        "still-the-bottom": "अब भी सबसे नीचे"
+      },
+      "shifts": {
+        "going-down": "OOF SHIFT! नीचे जा रहे हैं!",
+        "after-me": "OOF SHIFT! मेरे पीछे आओ!"
+      }
     }
   }
 }

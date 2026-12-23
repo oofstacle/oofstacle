@@ -1130,6 +1130,22 @@
         "plan-lost": "تم کھو گئے ہو",
         "final-copy": "فائنل_v2 (کاپی)"
       }
+    },
+    "world-12-level-03": {
+      "title": "سب سے نیچے والی دراز",
+      "description": "باہر کا دروازہ سب سے نیچے ہے۔ چابی سب سے اوپر ہے۔ گڑھوں کا خیال رکھنا۔",
+      "signs": {
+        "jump-higher": "بس اور اونچا کودو",
+        "not-what-i-meant": "یہ مطلب نہیں تھا",
+        "also-a-hole": "یہ بھی گڑھا ہے",
+        "solid-floor": "پکا فرش",
+        "the-bottom": "یہ سب سے نیچے ہے",
+        "still-the-bottom": "اب بھی تہہ میں"
+      },
+      "shifts": {
+        "going-down": "OOF SHIFT! نیچے جا رہے ہیں!",
+        "after-me": "OOF SHIFT! میرے پیچھے آؤ!"
+      }
     }
   }
 }

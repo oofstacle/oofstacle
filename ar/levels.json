@@ -1130,6 +1130,22 @@
         "plan-lost": "أنت تائه",
         "final-copy": "نهائي_v2 (نسخة)"
       }
+    },
+    "world-12-level-03": {
+      "title": "الدُّرج الأخير",
+      "description": "المخرج في الأسفل تمامًا. المفتاح في الأعلى تمامًا. انتبه للفراغات.",
+      "signs": {
+        "jump-higher": "اقفز أعلى فقط",
+        "not-what-i-meant": "لم أقصد هذا",
+        "also-a-hole": "هذه حفرة أيضًا",
+        "solid-floor": "أرضية صلبة",
+        "the-bottom": "هذا هو القاع",
+        "still-the-bottom": "ما زلنا في القاع"
+      },
+      "shifts": {
+        "going-down": "OOF SHIFT! ننزل الآن!",
+        "after-me": "OOF SHIFT! اتبعني!"
+      }
     }
   }
 }
