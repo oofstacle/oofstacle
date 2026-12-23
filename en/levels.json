@@ -28,6 +28,10 @@
     "world-7": {
       "name": "Trust Issues",
       "description": "Small rooms, tidy floors, polite doors. Nothing to worry about."
+    },
+    "world-8": {
+      "name": "Try Again",
+      "description": "Take a number. The door says Next. It does not say next what."
     }
   },
   "levels": {
@@ -945,6 +949,156 @@
         "c4-plan-d": "Plan D",
         "c5-plan-e": "Plan E",
         "c6-plan-z": "Plan Z"
+      }
+    },
+    "world-8-level-01": {
+      "title": "Same Again",
+      "description": "Your visit matters to us. The door leads to the next room, which is this one.",
+      "signs": {
+        "ticket": "Your number: 8",
+        "board-7": "Now serving: 7",
+        "board-6": "Now serving: 6",
+        "board-5": "Now serving: 5",
+        "board-lunch": "Out for lunch",
+        "board-8": "Now serving: 8"
+      }
+    },
+    "world-8-level-02": {
+      "title": "Muscle Memory",
+      "description": "Your legs remember this room. The room remembers your legs.",
+      "signs": {
+        "practice": "Practice makes oof",
+        "board-closed": "Thinking: closed",
+        "nothing-changed": "Nothing changed",
+        "safest-spot": "Voted safest",
+        "lift-up": "Lift: going up",
+        "no-running": "No running",
+        "know-the-way": "You know the way"
+      }
+    },
+    "world-8-level-03": {
+      "title": "Spot the Difference",
+      "description": "Please wait in the same room as before. We have not touched anything. Much.",
+      "signs": {
+        "nothing-to-see": "Nothing to see",
+        "board": "Take a seat",
+        "hole-lost": "Lost and found",
+        "hole-break": "Floor on break",
+        "hole-careful": "You seemed sure",
+        "hole-close": "Almost next",
+        "hole-plant": "Blame the plant",
+        "hole-so-close": "So close. Next!"
+      }
+    },
+    "world-8-level-04": {
+      "title": "Please Wait",
+      "description": "Someone will be with you shortly. Or something. Do enjoy the ceiling.",
+      "signs": {
+        "c1-repairs": "Minor repairs",
+        "c2-no-rush": "No rush",
+        "c3-roof": "Totally a roof",
+        "c3-head-office": "Head office",
+        "c4-ceiling-fine": "Ceiling: fine",
+        "c4-take-time": "Take your time",
+        "c5-number": "You are no. 9,412",
+        "c6-your-turn": "Nearly your turn",
+        "c6-interview": "Exit interview"
+      },
+      "shifts": {
+        "c5-door-comes": "OOF SHIFT! The door got tired of waiting."
+      }
+    },
+    "world-8-level-05": {
+      "title": "Upside Again",
+      "description": "The same waiting room, now with twice the floor. Please do not ask which one.",
+      "signs": {
+        "overflow": "Overflow seating",
+        "floor-in-use": "Floor: in use",
+        "gravity-lunch": "Gravity: at lunch",
+        "lift-broken": "Lift out of order",
+        "reserved": "Reserved seat",
+        "wet-ceiling": "Wet ceiling",
+        "almost-there": "Almost there!",
+        "choose-floor": "Choose a floor"
+      }
+    },
+    "world-8-level-06": {
+      "title": "Getting Nowhere Fast",
+      "description": "A short walk to the exit. The corridor would like to come with you.",
+      "signs": {
+        "start": "Start here",
+        "exit-50": "Exit: 50 m",
+        "lost": "You look lost",
+        "exit-60": "Exit: 60 m",
+        "seen-you": "Seen you before",
+        "exit-90": "Exit: 90 m",
+        "keep-walking": "Just keep walking",
+        "exit-2km": "Exit: 2 km",
+        "faster": "Faster, please",
+        "exit-5": "Exit: 5 m",
+        "made-it": "You made it!",
+        "exit-here": "Exit: here",
+        "start-again": "Start here",
+        "exit-50-again": "Exit: 50 m"
+      }
+    },
+    "world-8-level-07": {
+      "title": "Door Number Two",
+      "description": "We have two doors for your comfort. Staff use the other one.",
+      "signs": {
+        "board-any": "Any door will do",
+        "works": "Works every time",
+        "board-same": "Same door as ever",
+        "board-shorter": "Shorter walk now!",
+        "board-floor": "Floor: as usual",
+        "board-agree": "Everyone agrees",
+        "board-two": "Two doors, relax",
+        "board-more": "More doors soon"
+      }
+    },
+    "world-8-level-08": {
+      "title": "Out of Order",
+      "description": "Everything in this office still works. Just please do not touch, lean on or look at anything.",
+      "signs": {
+        "c1-queue": "No queue jumping",
+        "c2-stairs": "Stairs: on strike",
+        "c3-both": "Both are fine",
+        "c4-snacks-sign": "Snacks to go",
+        "c5-done": "Freshly repaired",
+        "c6-ride": "Enjoy the ride",
+        "c7-loose": "Nothing is loose"
+      }
+    },
+    "world-8-level-09": {
+      "title": "Budget Cuts",
+      "description": "We found some small savings in this room. Please enjoy the floor while it lasts.",
+      "signs": {
+        "budget": "Budget: endless",
+        "plans": "Big plans",
+        "notice": "You won't notice",
+        "stairs": "Stairs: extra",
+        "bridge": "Bridge: on loan",
+        "open-plan": "Now open plan",
+        "time": "Time is money",
+        "ink": "Saving on ink",
+        "remote": "Floor: remote",
+        "forward": "Moving forward",
+        "savings": "Record savings!"
+      }
+    },
+    "world-8-level-10": {
+      "title": "Last Time, Promise",
+      "description": "The last room of the day. We checked it ourselves. After this one you are free to go. Promise.",
+      "signs": {
+        "safe": "This room is safe",
+        "board": "Complaints: below",
+        "last-1": "Last time",
+        "hole-safe": "Also safe",
+        "last-2": "Last time v2",
+        "last-3": "Last time FINAL",
+        "last-4": "FINAL final",
+        "last-5": "FINAL, use this",
+        "last-6": "Copy of FINAL"
       }
     }
   }
