@@ -32,6 +32,10 @@
     "world-8": {
       "name": "Try Again",
       "description": "Take a number. The door says Next. It does not say next what."
+    },
+    "world-12": {
+      "name": "Lost and Filed",
+      "description": "One key, one door, every room in order. Nobody said which order."
     }
   },
   "levels": {
@@ -1099,6 +1103,18 @@
         "last-4": "FINAL final",
         "last-5": "FINAL, use this",
         "last-6": "Copy of FINAL"
+      }
+    },
+    "world-12-level-01": {
+      "title": "Room for Error",
+      "description": "The door is right here. The key is not. How hard can going back be?",
+      "signs": {
+        "room-4": "Room 4",
+        "plan": "You are here",
+        "room-1": "Room 1, upstairs",
+        "plan-back": "You were here",
+        "not-this-one": "Not this one",
+        "room-4-copy": "Room 4 (copy)"
       }
     }
   }
