@@ -1249,6 +1249,31 @@
         "missed": "Missed it!"
       }
     },
+    "world-9-level-10": {
+      "title": "Hold the Lift",
+      "description": "The way out is in the lift. The lift has other plans.",
+      "signs": {
+        "no-bus": "Not a bus",
+        "works": "Lift works fine",
+        "next-lift": "Next lift: never",
+        "filed": "Filed under P",
+        "legs": "Stairs build legs",
+        "floor-three-sign": "Floor 3, really",
+        "one-more": "Room for one more",
+        "fastest": "Fastest lift here",
+        "at-last": "Roof, at last",
+        "stay-open": "Doors stay open"
+      },
+      "shifts": {
+        "doors-0": "OOF SHIFT! Doors closing.",
+        "doors-1": "OOF SHIFT! Doors closing, again.",
+        "doors-2": "OOF SHIFT! It saw you coming.",
+        "doors-3": "OOF SHIFT! The lift went for tea.",
+        "ink-stairs": "OOF SHIFT! The ink takes the stairs.",
+        "cable-goes": "OOF SHIFT! Cable? What cable?",
+        "lift-back-up": "OOF SHIFT! Ding. After you."
+      }
+    },
     "world-10-level-01": {
       "title": "Do Not Erase",
       "description": "Somebody is tidying up this page. You are on this page.",
@@ -1394,6 +1419,26 @@
         "c7-door-folds": "OOF SHIFT! Me too!"
       }
     },
+    "world-10-level-10": {
+      "title": "Good Enough",
+      "description": "The deadline was today. So this is the final version.",
+      "signs": {
+        "ready-to-print": "Ready to print",
+        "built-to-last": "Built to last",
+        "bridge-done": "Bridge: 100% done",
+        "stay-seated": "Please stay seated",
+        "rest-area-3": "Rest area 3",
+        "take-five": "Take five",
+        "good-boy-inked": "Good boy, inked",
+        "no-more-changes": "No more changes",
+        "neat-version": "Neat version"
+      },
+      "shifts": {
+        "fold-back": "OOF SHIFT! Fold back!",
+        "fold-back-ride": "OOF SHIFT! Fold back!",
+        "good-enough": "OOF SHIFT! Good enough."
+      }
+    },
     "world-11-level-01": {
       "title": "Right This Way",
       "description": "All buttons were tested. The buttons passed. The testers are resting now.",
@@ -1452,6 +1497,78 @@
         "c5-break": "Break room",
         "c6-wait": "Wait for it...",
         "c6-trap": "Huge trap here"
+      }
+    },
+    "world-11-level-06": {
+      "title": "Works Nights",
+      "description": "The right button is on the night shift. Please be patient.",
+      "signs": {
+        "c1-leave": "Leave it on",
+        "c2-open": "Open all day",
+        "c3-need": "Need light?",
+        "c4-best": "Best at night",
+        "c5-new": "New guy tonight"
+      }
+    },
+    "world-11-level-07": {
+      "title": "Title Drop",
+      "description": "A strong title. It took four people to hang it up.",
+      "signs": {
+        "c1-take": "Take it in",
+        "c2-light": "Light reading",
+        "c3-solid": "Solid writing",
+        "c4-wide": "Wide screen",
+        "c5-credits": "Stay for credits"
+      }
+    },
+    "world-11-level-08": {
+      "title": "Five Electricians",
+      "description": "Each floor has its own electrician. They have never met.",
+      "signs": {
+        "bob": "Wired by Bob",
+        "floor-two-ish": "Floor 2, sort of",
+        "bob-wrong": "Bob did it wrong",
+        "saving": "Saving on right",
+        "two-wires": "Two wires left",
+        "ask-bob": "Do not ask Bob",
+        "no-wires": "Roof, no wires"
+      }
+    },
+    "world-11-level-09": {
+      "title": "Almost Loaded",
+      "description": "Your bridge is loading. Please do not walk on your bridge.",
+      "signs": {
+        "bar-1": "Please hold",
+        "bar-2": "One second left",
+        "bar-3": "Two hours left",
+        "bar-4": "Loading the load",
+        "bar-5": "Making progress",
+        "bar-6": "Do not unplug",
+        "bar-7": "Done! Update 1/99"
+      },
+      "shifts": {
+        "load": "OOF SHIFT! Loading...",
+        "tidy-up": "OOF SHIFT! Tidying up.",
+        "recount": "OOF SHIFT! Recounting.",
+        "again": "OOF SHIFT! Again."
+      }
+    },
+    "world-11-level-10": {
+      "title": "Master Switch",
+      "description": "Everything is broken at once. That saves a lot of time.",
+      "signs": {
+        "c1-glitch": "Minor glitch",
+        "c2-nothing": "Nothing overhead",
+        "c3-bulb": "Bulb: retired",
+        "c4-bob": "Bob was here",
+        "c5-found": "0 errors found",
+        "c6-tested": "Tested twice"
+      },
+      "shifts": {
+        "c5-load": "OOF SHIFT! Loading...",
+        "c5-errors": "OOF SHIFT! Errors moved.",
+        "c6-restart": "OOF SHIFT! Restarting.",
+        "c6-new": "OOF SHIFT! Good as new."
       }
     },
     "world-12-level-01": {
@@ -1531,6 +1648,79 @@
       },
       "shifts": {
         "heavy-key": "OOF SHIFT! Heavy key!"
+      }
+    },
+    "world-12-level-06": {
+      "title": "Next Window, Please",
+      "description": "One window, no queue. This will only take a minute.",
+      "signs": {
+        "now-open": "Now open",
+        "always-open": "Always open",
+        "open-honestly": "Open, honestly",
+        "keep-your-place": "Keep your place",
+        "permanent-staff": "Permanent staff",
+        "complaints": "Complaints"
+      }
+    },
+    "world-12-level-07": {
+      "title": "Wrong Way Up",
+      "description": "The key was filed upside down. It is a very strict system.",
+      "signs": {
+        "right-side-up": "Right side up",
+        "left-side-up": "Left side up",
+        "not-fragile": "Not fragile",
+        "mind-the-floor": "Mind the floor",
+        "hung-out-to-dry": "Hung out to dry"
+      },
+      "shifts": {
+        "other-side-up": "OOF SHIFT! Other side up!"
+      }
+    },
+    "world-12-level-08": {
+      "title": "Finders Weepers",
+      "description": "Free keys! Take one! Take them all! Nobody else wanted them.",
+      "signs": {
+        "free-keys": "Free keys",
+        "still-free": "Still free",
+        "finders-keepers": "Finders keepers",
+        "do-not-touch": "Do not touch",
+        "easy-pickings": "Easy pickings",
+        "nothing-to-declare": "Nothing to declare",
+        "souvenirs": "No souvenirs"
+      },
+      "shifts": {
+        "never-mind": "OOF SHIFT! Never mind!"
+      }
+    },
+    "world-12-level-09": {
+      "title": "Revolving Door",
+      "description": "Just keep walking. The building will do the rest.",
+      "signs": {
+        "just-walk-in": "Just walk in",
+        "back-so-soon": "Back so soon?",
+        "you-again": "You again?",
+        "we-missed-you": "We missed you",
+        "leaving-already": "Leaving already?",
+        "do-come-in": "Do come in",
+        "do-go-home": "Do go home",
+        "regulars-only": "Regulars only",
+        "step-right-down": "Step right down",
+        "mind-the-staff": "Mind the staff"
+      }
+    },
+    "world-12-level-10": {
+      "title": "Stamp of Approval",
+      "description": "One last signature. The boss is on the way down.",
+      "signs": {
+        "press-hard": "Press hard",
+        "in-triplicate": "In triplicate",
+        "the-boss-is-in": "The boss is in",
+        "this-side-up": "This side up",
+        "we-never-close": "We never close",
+        "form-3-copy": "Form 3 (copy)"
+      },
+      "shifts": {
+        "approved": "OOF SHIFT! Approved!"
       }
     }
   }
