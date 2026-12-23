@@ -1163,6 +1163,25 @@
         "just-a-wall": "শুধুই দেয়াল",
         "exit-obviously": "এটাই তো দরজা"
       }
+    },
+    "world-12-level-05": {
+      "title": "তিন কপিতে সই",
+      "description": "একটা চাবি আর একটা সিল আনো, যে ক্রমে খুশি। দুটো ক্রমই ভুল।",
+      "signs": {
+        "sign-here": "এখানে সই করো",
+        "and-here": "এখানেও",
+        "and-there": "ওখানেও",
+        "out-tray": "আউট ট্রে",
+        "nothing-changed": "কিছুই বদলায়নি",
+        "upside-down": "উল্টো করে রাখা",
+        "express-mail": "এক্সপ্রেস ডাক",
+        "not-slippery": "একটুও পিছল না",
+        "no-waiting": "অপেক্ষা নেই",
+        "no-waiting-2": "অপেক্ষা নেই"
+      },
+      "shifts": {
+        "heavy-key": "OOF SHIFT! চাবিটা ভারী!"
+      }
     }
   }
 }

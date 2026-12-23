@@ -1163,6 +1163,25 @@
         "just-a-wall": "बस एक दीवार",
         "exit-obviously": "यही तो दरवाज़ा है"
       }
+    },
+    "world-12-level-05": {
+      "title": "तीन कॉपी पर दस्तख़त",
+      "description": "एक चाबी और एक मुहर लाओ, किसी भी क्रम में। दोनों क्रम ग़लत हैं।",
+      "signs": {
+        "sign-here": "यहाँ साइन करो",
+        "and-here": "यहाँ भी",
+        "and-there": "वहाँ भी",
+        "out-tray": "आउट ट्रे",
+        "nothing-changed": "कुछ नहीं बदला",
+        "upside-down": "उल्टा रखा है",
+        "express-mail": "एक्सप्रेस डाक",
+        "not-slippery": "फिसलन नहीं है",
+        "no-waiting": "बिना इंतज़ार",
+        "no-waiting-2": "बिना इंतज़ार"
+      },
+      "shifts": {
+        "heavy-key": "OOF SHIFT! चाबी भारी है!"
+      }
     }
   }
 }

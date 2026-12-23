@@ -1163,6 +1163,25 @@
         "just-a-wall": "مجرد جدار",
         "exit-obviously": "المخرج طبعًا"
       }
+    },
+    "world-12-level-05": {
+      "title": "توقيع على ثلاث نسخ",
+      "description": "أحضر مفتاحًا وختمًا بأي ترتيب. كلا الترتيبين خطأ.",
+      "signs": {
+        "sign-here": "وقّع هنا",
+        "and-here": "وهنا أيضًا",
+        "and-there": "وهناك أيضًا",
+        "out-tray": "صندوق الصادر",
+        "nothing-changed": "لم يتغير شيء",
+        "upside-down": "محفوظ بالمقلوب",
+        "express-mail": "بريد سريع",
+        "not-slippery": "غير زلق",
+        "no-waiting": "بلا انتظار",
+        "no-waiting-2": "بلا انتظار"
+      },
+      "shifts": {
+        "heavy-key": "OOF SHIFT! المفتاح ثقيل!"
+      }
     }
   }
 }

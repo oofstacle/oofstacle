@@ -1163,6 +1163,25 @@
         "just-a-wall": "بس ایک دیوار",
         "exit-obviously": "یہی تو دروازہ ہے"
       }
+    },
+    "world-12-level-05": {
+      "title": "تین کاپیوں پر دستخط",
+      "description": "ایک چابی اور ایک مہر لاؤ، کسی بھی ترتیب سے۔ دونوں ترتیبیں غلط ہیں۔",
+      "signs": {
+        "sign-here": "دستخط یہاں",
+        "and-here": "یہاں بھی",
+        "and-there": "وہاں بھی",
+        "out-tray": "آؤٹ ٹرے",
+        "nothing-changed": "کچھ نہیں بدلا",
+        "upside-down": "الٹا رکھا ہے",
+        "express-mail": "ایکسپریس ڈاک",
+        "not-slippery": "پھسلن نہیں ہے",
+        "no-waiting": "بغیر انتظار",
+        "no-waiting-2": "بغیر انتظار"
+      },
+      "shifts": {
+        "heavy-key": "OOF SHIFT! چابی بھاری ہے!"
+      }
     }
   }
 }
