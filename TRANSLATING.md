@@ -127,9 +127,9 @@ laughing every time you fall into the same pit.
   double meanings, local memes and sayings. A line that sounds made for your
   language beats a faithful copy of the English one. The ids only line the
   languages up; the lines do not need to mean the same thing.
-- **Categories:** `death`, `falling`, `trap-surprise`, `repeated-deaths` and
-  `level-complete` only. `oof-shift` and `difficult-jump` always use
-  `voice.json`.
+- **Categories:** `death`, `falling`, `trap-surprise`, `repeated-deaths`,
+  `level-complete`, the ones under "Lines of one world" and the special
+  moments below. `oof-shift` and `difficult-jump` always use `voice.json`.
 - **Ids** come from `en/roast.json` and start with `roast-`. A category you
   start must have every id English has in it (the checker reports the missing
   ones). You may leave a whole category out, or leave out the whole file: the
@@ -156,9 +156,37 @@ laughing every time you fall into the same pit.
 | `falling` | Falling into a pit. | 48 |
 | `repeated-deaths` | Dying again and again (five or more in a row). | 48 |
 | `level-complete` | Reaching the exit. | 48 |
+| `again` | The same trap got the player twice in a row. | 48 |
+| `cleared` | Dying in a room the player had already cleared. | 48 |
+| `quick` | Dying within two seconds of coming back. | 48 |
+| `streak` | Ten or more deaths in a row. | 48 |
+| `grudge` | Reaching the exit after ten or more deaths. | 48 |
 
 The Hindi, Arabic and Urdu roast lines are first drafts. They are waiting for a
 native speaker: if you speak one of them, please improve them.
+
+## Lines of one world
+
+Worlds 8 to 12 can have lines of their own, in `voice.json` and `roast.json`
+under the same category names (roast ids start with `roast-`). They only play
+in that world, 48 characters at most. A category without lines is fine: the
+usual lines play, or nothing does. Only use ids that `en/` already has.
+
+| Category | When it shows |
+| --- | --- |
+| `w8-open`, `w9-open`, `w10-open`, `w11-open`, `w12-open` | The first level of a visit to that world starts. |
+| `w8-clear`, `w9-clear`, `w10-clear`, `w11-clear`, `w12-clear` | Reaching the exit in that world. |
+| `w8-lap` | A lap of the same room is cleared. |
+| `w8-death`, `w8-repeated-deaths` | Dying in world 8, and five or more times in a row. |
+| `w9-ink-close`, `w9-ink-fast` | The rising ink gets close, or speeds up. |
+| `w9-fall` | Pip fell a long way down the tower and lived. |
+| `w9-death` | The ink got Pip. |
+| `w10-chase` | The eraser gets close behind Pip. |
+| `w10-death`, `w10-time` | The eraser got Pip, or the time ran out. |
+| `w11-swap`, `w11-swap-death` | The buttons change what they do, or Pip dies right after that. |
+| `w11-dark`, `w11-dark-death` | The lights go out, or Pip dies in the dark. |
+| `w12-lock`, `w12-key`, `w12-room` | The exit is locked, Pip takes a key, or a room changed since the last visit. |
+| `w12-death` | Dying in world 12. |
 
 ## ui.json
 

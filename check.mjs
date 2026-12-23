@@ -18,7 +18,7 @@
  *     the game shows English for them);
  *   - roast.json (Roast mode lines) is optional: a language without it, or
  *     without one of its categories, uses the normal voice lines. When it is
- *     there, it uses only the five roast categories and ids that start with
+ *     there, it uses only the roast categories and ids that start with
  *     "roast-" and exist in en/roast.json, and a category that is there must
  *     have every line id English has in that category;
  *   - host.json (the quiz host's lines) is optional too: a language without
@@ -44,8 +44,22 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 export const LANGUAGE_FILES = ['ui.json', 'levels.json', 'voice.json'];
 /** Roast mode lines: optional per language (see TRANSLATING.md, "roast.json"). */
 export const ROAST_FILE = 'roast.json';
-/** The voice categories that can have Roast mode lines. The others always use voice.json. */
-export const ROAST_CATEGORIES = ['death', 'falling', 'trap-surprise', 'repeated-deaths', 'level-complete'];
+/**
+ * The categories roast.json may use. The others always use voice.json. A category
+ * nobody has written lines for yet is fine: leave it out, or leave it empty ({}).
+ *   first line     the usual moments
+ *   w8- to w12-    moments of one world (TRANSLATING.md, "Lines of one world")
+ *   last line      special moments that exist in Roast mode only
+ */
+export const ROAST_CATEGORIES = [
+  'death', 'falling', 'trap-surprise', 'repeated-deaths', 'level-complete',
+  'w8-open', 'w8-lap', 'w8-death', 'w8-repeated-deaths', 'w8-clear',
+  'w9-open', 'w9-ink-close', 'w9-ink-fast', 'w9-fall', 'w9-death', 'w9-clear',
+  'w10-open', 'w10-chase', 'w10-death', 'w10-time', 'w10-clear',
+  'w11-open', 'w11-swap', 'w11-swap-death', 'w11-dark', 'w11-dark-death', 'w11-clear',
+  'w12-open', 'w12-lock', 'w12-key', 'w12-room', 'w12-death', 'w12-clear',
+  'again', 'cleared', 'quick', 'streak', 'grudge',
+];
 /** Quiz host lines: optional per language (see TRANSLATING.md, "host.json"). */
 export const HOST_FILE = 'host.json';
 /** The categories of host.json: when a quiz is asked, answered right, answered wrong. */
