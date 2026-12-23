@@ -1116,6 +1116,21 @@
         "not-this-one": "Not this one",
         "room-4-copy": "Room 4 (copy)"
       }
+    },
+    "world-12-level-02": {
+      "title": "Copy of a Copy",
+      "description": "Pull the lever, take the door. It works every time. That is the problem.",
+      "signs": {
+        "original": "Original",
+        "plan": "You are here",
+        "original-used": "Original (used)",
+        "plan-miss": "Miss me?",
+        "original-copy": "Original (copy)",
+        "copy-copy": "Copy (copy)",
+        "misprint": "Misprint",
+        "plan-lost": "You are lost",
+        "final-copy": "Final_v2 (copy)"
+      }
     }
   }
 }
