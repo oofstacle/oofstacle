@@ -32,6 +32,10 @@
     "world-8": {
       "name": "Try Again",
       "description": "Take a number. The door says Next. It does not say next what."
+    },
+    "world-10": {
+      "name": "Rough Draft",
+      "description": "You were drawn in a hurry. Something behind you is fixing that."
     }
   },
   "levels": {
@@ -1099,6 +1103,22 @@
         "last-4": "FINAL final",
         "last-5": "FINAL, use this",
         "last-6": "Copy of FINAL"
+      }
+    },
+    "world-10-level-01": {
+      "title": "Do Not Erase",
+      "description": "Somebody is tidying up this page. You are on this page.",
+      "signs": {
+        "do-not-erase": "Do not erase",
+        "bridge-done": "Bridge: 90% done",
+        "good-legs": "Nice legs. Keep?",
+        "read-slowly": "Read this slowly",
+        "drawn-with-love": "Drawn with love",
+        "mind-the-step": "Mind the step",
+        "page-break": "Page break",
+        "nothing-wrong": "Nothing is wrong",
+        "the-end": "The end (draft)",
+        "see-page-two": "OK, the real end"
       }
     }
   }
