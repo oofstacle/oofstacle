@@ -1146,6 +1146,23 @@
         "going-down": "OOF SHIFT! ننزل الآن!",
         "after-me": "OOF SHIFT! اتبعني!"
       }
+    },
+    "world-12-level-04": {
+      "title": "حسب المخطط",
+      "description": "لافتات في كل مكان وأسهم في كل مكان ومخطط قديم لا يثق به أحد.",
+      "signs": {
+        "just-a-closet": "مجرد خزانة",
+        "everyone-goes-here": "الكل يذهب من هنا",
+        "everyone-came-back": "الكل رجع",
+        "safe-bridge": "جسر آمن",
+        "mind-the-hole": "انتبه للحفرة",
+        "main-entrance": "المدخل الرئيسي",
+        "dont-even-try": "لا تحاول حتى",
+        "the-safe-way": "الطريق الآمن",
+        "ink-never-lies": "الحبر لا يكذب",
+        "just-a-wall": "مجرد جدار",
+        "exit-obviously": "المخرج طبعًا"
+      }
     }
   }
 }

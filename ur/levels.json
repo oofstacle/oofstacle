@@ -1146,6 +1146,23 @@
         "going-down": "OOF SHIFT! نیچے جا رہے ہیں!",
         "after-me": "OOF SHIFT! میرے پیچھے آؤ!"
       }
+    },
+    "world-12-level-04": {
+      "title": "پلان کے مطابق",
+      "description": "ہر طرف بورڈ، ہر طرف تیر اور ایک پرانا نقشہ جس پر کسی کو بھروسا نہیں۔",
+      "signs": {
+        "just-a-closet": "بس ایک الماری",
+        "everyone-goes-here": "سب ادھر جاتے ہیں",
+        "everyone-came-back": "سب لوٹ آئے",
+        "safe-bridge": "محفوظ پل",
+        "mind-the-hole": "گڑھے سے بچو",
+        "main-entrance": "صدر دروازہ",
+        "dont-even-try": "سوچنا بھی مت",
+        "the-safe-way": "محفوظ راستہ",
+        "ink-never-lies": "سیاہی سچی ہے",
+        "just-a-wall": "بس ایک دیوار",
+        "exit-obviously": "یہی تو دروازہ ہے"
+      }
     }
   }
 }

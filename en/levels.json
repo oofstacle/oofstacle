@@ -1147,6 +1147,23 @@
         "going-down": "OOF SHIFT! Going down!",
         "after-me": "OOF SHIFT! After me!"
       }
+    },
+    "world-12-level-04": {
+      "title": "As Per the Plan",
+      "description": "Signs everywhere, arrows everywhere and one old floor plan nobody trusts.",
+      "signs": {
+        "just-a-closet": "Just a closet",
+        "everyone-goes-here": "Everyone goes here",
+        "everyone-came-back": "Everyone came back",
+        "safe-bridge": "Safe bridge",
+        "mind-the-hole": "Mind the hole",
+        "main-entrance": "Main entrance",
+        "dont-even-try": "Don't even try",
+        "the-safe-way": "The safe way",
+        "ink-never-lies": "Ink never lies",
+        "just-a-wall": "Just a wall",
+        "exit-obviously": "Exit, obviously"
+      }
     }
   }
 }

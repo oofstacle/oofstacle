@@ -1146,6 +1146,23 @@
         "going-down": "OOF SHIFT! নিচে নামছি!",
         "after-me": "OOF SHIFT! আমার পেছনে এসো!"
       }
+    },
+    "world-12-level-04": {
+      "title": "প্ল্যান মোতাবেক",
+      "description": "চারদিকে সাইনবোর্ড, চারদিকে তীর আর একটা পুরোনো নকশা, যেটা কেউ বিশ্বাস করে না।",
+      "signs": {
+        "just-a-closet": "শুধু একটা আলমারি",
+        "everyone-goes-here": "সবাই এদিকেই যায়",
+        "everyone-came-back": "সবাই ফিরে এসেছে",
+        "safe-bridge": "নিরাপদ সেতু",
+        "mind-the-hole": "গর্ত সামলে",
+        "main-entrance": "প্রধান ফটক",
+        "dont-even-try": "চেষ্টাও কোরো না",
+        "the-safe-way": "নিরাপদ রাস্তা",
+        "ink-never-lies": "কালি মিথ্যা বলে না",
+        "just-a-wall": "শুধুই দেয়াল",
+        "exit-obviously": "এটাই তো দরজা"
+      }
     }
   }
 }

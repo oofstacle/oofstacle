@@ -1146,6 +1146,23 @@
         "going-down": "OOF SHIFT! नीचे जा रहे हैं!",
         "after-me": "OOF SHIFT! मेरे पीछे आओ!"
       }
+    },
+    "world-12-level-04": {
+      "title": "प्लान के मुताबिक",
+      "description": "हर तरफ़ बोर्ड, हर तरफ़ तीर और एक पुराना नक्शा जिस पर किसी को भरोसा नहीं।",
+      "signs": {
+        "just-a-closet": "बस एक अलमारी",
+        "everyone-goes-here": "सब इधर ही जाते हैं",
+        "everyone-came-back": "सब लौट आए",
+        "safe-bridge": "सुरक्षित पुल",
+        "mind-the-hole": "गड्ढे से बचो",
+        "main-entrance": "मुख्य द्वार",
+        "dont-even-try": "सोचना भी मत",
+        "the-safe-way": "सुरक्षित रास्ता",
+        "ink-never-lies": "स्याही सच्ची है",
+        "just-a-wall": "बस एक दीवार",
+        "exit-obviously": "यही तो दरवाज़ा है"
+      }
     }
   }
 }
