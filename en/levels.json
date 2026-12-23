@@ -32,6 +32,10 @@
     "world-8": {
       "name": "Try Again",
       "description": "Take a number. The door says Next. It does not say next what."
+    },
+    "world-11": {
+      "name": "Wrong Buttons",
+      "description": "A control room. Every button is labelled. Some of them correctly."
     }
   },
   "levels": {
@@ -1099,6 +1103,18 @@
         "last-4": "FINAL final",
         "last-5": "FINAL, use this",
         "last-6": "Copy of FINAL"
+      }
+    },
+    "world-11-level-01": {
+      "title": "Right This Way",
+      "description": "All buttons were tested. The buttons passed. The testers are resting now.",
+      "signs": {
+        "c1-tested": "Tested twice",
+        "c2-fine": "Probably fine",
+        "c3-press": "Do not press",
+        "c4-belt": "Belt is boss",
+        "c5-lights": "Light is optional",
+        "c5-exit": "Exit, we think"
       }
     }
   }
