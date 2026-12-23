@@ -58,5 +58,77 @@
     "difficult-jump-04": "Smooth like butter.",
     "difficult-jump-05": "Ten out of ten landing!",
     "difficult-jump-06": "Too clean!"
+  },
+  "w8-open": {
+    "w8-open-01": "A waiting room. My favorite."
+  },
+  "w8-lap": {
+    "w8-lap-01": "Wait. This is the same room!",
+    "w8-lap-02": "I've met that room before.",
+    "w8-lap-03": "Next room, please. A new one!"
+  },
+  "w8-death": {
+    "w8-death-01": "My legs went on autopilot.",
+    "w8-death-02": "It moved! I swear it moved!"
+  },
+  "w8-repeated-deaths": {
+    "w8-death-03": "Can I speak to the manager?"
+  },
+  "w8-clear": {
+    "w8-clear-01": "Free! Wait… is this outside?"
+  },
+  "w9-open": {
+    "w9-open-01": "Up we go. Don't look down."
+  },
+  "w9-ink-close": {
+    "w9-ink-01": "The ink is catching up!"
+  },
+  "w9-ink-fast": {
+    "w9-ink-02": "Since when does ink hurry?!"
+  },
+  "w9-fall": {
+    "w9-fall-01": "All that climbing, gone!"
+  },
+  "w9-death": {
+    "w9-death-01": "I've been inked!",
+    "w9-death-02": "This won't wash out."
+  },
+  "w9-clear": {
+    "w9-clear-01": "Top floor! Dry socks!"
+  },
+  "w10-open": {
+    "w10-open-01": "Is that an eraser? Run!"
+  },
+  "w10-chase": {
+    "w10-chase-01": "No time to think. Go!"
+  },
+  "w10-death": {
+    "w10-death-01": "I've been rubbed out!",
+    "w10-death-02": "But I was a good drawing!",
+    "w10-death-03": "Somebody draw me again!"
+  },
+  "w10-time": {
+    "w10-time-01": "Time's up already?!"
+  },
+  "w10-clear": {
+    "w10-clear-01": "Still here. Not erased!"
+  },
+  "w11-open": {
+    "w11-open-01": "So many buttons. Touch none."
+  },
+  "w11-swap": {
+    "w11-swap-01": "Left is not left anymore!"
+  },
+  "w11-swap-death": {
+    "w11-swap-02": "I pressed the other one!"
+  },
+  "w11-dark": {
+    "w11-dark-01": "Who turned off the lights?"
+  },
+  "w11-dark-death": {
+    "w11-dark-02": "I didn't see a thing."
+  },
+  "w11-clear": {
+    "w11-clear-01": "I beat the buttons. I think."
   }
 }

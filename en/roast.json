@@ -47,5 +47,107 @@
     "roast-level-complete-03": "That took you how long?",
     "roast-level-complete-04": "Wow. You actually did it?",
     "roast-level-complete-05": "Don't get cocky now."
+  },
+  "w8-open": {
+    "roast-w8-open-01": "Take a number. You'll be here all year."
+  },
+  "w8-lap": {
+    "roast-w8-lap-01": "Don't celebrate. It's the same room.",
+    "roast-w8-lap-02": "Same room. Fresh ways to fail.",
+    "roast-w8-lap-03": "Careful. It's learning your moves."
+  },
+  "w8-death": {
+    "roast-w8-death-01": "You studied for the wrong exam.",
+    "roast-w8-death-02": "It moved. You didn't notice. Classic."
+  },
+  "w8-repeated-deaths": {
+    "roast-w8-death-03": "Even the manager can't help you."
+  },
+  "w8-clear": {
+    "roast-w8-clear-01": "They let you out? Must be a mistake."
+  },
+  "w9-open": {
+    "roast-w9-open-01": "Climb, champ. See you back down here."
+  },
+  "w9-ink-close": {
+    "roast-w9-ink-01": "Move! Even ink is beating you."
+  },
+  "w9-ink-fast": {
+    "roast-w9-ink-02": "The ink got bored of waiting."
+  },
+  "w9-fall": {
+    "roast-w9-fall-01": "Express lift, straight to the bottom!"
+  },
+  "w9-death": {
+    "roast-w9-death-01": "That wasn't swimming. That was sinking.",
+    "roast-w9-death-02": "That stain is on your record forever."
+  },
+  "w9-clear": {
+    "roast-w9-clear-01": "Top floor? Did you take the lift?"
+  },
+  "w10-open": {
+    "roast-w10-open-01": "Run. It erases the slow ones first."
+  },
+  "w10-chase": {
+    "roast-w10-chase-01": "Are you running or sightseeing?"
+  },
+  "w10-death": {
+    "roast-w10-death-01": "Deleted. No backup.",
+    "roast-w10-death-02": "Good drawing. Terrible driver.",
+    "roast-w10-death-03": "Redraw you? You'd still run into it."
+  },
+  "w10-time": {
+    "roast-w10-time-01": "Time's up! Lovely standing, though."
+  },
+  "w10-clear": {
+    "roast-w10-clear-01": "The eraser just felt sorry for you."
+  },
+  "w11-open": {
+    "roast-w11-open-01": "Wrong buttons? You'll feel right at home."
+  },
+  "w11-swap": {
+    "roast-w11-swap-01": "You struggled with left before this."
+  },
+  "w11-swap-death": {
+    "roast-w11-swap-02": "The buttons swapped. Your luck didn't."
+  },
+  "w11-dark": {
+    "roast-w11-dark-01": "Lights off! Your excuse is ready."
+  },
+  "w11-dark-death": {
+    "roast-w11-dark-02": "Same result as with the lights on."
+  },
+  "w11-clear": {
+    "roast-w11-clear-01": "You beat some buttons. So brave."
+  },
+  "again": {
+    "roast-again-01": "Same trap. Are you two friends now?",
+    "roast-again-02": "It didn't even move this time!",
+    "roast-again-03": "That trap knows your name now.",
+    "roast-again-04": "Rerun! I've seen this episode."
+  },
+  "cleared": {
+    "roast-cleared-01": "You failed a test you'd already passed.",
+    "roast-cleared-02": "Wasn't that the easy one?",
+    "roast-cleared-03": "So the first time was pure luck.",
+    "roast-cleared-04": "Forgot already? It's been one minute!"
+  },
+  "quick": {
+    "roast-quick-01": "Speedrunning the wrong thing.",
+    "roast-quick-02": "Hello! Aaand goodbye.",
+    "roast-quick-03": "That was quick, even for you.",
+    "roast-quick-04": "Blink and you missed your whole run."
+  },
+  "streak": {
+    "roast-streak-01": "The death counter wants a holiday.",
+    "roast-streak-02": "You live here now? Pay rent.",
+    "roast-streak-03": "Have you tried not dying?",
+    "roast-streak-04": "Your thumbs just sent a resignation letter."
+  },
+  "grudge": {
+    "roast-grudge-01": "Okay, that was actually good. Once.",
+    "roast-grudge-02": "Even the level didn't see that coming.",
+    "roast-grudge-03": "Respect. A small one. Tiny.",
+    "roast-grudge-04": "Screenshot it. Nobody will believe you."
   }
 }
