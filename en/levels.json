@@ -1116,6 +1116,17 @@
         "c5-lights": "Light is optional",
         "c5-exit": "Exit, we think"
       }
+    },
+    "world-11-level-03": {
+      "title": "Night Shift",
+      "description": "We save on electricity. We also save on warnings. Welcome to the night crew.",
+      "signs": {
+        "c1-lights": "Lights are on us",
+        "c2-solid": "Very solid",
+        "c3-exit": "Exit. Trust me",
+        "c4-welcome": "You're welcome",
+        "c5-shift": "Shift ends here"
+      }
     }
   }
 }
