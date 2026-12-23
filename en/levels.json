@@ -1186,6 +1186,61 @@
         "going-down": "Going down!"
       }
     },
+    "world-9-level-06": {
+      "title": "Overdue",
+      "description": "A tidy room. Everyone is finally returning their books.",
+      "signs": {
+        "quiet": "Peace and quiet",
+        "with-love": "Back with love",
+        "one-more": "One more book",
+        "shelf-space": "Shelf space: none",
+        "late-fee": "Late fee: one Pip",
+        "return-pip": "Please return Pip"
+      }
+    },
+    "world-9-level-07": {
+      "title": "Unsinkable",
+      "description": "Every ship needs a captain. This one needs a bucket.",
+      "signs": {
+        "captain": "Captain: Pip",
+        "stairs": "Stairs, as usual",
+        "cabin": "Captain's cabin",
+        "seat": "Keep your seat",
+        "deck-1": "Deck 1",
+        "jacket": "Life jacket: lent",
+        "deck-2": "Deck 2",
+        "deck-3": "Deck 3",
+        "thanks": "Thanks for sailing"
+      },
+      "shifts": {
+        "all-aboard": "OOF SHIFT! All aboard."
+      }
+    },
+    "world-9-level-08": {
+      "title": "On a Roll",
+      "description": "The library ladder has wheels. Nobody asked where it goes.",
+      "signs": {
+        "c1-door": "Door to door",
+        "c2-hold": "Hold on tight",
+        "c3-scenic": "Scenic route",
+        "c4-changes": "No changes here",
+        "c5-brakes": "Brakes: on order"
+      }
+    },
+    "world-9-level-09": {
+      "title": "Fall Upstairs",
+      "description": "Going up is easy. Most of it happens by accident.",
+      "signs": {
+        "step-up": "Watch your step up",
+        "floor-briefly": "Floor 1, briefly",
+        "no-diving": "No diving",
+        "floor-quickly": "Floor 2, quickly",
+        "look-up": "Do not look up",
+        "still-no": "Still no diving",
+        "stairs": "Stairs, probably",
+        "missed": "Missed it!"
+      }
+    },
     "world-10-level-01": {
       "title": "Do Not Erase",
       "description": "Somebody is tidying up this page. You are on this page.",
@@ -1258,6 +1313,77 @@
         "end-promise": "The end. Promise.",
         "dont-look-back": "Don't look back",
         "out-of-paper": "Out of paper"
+      }
+    },
+    "world-10-level-06": {
+      "title": "Not to Scale",
+      "description": "Drawn without a ruler. It shows.",
+      "signs": {
+        "c1-actual-size": "Actual size",
+        "c2-huge-deal": "Huge deal",
+        "c3-say-aah": "Say aah",
+        "c4-big-if-true": "Big if true",
+        "c5-zoomed-in": "Zoomed in",
+        "c6-same-rock": "Same rock. Relax."
+      }
+    },
+    "world-10-level-07": {
+      "title": "Connect the Dots",
+      "description": "The artist got as far as the dots. You get the rest.",
+      "signs": {
+        "any-shape": "Any shape is fine",
+        "good-boy": "Good boy",
+        "start-at-one": "Start at 1",
+        "number-1": "1",
+        "number-2": "2",
+        "number-3": "3",
+        "number-4": "4",
+        "number-5": "5",
+        "four-is-fine": "4 is fine",
+        "also-a-dog": "Also a dog",
+        "last-word": "Famous last word",
+        "spelling": "Spelling: A+"
+      }
+    },
+    "world-10-level-08": {
+      "title": "Flip Book",
+      "description": "Eight drawings of one crate. None of them moves. Promise.",
+      "signs": {
+        "c1-frame": "Frame by frame",
+        "c3-nothing": "Nothing moves",
+        "c4-still": "Still nothing",
+        "c5-delivered": "Delivered!",
+        "c6-legs": "It has no legs",
+        "c7-missing": "Page 7: missing",
+        "c8-return": "Return to sender"
+      }
+    },
+    "world-10-level-09": {
+      "title": "Fold Here",
+      "description": "A neat page. Somebody keeps folding it.",
+      "signs": {
+        "c1-crease": "Crease here",
+        "c2-neatly": "Fold neatly",
+        "c3-origami": "Origami, sort of",
+        "c4-close": "So close!",
+        "c5-middle": "The safe middle",
+        "c6-tidy": "All tidy",
+        "c7-corners": "Crisp corners"
+      },
+      "shifts": {
+        "c1-fold": "OOF SHIFT! Fold!",
+        "c2-fold": "OOF SHIFT! Fold!",
+        "c3-fold": "OOF SHIFT! Fold!",
+        "c3-late": "OOF SHIFT! Us too!",
+        "c4-fold": "OOF SHIFT! Fold!",
+        "c5-fold": "OOF SHIFT! Fold!",
+        "c5-fold-ride": "OOF SHIFT! Fold!",
+        "c6-fold": "OOF SHIFT! Fold!",
+        "c6-again": "OOF SHIFT! Fold again!",
+        "c7-slab-folds": "OOF SHIFT! Fold!",
+        "c7-slab-folds-ride": "OOF SHIFT! Fold!",
+        "c7-thorns-fold": "OOF SHIFT! Us too!",
+        "c7-door-folds": "OOF SHIFT! Me too!"
       }
     }
   }

@@ -1185,6 +1185,61 @@
         "going-down": "নিচে নামছি!"
       }
     },
+    "world-9-level-06": {
+      "title": "বই ফেরত দাও",
+      "description": "গোছানো একটা ঘর। সবাই অবশেষে বই ফেরত দিচ্ছে।",
+      "signs": {
+        "quiet": "শান্ত আর নিরিবিলি",
+        "with-love": "ভালোবাসাসহ ফেরত",
+        "one-more": "আর একটা মাত্র বই",
+        "shelf-space": "তাকে জায়গা নেই",
+        "late-fee": "জরিমানা: এক পিপ",
+        "return-pip": "পিপকে ফেরত দাও"
+      }
+    },
+    "world-9-level-07": {
+      "title": "ডুববে না",
+      "description": "সব জাহাজের একজন ক্যাপ্টেন লাগে। এটার লাগে একটা বালতি।",
+      "signs": {
+        "captain": "ক্যাপ্টেন: পিপ",
+        "stairs": "বরাবরের মতো সিঁড়ি",
+        "cabin": "ক্যাপ্টেনের কেবিন",
+        "seat": "সিট ছেড়ো না",
+        "deck-1": "ডেক ১",
+        "jacket": "লাইফ জ্যাকেট ধারে",
+        "deck-2": "ডেক ২",
+        "deck-3": "ডেক ৩",
+        "thanks": "আবার আসবে!"
+      },
+      "shifts": {
+        "all-aboard": "OOF SHIFT! সবাই উঠে পড়ো।"
+      }
+    },
+    "world-9-level-08": {
+      "title": "চলছে গাড়ি",
+      "description": "লাইব্রেরির মইটার চাকা আছে। ওটা কোথায় যায়, কেউ জিজ্ঞেস করেনি।",
+      "signs": {
+        "c1-door": "দরজা থেকে দরজা",
+        "c2-hold": "শক্ত করে ধরো",
+        "c3-scenic": "ঘুরপথ, দৃশ্য ভালো",
+        "c4-changes": "গাড়ি বদল নেই",
+        "c5-brakes": "ব্রেক: অর্ডার করা"
+      }
+    },
+    "world-9-level-09": {
+      "title": "ওপরে পড়ে যাও",
+      "description": "ওপরে ওঠা সহজ। বেশির ভাগটাই হয়ে যায় ভুল করে।",
+      "signs": {
+        "step-up": "দেখে পা ফেলো",
+        "floor-briefly": "১ তলা, একটুখানি",
+        "no-diving": "ঝাঁপ দেওয়া নিষেধ",
+        "floor-quickly": "২ তলা, ঝটপট",
+        "look-up": "ওপরে তাকিও না",
+        "still-no": "এখনো ঝাঁপ নিষেধ",
+        "stairs": "সিঁড়ি, সম্ভবত",
+        "missed": "ফসকে গেল!"
+      }
+    },
     "world-10-level-01": {
       "title": "মোছা নিষেধ",
       "description": "কেউ একজন এই পাতাটা পরিষ্কার করছে। তুমি এই পাতাতেই আছ।",
@@ -1257,6 +1312,77 @@
         "end-promise": "শেষ। কথা দিলাম।",
         "dont-look-back": "পেছনে তাকিও না",
         "out-of-paper": "কাগজ শেষ"
+      }
+    },
+    "world-10-level-06": {
+      "title": "মাপে মিল নেই",
+      "description": "স্কেল ছাড়া আঁকা। দেখেই বোঝা যায়।",
+      "signs": {
+        "c1-actual-size": "আসল মাপ",
+        "c2-huge-deal": "বিশাল ব্যাপার",
+        "c3-say-aah": "হাঁ করো, আ-আ",
+        "c4-big-if-true": "সত্যি হলে বিশাল",
+        "c5-zoomed-in": "জুম করা",
+        "c6-same-rock": "সেই পাথরই। আরাম।"
+      }
+    },
+    "world-10-level-07": {
+      "title": "বিন্দু মেলাও",
+      "description": "শিল্পী শুধু বিন্দু পর্যন্তই পেরেছেন। বাকিটা তোমার।",
+      "signs": {
+        "any-shape": "যা খুশি আঁকো",
+        "good-boy": "সাবাশ, ভুলু",
+        "start-at-one": "১ থেকে শুরু",
+        "number-1": "১",
+        "number-2": "২",
+        "number-3": "৩",
+        "number-4": "৪",
+        "number-5": "৫",
+        "four-is-fine": "৪ ঠিক আছে",
+        "also-a-dog": "এটাও কুকুর",
+        "last-word": "বিখ্যাত শেষ কথা",
+        "spelling": "বানান: ১০/১০"
+      }
+    },
+    "world-10-level-08": {
+      "title": "ফ্লিপ বুক",
+      "description": "একটা বাক্সের আটটা ছবি। একটাও নড়ে না। কথা দিলাম।",
+      "signs": {
+        "c1-frame": "একটার পর একটা",
+        "c3-nothing": "কিছুই নড়ে না",
+        "c4-still": "এখনও কিছু না",
+        "c5-delivered": "ডেলিভারি শেষ!",
+        "c6-legs": "ওর তো পা নেই",
+        "c7-missing": "পাতা ৭: উধাও",
+        "c8-return": "প্রেরকের কাছে ফেরত"
+      }
+    },
+    "world-10-level-09": {
+      "title": "এখানে ভাঁজ করো",
+      "description": "পরিপাটি পাতা। কেউ শুধু ভাঁজই করে যাচ্ছে।",
+      "signs": {
+        "c1-crease": "ভাঁজটা এখানে",
+        "c2-neatly": "সুন্দর করে ভাঁজ",
+        "c3-origami": "অরিগামি, মোটামুটি",
+        "c4-close": "এই তো, কাছেই!",
+        "c5-middle": "নিরাপদ মাঝখান",
+        "c6-tidy": "সব গোছানো",
+        "c7-corners": "কোনাগুলো নিখুঁত"
+      },
+      "shifts": {
+        "c1-fold": "OOF SHIFT! ভাঁজ!",
+        "c2-fold": "OOF SHIFT! ভাঁজ!",
+        "c3-fold": "OOF SHIFT! ভাঁজ!",
+        "c3-late": "OOF SHIFT! আমরাও!",
+        "c4-fold": "OOF SHIFT! ভাঁজ!",
+        "c5-fold": "OOF SHIFT! ভাঁজ!",
+        "c5-fold-ride": "OOF SHIFT! ভাঁজ!",
+        "c6-fold": "OOF SHIFT! ভাঁজ!",
+        "c6-again": "OOF SHIFT! আবার ভাঁজ!",
+        "c7-slab-folds": "OOF SHIFT! ভাঁজ!",
+        "c7-slab-folds-ride": "OOF SHIFT! ভাঁজ!",
+        "c7-thorns-fold": "OOF SHIFT! আমরাও!",
+        "c7-door-folds": "OOF SHIFT! আমিও!"
       }
     }
   }

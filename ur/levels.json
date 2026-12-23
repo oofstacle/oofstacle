@@ -1185,6 +1185,61 @@
         "going-down": "نیچے جا رہی ہے!"
       }
     },
+    "world-9-level-06": {
+      "title": "کتابیں واپس کرو",
+      "description": "صاف ستھرا کمرہ۔ آخرکار سب اپنی کتابیں لوٹا رہے ہیں۔",
+      "signs": {
+        "quiet": "مکمل سکون",
+        "with-love": "پیار کے ساتھ واپس",
+        "one-more": "بس ایک اور کتاب",
+        "shelf-space": "شیلف بھر گئی",
+        "late-fee": "جرمانہ: ایک پِپ",
+        "return-pip": "پِپ واپس کر دو"
+      }
+    },
+    "world-9-level-07": {
+      "title": "کبھی نہ ڈوبے",
+      "description": "ہر جہاز کو کپتان چاہیے۔ اسے بالٹی چاہیے۔",
+      "signs": {
+        "captain": "کپتان: پِپ",
+        "stairs": "پھر وہی سیڑھیاں",
+        "cabin": "کپتان کا کیبن",
+        "seat": "سیٹ مت چھوڑو",
+        "deck-1": "ڈیک 1",
+        "jacket": "لائف جیکٹ ادھار",
+        "deck-2": "ڈیک 2",
+        "deck-3": "ڈیک 3",
+        "thanks": "پھر آنا!"
+      },
+      "shifts": {
+        "all-aboard": "OOF SHIFT! سب سوار ہو جاؤ۔"
+      }
+    },
+    "world-9-level-08": {
+      "title": "گاڑی چل پڑی",
+      "description": "لائبریری کی سیڑھی میں پہیے ہیں۔ کسی نے نہیں پوچھا کہ وہ جاتی کہاں ہے۔",
+      "signs": {
+        "c1-door": "دروازے تک سروس",
+        "c2-hold": "مضبوطی سے پکڑو",
+        "c3-scenic": "نظاروں والا راستہ",
+        "c4-changes": "یہاں گاڑی نہ بدلو",
+        "c5-brakes": "بریک: آرڈر پر ہیں"
+      }
+    },
+    "world-9-level-09": {
+      "title": "گرو اور اوپر جاؤ",
+      "description": "اوپر جانا آسان ہے۔ زیادہ تر غلطی سے ہو جاتا ہے۔",
+      "signs": {
+        "step-up": "سنبھل کر قدم رکھو",
+        "floor-briefly": "منزل 1، ذرا سی دیر",
+        "no-diving": "چھلانگ منع ہے",
+        "floor-quickly": "منزل 2، جھٹ پٹ",
+        "look-up": "اوپر مت دیکھو",
+        "still-no": "اب بھی منع ہے",
+        "stairs": "سیڑھیاں، شاید",
+        "missed": "چوک گئے!"
+      }
+    },
     "world-10-level-01": {
       "title": "مٹانا منع ہے",
       "description": "کوئی اس صفحے کی صفائی کر رہا ہے۔ تم اسی صفحے پر ہو۔",
@@ -1257,6 +1312,77 @@
         "end-promise": "ختم شد۔ وعدہ رہا۔",
         "dont-look-back": "پیچھے مت دیکھو",
         "out-of-paper": "کاغذ ختم"
+      }
+    },
+    "world-10-level-06": {
+      "title": "ناپ کا پتا نہیں",
+      "description": "بغیر پیمانے کے بنایا۔ صاف نظر آتا ہے۔",
+      "signs": {
+        "c1-actual-size": "اصلی سائز",
+        "c2-huge-deal": "بہت بڑی بات",
+        "c3-say-aah": "منہ کھولو، آ آ",
+        "c4-big-if-true": "سچ ہو تو بڑا ہے",
+        "c5-zoomed-in": "زوم کیا ہوا",
+        "c6-same-rock": "وہی پتھر۔ آرام سے"
+      }
+    },
+    "world-10-level-07": {
+      "title": "نقطے ملاؤ",
+      "description": "مصور بس نقطوں تک پہنچا۔ باقی تم دیکھو۔",
+      "signs": {
+        "any-shape": "کچھ بھی چلے گا",
+        "good-boy": "شاباش، شیرو",
+        "start-at-one": "1 سے شروع کرو",
+        "number-1": "1",
+        "number-2": "2",
+        "number-3": "3",
+        "number-4": "4",
+        "number-5": "5",
+        "four-is-fine": "4 ٹھیک ہے",
+        "also-a-dog": "یہ بھی کتا ہے",
+        "last-word": "مشہور آخری لفظ",
+        "spelling": "املا: 10/10"
+      }
+    },
+    "world-10-level-08": {
+      "title": "فلپ بُک",
+      "description": "ایک ڈبے کی آٹھ تصویریں۔ کوئی نہیں ہلتی۔ وعدہ رہا۔",
+      "signs": {
+        "c1-frame": "ایک ایک کر کے",
+        "c3-nothing": "کچھ نہیں ہلتا",
+        "c4-still": "اب بھی کچھ نہیں",
+        "c5-delivered": "ڈیلیور ہو گیا!",
+        "c6-legs": "اس کی ٹانگیں نہیں",
+        "c7-missing": "صفحہ 7: غائب",
+        "c8-return": "واپس بھیج دو"
+      }
+    },
+    "world-10-level-09": {
+      "title": "یہاں سے موڑو",
+      "description": "صاف صفحہ۔ کوئی اسے موڑتا ہی جا رہا ہے۔",
+      "signs": {
+        "c1-crease": "تہہ کا نشان",
+        "c2-neatly": "صفائی سے موڑو",
+        "c3-origami": "اوریگامی جیسا کچھ",
+        "c4-close": "بس، پاس ہی ہے!",
+        "c5-middle": "بیچ میں سب محفوظ",
+        "c6-tidy": "سب صاف ستھرا",
+        "c7-corners": "کونے بالکل سیدھے"
+      },
+      "shifts": {
+        "c1-fold": "OOF SHIFT! موڑو!",
+        "c2-fold": "OOF SHIFT! موڑو!",
+        "c3-fold": "OOF SHIFT! موڑو!",
+        "c3-late": "OOF SHIFT! ہم بھی!",
+        "c4-fold": "OOF SHIFT! موڑو!",
+        "c5-fold": "OOF SHIFT! موڑو!",
+        "c5-fold-ride": "OOF SHIFT! موڑو!",
+        "c6-fold": "OOF SHIFT! موڑو!",
+        "c6-again": "OOF SHIFT! پھر موڑو!",
+        "c7-slab-folds": "OOF SHIFT! موڑو!",
+        "c7-slab-folds-ride": "OOF SHIFT! موڑو!",
+        "c7-thorns-fold": "OOF SHIFT! ہم بھی!",
+        "c7-door-folds": "OOF SHIFT! میں بھی!"
       }
     }
   }

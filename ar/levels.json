@@ -1185,6 +1185,61 @@
         "going-down": "إلى الأسفل!"
       }
     },
+    "world-9-level-06": {
+      "title": "تأخرت الكتب",
+      "description": "غرفة مرتبة. الجميع يعيدون كتبهم أخيرًا.",
+      "signs": {
+        "quiet": "هدوء تام",
+        "with-love": "أُعيد مع حبي",
+        "one-more": "كتاب أخير فقط",
+        "shelf-space": "لا مكان على الرف",
+        "late-fee": "الغرامة: بيب واحد",
+        "return-pip": "نرجو إعادة بيب"
+      }
+    },
+    "world-9-level-07": {
+      "title": "لا تغرق أبدًا",
+      "description": "كل سفينة تحتاج إلى قبطان. هذه تحتاج إلى دلو.",
+      "signs": {
+        "captain": "القبطان: بيب",
+        "stairs": "الدرج كالعادة",
+        "cabin": "مقصورة القبطان",
+        "seat": "ابقَ في مقعدك",
+        "deck-1": "السطح 1",
+        "jacket": "سترة النجاة معارة",
+        "deck-2": "السطح 2",
+        "deck-3": "السطح 3",
+        "thanks": "شكرًا لإبحارك"
+      },
+      "shifts": {
+        "all-aboard": "OOF SHIFT! ليصعد الجميع."
+      }
+    },
+    "world-9-level-08": {
+      "title": "الأمور تسير",
+      "description": "لسُلَّم المكتبة عجلات، ولم يسأل أحد إلى أين يذهب.",
+      "signs": {
+        "c1-door": "من الباب للباب",
+        "c2-hold": "تمسّك جيدًا",
+        "c3-scenic": "طريق المناظر",
+        "c4-changes": "لا تبديل هنا",
+        "c5-brakes": "المكابح: قيد الطلب"
+      }
+    },
+    "world-9-level-09": {
+      "title": "السقوط إلى أعلى",
+      "description": "الصعود سهل. معظمه يحدث بالصدفة.",
+      "signs": {
+        "step-up": "انتبه لخطوتك",
+        "floor-briefly": "الطابق 1، للحظة",
+        "no-diving": "ممنوع القفز",
+        "floor-quickly": "الطابق 2، بسرعة",
+        "look-up": "لا تنظر لأعلى",
+        "still-no": "ما زال ممنوعًا",
+        "stairs": "درج، على الأرجح",
+        "missed": "فاتك الباب!"
+      }
+    },
     "world-10-level-01": {
       "title": "ممنوع المسح",
       "description": "أحدهم ينظّف هذه الصفحة. وأنت في هذه الصفحة.",
@@ -1257,6 +1312,77 @@
         "end-promise": "النهاية. أعدك.",
         "dont-look-back": "لا تنظر خلفك",
         "out-of-paper": "نفد الورق"
+      }
+    },
+    "world-10-level-06": {
+      "title": "المقاس غير دقيق",
+      "description": "رُسمت بلا مسطرة. وهذا واضح.",
+      "signs": {
+        "c1-actual-size": "الحجم الحقيقي",
+        "c2-huge-deal": "أمر ضخم",
+        "c3-say-aah": "افتح فمك، آآآه",
+        "c4-big-if-true": "ضخم إن صح",
+        "c5-zoomed-in": "صورة مكبّرة",
+        "c6-same-rock": "نفس الصخرة. اطمئن"
+      }
+    },
+    "world-10-level-07": {
+      "title": "صِل النقاط",
+      "description": "وصل الرسّام إلى النقاط وتوقف. الباقي عليك.",
+      "signs": {
+        "any-shape": "أي شكل يناسب",
+        "good-boy": "أحسنت يا كلبي",
+        "start-at-one": "ابدأ من 1",
+        "number-1": "1",
+        "number-2": "2",
+        "number-3": "3",
+        "number-4": "4",
+        "number-5": "5",
+        "four-is-fine": "الرقم 4 سليم",
+        "also-a-dog": "هذا كلب أيضًا",
+        "last-word": "كلمة أخيرة شهيرة",
+        "spelling": "الإملاء: 10/10"
+      }
+    },
+    "world-10-level-08": {
+      "title": "دفتر الصور المتحركة",
+      "description": "ثماني رسومات لصندوق واحد. لا شيء منها يتحرك. وعد.",
+      "signs": {
+        "c1-frame": "صورة بعد صورة",
+        "c3-nothing": "لا شيء يتحرك",
+        "c4-still": "ما زال لا شيء",
+        "c5-delivered": "تم التوصيل!",
+        "c6-legs": "ليس له أرجل",
+        "c7-missing": "الصفحة 7: مفقودة",
+        "c8-return": "يُعاد إلى المرسل"
+      }
+    },
+    "world-10-level-09": {
+      "title": "اطوِ هنا",
+      "description": "صفحة مرتبة. لكن أحدهم لا يتوقف عن طيّها.",
+      "signs": {
+        "c1-crease": "خط الطيّ هنا",
+        "c2-neatly": "اطوِ بعناية",
+        "c3-origami": "أوريغامي تقريبًا",
+        "c4-close": "قريب جدًا!",
+        "c5-middle": "الوسط الآمن",
+        "c6-tidy": "كل شيء مرتب",
+        "c7-corners": "زوايا متقنة"
+      },
+      "shifts": {
+        "c1-fold": "OOF SHIFT! اطوِ!",
+        "c2-fold": "OOF SHIFT! اطوِ!",
+        "c3-fold": "OOF SHIFT! اطوِ!",
+        "c3-late": "OOF SHIFT! ونحن أيضًا!",
+        "c4-fold": "OOF SHIFT! اطوِ!",
+        "c5-fold": "OOF SHIFT! اطوِ!",
+        "c5-fold-ride": "OOF SHIFT! اطوِ!",
+        "c6-fold": "OOF SHIFT! اطوِ!",
+        "c6-again": "OOF SHIFT! اطوِ مجددًا!",
+        "c7-slab-folds": "OOF SHIFT! اطوِ!",
+        "c7-slab-folds-ride": "OOF SHIFT! اطوِ!",
+        "c7-thorns-fold": "OOF SHIFT! ونحن أيضًا!",
+        "c7-door-folds": "OOF SHIFT! وأنا أيضًا!"
       }
     }
   }
