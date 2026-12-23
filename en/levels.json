@@ -1137,6 +1137,17 @@
         "tap-open": "OOF SHIFT! That was the tap."
       }
     },
+    "world-9-level-03": {
+      "title": "Alphabetical Order",
+      "description": "Everything here has its own drawer. Nobody asked the drawers.",
+      "signs": {
+        "c1-no-stairs": "No stairs here",
+        "c2-same": "Same as last room",
+        "c3-relax": "Sit back, relax",
+        "c4-stuck": "Top one is stuck",
+        "c5-neat": "Neatly filed"
+      }
+    },
     "world-9-level-04": {
       "title": "Floor 3, Again",
       "description": "Every floor in this archive is floor 3. The stairs have stopped arguing about it.",
