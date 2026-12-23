@@ -1134,6 +1134,19 @@
         "c7-hurry": "Hurry! Hurry!",
         "c8-trick": "Trick question"
       }
+    },
+    "world-10-level-04": {
+      "title": "Second Draft",
+      "description": "One page, corrected six times. Every version is the final one.",
+      "signs": {
+        "best-step": "Best step so far",
+        "version-1": "Version 1",
+        "version-2": "Version 2 (final)",
+        "final-final": "Final final",
+        "moved": "Moved to margin",
+        "a-wall": "A wall. Obviously.",
+        "see-version-1": "See version 1"
+      }
     }
   }
 }
