@@ -32,6 +32,10 @@
     "world-8": {
       "name": "Try Again",
       "description": "Take a number. The door says Next. It does not say next what."
+    },
+    "world-9": {
+      "name": "Upstairs",
+      "description": "The cellar is full of ink and it has started taking the stairs."
     }
   },
   "levels": {
@@ -1099,6 +1103,21 @@
         "last-4": "FINAL final",
         "last-5": "FINAL, use this",
         "last-6": "Copy of FINAL"
+      }
+    },
+    "world-9-level-01": {
+      "title": "Going Up",
+      "description": "The archive is flooding with ink. Nobody has written it down yet.",
+      "signs": {
+        "leak": "Small leak",
+        "ladder": "Safe ladder",
+        "mind-ink": "Mind the ink",
+        "floor-a": "Floor 1",
+        "quiet": "Quiet, please",
+        "floor-b": "Floor 3",
+        "floor-c": "Floor 3, again",
+        "floor-d": "Floor 2",
+        "made-it": "You made it!"
       }
     }
   }
