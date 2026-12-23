@@ -1120,6 +1120,20 @@
         "the-end": "The end (draft)",
         "see-page-two": "OK, the real end"
       }
+    },
+    "world-10-level-03": {
+      "title": "Pop Quiz",
+      "description": "Eight questions, five seconds each. The door did not study.",
+      "signs": {
+        "c1-name": "Name: Pip (draft)",
+        "c2-right": "Right answer",
+        "c3-grade": "Nice floor. A+",
+        "c4-absent": "Floor: absent",
+        "c5-count": "Question 5 of 4",
+        "c6-steps": "Show your steps",
+        "c7-hurry": "Hurry! Hurry!",
+        "c8-trick": "Trick question"
+      }
     }
   }
 }
