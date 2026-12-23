@@ -40,6 +40,10 @@
     "world-10": {
       "name": "Rough Draft",
       "description": "You were drawn in a hurry. Something behind you is fixing that."
+    },
+    "world-11": {
+      "name": "Wrong Buttons",
+      "description": "A control room. Every button is labelled. Some of them correctly."
     }
   },
   "levels": {
@@ -1384,6 +1388,66 @@
         "c7-slab-folds-ride": "OOF SHIFT! Fold!",
         "c7-thorns-fold": "OOF SHIFT! Us too!",
         "c7-door-folds": "OOF SHIFT! Me too!"
+      }
+    },
+    "world-11-level-01": {
+      "title": "Right This Way",
+      "description": "All buttons were tested. The buttons passed. The testers are resting now.",
+      "signs": {
+        "c1-tested": "Tested twice",
+        "c2-fine": "Probably fine",
+        "c3-press": "Do not press",
+        "c4-belt": "Belt is boss",
+        "c5-lights": "Light is optional",
+        "c5-exit": "Exit, we think"
+      }
+    },
+    "world-11-level-02": {
+      "title": "Skull Drops By",
+      "description": "The screen came loose. The death counter would like to meet you in person.",
+      "signs": {
+        "c1-screen": "Screen looks fine",
+        "c2-screws": "Quality screws",
+        "c3-wait": "Wait over there",
+        "c4-pause-sign": "Take a pause",
+        "c5-glue": "Fixed with glue"
+      }
+    },
+    "world-11-level-03": {
+      "title": "Night Shift",
+      "description": "We save on electricity. We also save on warnings. Welcome to the night crew.",
+      "signs": {
+        "c1-lights": "Lights are on us",
+        "c2-solid": "Very solid",
+        "c3-exit": "Exit. Trust me",
+        "c4-welcome": "You're welcome",
+        "c5-shift": "Shift ends here"
+      }
+    },
+    "world-11-level-04": {
+      "title": "Same Room, New Labels",
+      "description": "We only changed the labels. Then we changed the changes. The room is fine. The room was always fine.",
+      "signs": {
+        "head-office": "Head office",
+        "labels-1": "Fully labelled",
+        "labels-2": "Labels improved",
+        "labels-3": "Labels fixed",
+        "labels-4": "Fixed the fix",
+        "labels-5": "Fixed for good",
+        "labels-6": "Who fixed this?"
+      }
+    },
+    "world-11-level-05": {
+      "title": "All Hands on Deck",
+      "description": "Every liar in the building came to work today. Nobody told the safety inspector.",
+      "signs": {
+        "c1-keep": "Keep right",
+        "c2-counter": "Counter is closed",
+        "c3-bulbs": "Bulbs on order",
+        "c4-hurry": "Hurry up!",
+        "c5-break": "Break room",
+        "c6-wait": "Wait for it...",
+        "c6-trap": "Huge trap here"
       }
     }
   }
