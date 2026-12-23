@@ -1163,6 +1163,21 @@
         "a-wall": "A wall. Obviously.",
         "see-version-1": "See version 1"
       }
+    },
+    "world-10-level-05": {
+      "title": "The Last Page",
+      "description": "Nearly finished. So are you.",
+      "signs": {
+        "almost-done": "Almost done",
+        "due-yesterday": "Due: yesterday",
+        "nice-way": "Take the nice way",
+        "walk-dont-run": "Walk, don't run",
+        "jump-here": "Jump here",
+        "check-work": "Check your work",
+        "end-promise": "The end. Promise.",
+        "dont-look-back": "Don't look back",
+        "out-of-paper": "Out of paper"
+      }
     }
   }
 }

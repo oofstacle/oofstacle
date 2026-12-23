@@ -1162,6 +1162,21 @@
         "a-wall": "दीवार है। पक्का।",
         "see-version-1": "वर्ज़न 1 देखो"
       }
+    },
+    "world-10-level-05": {
+      "title": "आख़िरी पन्ना",
+      "description": "काम लगभग ख़त्म। और तुम भी।",
+      "signs": {
+        "almost-done": "बस, हो ही गया",
+        "due-yesterday": "जमा: बीते कल",
+        "nice-way": "सुंदर रास्ता लो",
+        "walk-dont-run": "दौड़ो मत, चलो",
+        "jump-here": "यहाँ कूदो",
+        "check-work": "दोबारा जाँच लो",
+        "end-promise": "समाप्त। वादा रहा।",
+        "dont-look-back": "पीछे मत देखो",
+        "out-of-paper": "काग़ज़ ख़त्म"
+      }
     }
   }
 }

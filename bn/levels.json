@@ -1162,6 +1162,21 @@
         "a-wall": "দেয়াল। অবশ্যই।",
         "see-version-1": "সংস্করণ ১ দেখো"
       }
+    },
+    "world-10-level-05": {
+      "title": "শেষ পাতা",
+      "description": "কাজ প্রায় শেষ। তুমিও প্রায় শেষ।",
+      "signs": {
+        "almost-done": "এই তো হয়ে গেল",
+        "due-yesterday": "জমা: গতকাল",
+        "nice-way": "সুন্দর পথে যাও",
+        "walk-dont-run": "দৌড়াবে না, হাঁটো",
+        "jump-here": "এখানে লাফ দাও",
+        "check-work": "খাতা মিলিয়ে নাও",
+        "end-promise": "শেষ। কথা দিলাম।",
+        "dont-look-back": "পেছনে তাকিও না",
+        "out-of-paper": "কাগজ শেষ"
+      }
     }
   }
 }

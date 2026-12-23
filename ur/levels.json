@@ -1162,6 +1162,21 @@
         "a-wall": "دیوار ہے۔ ظاہر ہے۔",
         "see-version-1": "ورژن 1 دیکھو"
       }
+    },
+    "world-10-level-05": {
+      "title": "آخری صفحہ",
+      "description": "کام تقریباً ختم۔ اور تم بھی۔",
+      "signs": {
+        "almost-done": "بس ہو ہی گیا",
+        "due-yesterday": "جمع: گزشتہ کل",
+        "nice-way": "پیارا راستہ لو",
+        "walk-dont-run": "دوڑو مت، چلو",
+        "jump-here": "یہاں کودو",
+        "check-work": "دوبارہ جانچ لو",
+        "end-promise": "ختم شد۔ وعدہ رہا۔",
+        "dont-look-back": "پیچھے مت دیکھو",
+        "out-of-paper": "کاغذ ختم"
+      }
     }
   }
 }

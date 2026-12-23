@@ -1162,6 +1162,21 @@
         "a-wall": "جدار. طبعًا.",
         "see-version-1": "انظر النسخة 1"
       }
+    },
+    "world-10-level-05": {
+      "title": "الصفحة الأخيرة",
+      "description": "اقتربت النهاية. ونهايتك أيضًا.",
+      "signs": {
+        "almost-done": "أوشكنا أن ننتهي",
+        "due-yesterday": "التسليم: أمس",
+        "nice-way": "خذ الطريق الجميل",
+        "walk-dont-run": "امشِ ولا تركض",
+        "jump-here": "اقفز هنا",
+        "check-work": "راجع إجاباتك",
+        "end-promise": "النهاية. أعدك.",
+        "dont-look-back": "لا تنظر خلفك",
+        "out-of-paper": "نفد الورق"
+      }
     }
   }
 }
