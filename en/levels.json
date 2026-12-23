@@ -32,6 +32,10 @@
     "world-8": {
       "name": "Try Again",
       "description": "Take a number. The door says Next. It does not say next what."
+    },
+    "world-9": {
+      "name": "Upstairs",
+      "description": "The cellar is full of ink and it has started taking the stairs."
     }
   },
   "levels": {
@@ -1099,6 +1103,83 @@
         "last-4": "FINAL final",
         "last-5": "FINAL, use this",
         "last-6": "Copy of FINAL"
+      }
+    },
+    "world-9-level-01": {
+      "title": "Going Up",
+      "description": "The archive is flooding with ink. Nobody has written it down yet.",
+      "signs": {
+        "leak": "Small leak",
+        "ladder": "Safe ladder",
+        "mind-ink": "Mind the ink",
+        "floor-a": "Floor 1",
+        "quiet": "Quiet, please",
+        "floor-b": "Floor 3",
+        "floor-c": "Floor 3, again",
+        "floor-d": "Floor 2",
+        "made-it": "You made it!"
+      }
+    },
+    "world-9-level-02": {
+      "title": "Pull the Plug",
+      "description": "There is an emergency drain. It has waited years for an emergency.",
+      "signs": {
+        "monday": "Dry by Monday",
+        "drain-1": "Emergency drain",
+        "dry": "Nice and dry",
+        "what-ink": "Ink? What ink?",
+        "drain-2": "Spare drain",
+        "drain-3": "Definitely a drain"
+      },
+      "shifts": {
+        "plug": "OOF SHIFT! Glug, glug.",
+        "came-back": "OOF SHIFT! It came back.",
+        "tap-open": "OOF SHIFT! That was the tap."
+      }
+    },
+    "world-9-level-03": {
+      "title": "Alphabetical Order",
+      "description": "Everything here has its own drawer. Nobody asked the drawers.",
+      "signs": {
+        "c1-no-stairs": "No stairs here",
+        "c2-same": "Same as last room",
+        "c3-relax": "Sit back, relax",
+        "c4-stuck": "Top one is stuck",
+        "c5-neat": "Neatly filed"
+      }
+    },
+    "world-9-level-04": {
+      "title": "Floor 3, Again",
+      "description": "Every floor in this archive is floor 3. The stairs have stopped arguing about it.",
+      "signs": {
+        "floor-1": "Floor 3",
+        "lost": "Not lost at all",
+        "floor-2": "Floor 3",
+        "same": "Same as before",
+        "floor-3": "Floor 3",
+        "been-here": "Been here before?",
+        "floor-4": "Floor 3",
+        "nice-ladder": "Nice ladder!",
+        "floor-5": "Floor 3",
+        "new-floor": "Brand new floor",
+        "finally": "Finally, floor 4"
+      }
+    },
+    "world-9-level-05": {
+      "title": "Express Lift",
+      "description": "It goes up. It also goes other places.",
+      "signs": {
+        "max-pip": "Max 1 Pip",
+        "stairs": "Easy way up",
+        "non-stop": "No stops!",
+        "way-out": "Way out",
+        "floor-half": "Floor 2 and a bit",
+        "floor-b": "Floor 2",
+        "floor-a": "Floor 1",
+        "cellar-board": "Cellar",
+        "same-lift": "Same lift again",
+        "no-exit": "Not an exit",
+        "going-down": "Going down!"
       }
     }
   }
