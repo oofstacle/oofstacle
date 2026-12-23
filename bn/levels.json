@@ -1135,6 +1135,23 @@
         "came-back": "OOF SHIFT! কালি ফিরে এসেছে।",
         "tap-open": "OOF SHIFT! ওটা ছিল কল।"
       }
+    },
+    "world-9-level-05": {
+      "title": "এক্সপ্রেস লিফট",
+      "description": "এটা ওপরে যায়। আরও কিছু জায়গায়ও যায়।",
+      "signs": {
+        "max-pip": "সর্বোচ্চ ১ পিপ",
+        "stairs": "সহজ রাস্তা",
+        "non-stop": "কোথাও থামে না!",
+        "way-out": "বের হওয়ার পথ",
+        "floor-half": "আড়াই তলা",
+        "floor-b": "২ তলা",
+        "floor-a": "১ তলা",
+        "cellar-board": "নিচের ঘর",
+        "same-lift": "আবার সেই লিফট",
+        "no-exit": "বের হওয়ার পথ না",
+        "going-down": "নিচে নামছি!"
+      }
     }
   }
 }

@@ -1135,6 +1135,23 @@
         "came-back": "OOF SHIFT! لقد عاد الحبر.",
         "tap-open": "OOF SHIFT! كان ذلك الصنبور."
       }
+    },
+    "world-9-level-05": {
+      "title": "المصعد السريع",
+      "description": "يصعد. ويذهب إلى أماكن أخرى أيضًا.",
+      "signs": {
+        "max-pip": "بيب واحد فقط",
+        "stairs": "طريق سهل",
+        "non-stop": "بلا توقف!",
+        "way-out": "المخرج",
+        "floor-half": "الطابق 2 ونصف",
+        "floor-b": "الطابق 2",
+        "floor-a": "الطابق 1",
+        "cellar-board": "القبو",
+        "same-lift": "نفس المصعد",
+        "no-exit": "ليس مخرجًا",
+        "going-down": "إلى الأسفل!"
+      }
     }
   }
 }

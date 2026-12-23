@@ -1136,6 +1136,23 @@
         "came-back": "OOF SHIFT! It came back.",
         "tap-open": "OOF SHIFT! That was the tap."
       }
+    },
+    "world-9-level-05": {
+      "title": "Express Lift",
+      "description": "It goes up. It also goes other places.",
+      "signs": {
+        "max-pip": "Max 1 Pip",
+        "stairs": "Easy way up",
+        "non-stop": "No stops!",
+        "way-out": "Way out",
+        "floor-half": "Floor 2 and a bit",
+        "floor-b": "Floor 2",
+        "floor-a": "Floor 1",
+        "cellar-board": "Cellar",
+        "same-lift": "Same lift again",
+        "no-exit": "Not an exit",
+        "going-down": "Going down!"
+      }
     }
   }
 }

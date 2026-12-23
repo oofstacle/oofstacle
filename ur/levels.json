@@ -1135,6 +1135,23 @@
         "came-back": "OOF SHIFT! سیاہی لوٹ آئی۔",
         "tap-open": "OOF SHIFT! وہ تو نل تھا۔"
       }
+    },
+    "world-9-level-05": {
+      "title": "ایکسپریس لفٹ",
+      "description": "یہ اوپر جاتی ہے۔ اور بھی کئی جگہ جاتی ہے۔",
+      "signs": {
+        "max-pip": "صرف 1 پِپ",
+        "stairs": "آسان راستہ",
+        "non-stop": "کہیں نہیں رکتی!",
+        "way-out": "باہر کا راستہ",
+        "floor-half": "ڈھائی منزل",
+        "floor-b": "منزل 2",
+        "floor-a": "منزل 1",
+        "cellar-board": "تہہ خانہ",
+        "same-lift": "پھر وہی لفٹ",
+        "no-exit": "یہ راستہ نہیں ہے",
+        "going-down": "نیچے جا رہی ہے!"
+      }
     }
   }
 }
