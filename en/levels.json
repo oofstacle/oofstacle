@@ -1137,6 +1137,23 @@
         "tap-open": "OOF SHIFT! That was the tap."
       }
     },
+    "world-9-level-04": {
+      "title": "Floor 3, Again",
+      "description": "Every floor in this archive is floor 3. The stairs have stopped arguing about it.",
+      "signs": {
+        "floor-1": "Floor 3",
+        "lost": "Not lost at all",
+        "floor-2": "Floor 3",
+        "same": "Same as before",
+        "floor-3": "Floor 3",
+        "been-here": "Been here before?",
+        "floor-4": "Floor 3",
+        "nice-ladder": "Nice ladder!",
+        "floor-5": "Floor 3",
+        "new-floor": "Brand new floor",
+        "finally": "Finally, floor 4"
+      }
+    },
     "world-9-level-05": {
       "title": "Express Lift",
       "description": "It goes up. It also goes other places.",
