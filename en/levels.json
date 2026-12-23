@@ -1121,6 +1121,22 @@
         "see-page-two": "OK, the real end"
       }
     },
+    "world-10-level-02": {
+      "title": "Nap Time",
+      "description": "The eraser had a long night. Please keep your voice down.",
+      "signs": {
+        "up-all-night": "Up all night",
+        "rest-area": "Rest area",
+        "no-hurry": "No hurry at all",
+        "snore": "Snore (sketch)",
+        "stairs": "Stairs (finished)",
+        "shh": "Shh",
+        "rest-area-2": "Rest area 2",
+        "power-nap": "Power nap",
+        "soft-landing": "Soft landing",
+        "sweet-dreams": "Sweet dreams"
+      }
+    },
     "world-10-level-03": {
       "title": "Pop Quiz",
       "description": "Eight questions, five seconds each. The door did not study.",
