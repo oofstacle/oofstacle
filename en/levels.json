@@ -1117,6 +1117,17 @@
         "c5-exit": "Exit, we think"
       }
     },
+    "world-11-level-02": {
+      "title": "Skull Drops By",
+      "description": "The screen came loose. The death counter would like to meet you in person.",
+      "signs": {
+        "c1-screen": "Screen looks fine",
+        "c2-screws": "Quality screws",
+        "c3-wait": "Wait over there",
+        "c4-pause-sign": "Take a pause",
+        "c5-glue": "Fixed with glue"
+      }
+    },
     "world-11-level-03": {
       "title": "Night Shift",
       "description": "We save on electricity. We also save on warnings. Welcome to the night crew.",
