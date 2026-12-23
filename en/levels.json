@@ -44,6 +44,10 @@
     "world-11": {
       "name": "Wrong Buttons",
       "description": "A control room. Every button is labelled. Some of them correctly."
+    },
+    "world-12": {
+      "name": "Lost and Filed",
+      "description": "One key, one door, every room in order. Nobody said which order."
     }
   },
   "levels": {
@@ -1448,6 +1452,85 @@
         "c5-break": "Break room",
         "c6-wait": "Wait for it...",
         "c6-trap": "Huge trap here"
+      }
+    },
+    "world-12-level-01": {
+      "title": "Room for Error",
+      "description": "The door is right here. The key is not. How hard can going back be?",
+      "signs": {
+        "room-4": "Room 4",
+        "plan": "You are here",
+        "room-1": "Room 1, upstairs",
+        "plan-back": "You were here",
+        "not-this-one": "Not this one",
+        "room-4-copy": "Room 4 (copy)"
+      }
+    },
+    "world-12-level-02": {
+      "title": "Copy of a Copy",
+      "description": "Pull the lever, take the door. It works every time. That is the problem.",
+      "signs": {
+        "original": "Original",
+        "plan": "You are here",
+        "original-used": "Original (used)",
+        "plan-miss": "Miss me?",
+        "original-copy": "Original (copy)",
+        "copy-copy": "Copy (copy)",
+        "misprint": "Misprint",
+        "plan-lost": "You are lost",
+        "final-copy": "Final_v2 (copy)"
+      }
+    },
+    "world-12-level-03": {
+      "title": "Bottom Drawer",
+      "description": "The exit is at the very bottom. The key is at the very top. Mind the gaps.",
+      "signs": {
+        "jump-higher": "Just jump higher",
+        "not-what-i-meant": "Not what I meant",
+        "also-a-hole": "Also a hole",
+        "solid-floor": "Solid floor",
+        "the-bottom": "This is the bottom",
+        "still-the-bottom": "Still the bottom"
+      },
+      "shifts": {
+        "going-down": "OOF SHIFT! Going down!",
+        "after-me": "OOF SHIFT! After me!"
+      }
+    },
+    "world-12-level-04": {
+      "title": "As Per the Plan",
+      "description": "Signs everywhere, arrows everywhere and one old floor plan nobody trusts.",
+      "signs": {
+        "just-a-closet": "Just a closet",
+        "everyone-goes-here": "Everyone goes here",
+        "everyone-came-back": "Everyone came back",
+        "safe-bridge": "Safe bridge",
+        "mind-the-hole": "Mind the hole",
+        "main-entrance": "Main entrance",
+        "dont-even-try": "Don't even try",
+        "the-safe-way": "The safe way",
+        "ink-never-lies": "Ink never lies",
+        "just-a-wall": "Just a wall",
+        "exit-obviously": "Exit, obviously"
+      }
+    },
+    "world-12-level-05": {
+      "title": "Signed in Triplicate",
+      "description": "Fetch a key and a stamp, in any order. Both orders are wrong.",
+      "signs": {
+        "sign-here": "Sign here",
+        "and-here": "And here",
+        "and-there": "And there",
+        "out-tray": "Out tray",
+        "nothing-changed": "Nothing changed",
+        "upside-down": "Upside down",
+        "express-mail": "Express mail",
+        "not-slippery": "Not slippery",
+        "no-waiting": "No waiting",
+        "no-waiting-2": "No waiting"
+      },
+      "shifts": {
+        "heavy-key": "OOF SHIFT! Heavy key!"
       }
     }
   }

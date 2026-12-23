@@ -43,6 +43,10 @@
     "world-11": {
       "name": "أزرار بالمقلوب",
       "description": "غرفة تحكم. على كل زر اسمه. وبعض الأسماء صحيح."
+    },
+    "world-12": {
+      "name": "ضاع في الملفات",
+      "description": "مفتاح واحد وباب واحد وكل الغرف مرتّبة. لم يقل أحد بأي ترتيب."
     }
   },
   "levels": {
@@ -1447,6 +1451,85 @@
         "c5-break": "غرفة الراحة",
         "c6-wait": "انتظر قليلًا...",
         "c6-trap": "هنا فخ ضخم"
+      }
+    },
+    "world-12-level-01": {
+      "title": "غرفة للخطأ",
+      "description": "الباب هنا تمامًا. المفتاح ليس هنا. كم ستكون العودة صعبة؟",
+      "signs": {
+        "room-4": "الغرفة 4",
+        "plan": "أنت هنا",
+        "room-1": "الغرفة 1، فوق",
+        "plan-back": "كنت هنا",
+        "not-this-one": "ليس هذا",
+        "room-4-copy": "الغرفة 4 (نسخة)"
+      }
+    },
+    "world-12-level-02": {
+      "title": "نسخة من النسخة",
+      "description": "اسحب الذراع وادخل من الباب. ينجح الأمر كل مرة. وهذه هي المشكلة.",
+      "signs": {
+        "original": "الأصل",
+        "plan": "أنت هنا",
+        "original-used": "الأصل (مستعمل)",
+        "plan-miss": "اشتقت إليّ؟",
+        "original-copy": "الأصل (نسخة)",
+        "copy-copy": "نسخة (نسخة)",
+        "misprint": "خطأ مطبعي",
+        "plan-lost": "أنت تائه",
+        "final-copy": "نهائي_v2 (نسخة)"
+      }
+    },
+    "world-12-level-03": {
+      "title": "الدُّرج الأخير",
+      "description": "المخرج في الأسفل تمامًا. المفتاح في الأعلى تمامًا. انتبه للفراغات.",
+      "signs": {
+        "jump-higher": "اقفز أعلى فقط",
+        "not-what-i-meant": "لم أقصد هذا",
+        "also-a-hole": "هذه حفرة أيضًا",
+        "solid-floor": "أرضية صلبة",
+        "the-bottom": "هذا هو القاع",
+        "still-the-bottom": "ما زلنا في القاع"
+      },
+      "shifts": {
+        "going-down": "OOF SHIFT! ننزل الآن!",
+        "after-me": "OOF SHIFT! اتبعني!"
+      }
+    },
+    "world-12-level-04": {
+      "title": "حسب المخطط",
+      "description": "لافتات في كل مكان وأسهم في كل مكان ومخطط قديم لا يثق به أحد.",
+      "signs": {
+        "just-a-closet": "مجرد خزانة",
+        "everyone-goes-here": "الكل يذهب من هنا",
+        "everyone-came-back": "الكل رجع",
+        "safe-bridge": "جسر آمن",
+        "mind-the-hole": "انتبه للحفرة",
+        "main-entrance": "المدخل الرئيسي",
+        "dont-even-try": "لا تحاول حتى",
+        "the-safe-way": "الطريق الآمن",
+        "ink-never-lies": "الحبر لا يكذب",
+        "just-a-wall": "مجرد جدار",
+        "exit-obviously": "المخرج طبعًا"
+      }
+    },
+    "world-12-level-05": {
+      "title": "توقيع على ثلاث نسخ",
+      "description": "أحضر مفتاحًا وختمًا بأي ترتيب. كلا الترتيبين خطأ.",
+      "signs": {
+        "sign-here": "وقّع هنا",
+        "and-here": "وهنا أيضًا",
+        "and-there": "وهناك أيضًا",
+        "out-tray": "صندوق الصادر",
+        "nothing-changed": "لم يتغير شيء",
+        "upside-down": "محفوظ بالمقلوب",
+        "express-mail": "بريد سريع",
+        "not-slippery": "غير زلق",
+        "no-waiting": "بلا انتظار",
+        "no-waiting-2": "بلا انتظار"
+      },
+      "shifts": {
+        "heavy-key": "OOF SHIFT! المفتاح ثقيل!"
       }
     }
   }

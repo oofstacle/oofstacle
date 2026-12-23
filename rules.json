@@ -56,6 +56,8 @@
         "levelSelect.cageLine.*": 40,
         "levelSelect.lapLine": 40,
         "levelSelect.lapLine.*": 40,
+        "levelSelect.roomLine": 40,
+        "levelSelect.roomLine.*": 40,
         "levelSelect.walletFull.*": 70,
         "worldSelect.title": 24,
         "worldSelect.earn": 12,

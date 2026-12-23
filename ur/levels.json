@@ -43,6 +43,10 @@
     "world-11": {
       "name": "الٹے بٹن",
       "description": "ایک کنٹرول روم۔ ہر بٹن پر نام لکھا ہے۔ کچھ تو صحیح بھی ہیں۔"
+    },
+    "world-12": {
+      "name": "فائلوں میں گم",
+      "description": "ایک چابی، ایک دروازہ، سب کمرے ترتیب سے۔ کون سی ترتیب، یہ کسی نے نہیں بتایا۔"
     }
   },
   "levels": {
@@ -1447,6 +1451,85 @@
         "c5-break": "آرام کا کمرہ",
         "c6-wait": "ذرا ٹھہرو...",
         "c6-trap": "یہاں بڑا جال ہے"
+      }
+    },
+    "world-12-level-01": {
+      "title": "غلطی کا کمرہ",
+      "description": "دروازہ یہیں ہے۔ چابی نہیں ہے۔ واپس آنا کتنا مشکل ہوگا؟",
+      "signs": {
+        "room-4": "کمرہ 4",
+        "plan": "تم یہاں ہو",
+        "room-1": "کمرہ 1، اوپر",
+        "plan-back": "تم یہاں تھے",
+        "not-this-one": "یہ والی نہیں",
+        "room-4-copy": "کمرہ 4 (کاپی)"
+      }
+    },
+    "world-12-level-02": {
+      "title": "کاپی کی کاپی",
+      "description": "لیور کھینچو، دروازے سے نکلو۔ ہر بار کام کرتا ہے۔ مسئلہ یہی ہے۔",
+      "signs": {
+        "original": "اصل",
+        "plan": "تم یہاں ہو",
+        "original-used": "اصل (پرانی)",
+        "plan-miss": "یاد آئی؟",
+        "original-copy": "اصل (کاپی)",
+        "copy-copy": "کاپی (کاپی)",
+        "misprint": "غلط چھپائی",
+        "plan-lost": "تم کھو گئے ہو",
+        "final-copy": "فائنل_v2 (کاپی)"
+      }
+    },
+    "world-12-level-03": {
+      "title": "سب سے نیچے والی دراز",
+      "description": "باہر کا دروازہ سب سے نیچے ہے۔ چابی سب سے اوپر ہے۔ گڑھوں کا خیال رکھنا۔",
+      "signs": {
+        "jump-higher": "بس اور اونچا کودو",
+        "not-what-i-meant": "یہ مطلب نہیں تھا",
+        "also-a-hole": "یہ بھی گڑھا ہے",
+        "solid-floor": "پکا فرش",
+        "the-bottom": "یہ سب سے نیچے ہے",
+        "still-the-bottom": "اب بھی تہہ میں"
+      },
+      "shifts": {
+        "going-down": "OOF SHIFT! نیچے جا رہے ہیں!",
+        "after-me": "OOF SHIFT! میرے پیچھے آؤ!"
+      }
+    },
+    "world-12-level-04": {
+      "title": "پلان کے مطابق",
+      "description": "ہر طرف بورڈ، ہر طرف تیر اور ایک پرانا نقشہ جس پر کسی کو بھروسا نہیں۔",
+      "signs": {
+        "just-a-closet": "بس ایک الماری",
+        "everyone-goes-here": "سب ادھر جاتے ہیں",
+        "everyone-came-back": "سب لوٹ آئے",
+        "safe-bridge": "محفوظ پل",
+        "mind-the-hole": "گڑھے سے بچو",
+        "main-entrance": "صدر دروازہ",
+        "dont-even-try": "سوچنا بھی مت",
+        "the-safe-way": "محفوظ راستہ",
+        "ink-never-lies": "سیاہی سچی ہے",
+        "just-a-wall": "بس ایک دیوار",
+        "exit-obviously": "یہی تو دروازہ ہے"
+      }
+    },
+    "world-12-level-05": {
+      "title": "تین کاپیوں پر دستخط",
+      "description": "ایک چابی اور ایک مہر لاؤ، کسی بھی ترتیب سے۔ دونوں ترتیبیں غلط ہیں۔",
+      "signs": {
+        "sign-here": "دستخط یہاں",
+        "and-here": "یہاں بھی",
+        "and-there": "وہاں بھی",
+        "out-tray": "آؤٹ ٹرے",
+        "nothing-changed": "کچھ نہیں بدلا",
+        "upside-down": "الٹا رکھا ہے",
+        "express-mail": "ایکسپریس ڈاک",
+        "not-slippery": "پھسلن نہیں ہے",
+        "no-waiting": "بغیر انتظار",
+        "no-waiting-2": "بغیر انتظار"
+      },
+      "shifts": {
+        "heavy-key": "OOF SHIFT! چابی بھاری ہے!"
       }
     }
   }

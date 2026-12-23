@@ -37,6 +37,8 @@
   "levelSelect.cageLine.one": "عدد الأقفاص: {count}. {text}",
   "levelSelect.lapLine": "عدد اللفات: {count}. {text}",
   "levelSelect.lapLine.one": "عدد اللفات: {count}. {text}",
+  "levelSelect.roomLine": "عدد الغرف: {count}. {text}",
+  "levelSelect.roomLine.one": "عدد الغرف: {count}. {text}",
   "levelSelect.walletFull.coins": "امتلأت العملات! أنفق بعضها في كشك، ثم عد لتربح المزيد.",
   "levelSelect.walletFull.bolts": "امتلأت الصواعق! أنفق بعضها في كشك السرعة، ثم عد لتربح المزيد.",
   "worldSelect.title": "اختر عالمًا",
