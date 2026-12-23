@@ -36,6 +36,10 @@
     "world-9": {
       "name": "Upstairs",
       "description": "The cellar is full of ink and it has started taking the stairs."
+    },
+    "world-10": {
+      "name": "Rough Draft",
+      "description": "You were drawn in a hurry. Something behind you is fixing that."
     }
   },
   "levels": {
@@ -1180,6 +1184,80 @@
         "same-lift": "Same lift again",
         "no-exit": "Not an exit",
         "going-down": "Going down!"
+      }
+    },
+    "world-10-level-01": {
+      "title": "Do Not Erase",
+      "description": "Somebody is tidying up this page. You are on this page.",
+      "signs": {
+        "do-not-erase": "Do not erase",
+        "bridge-done": "Bridge: 90% done",
+        "good-legs": "Nice legs. Keep?",
+        "read-slowly": "Read this slowly",
+        "drawn-with-love": "Drawn with love",
+        "mind-the-step": "Mind the step",
+        "page-break": "Page break",
+        "nothing-wrong": "Nothing is wrong",
+        "the-end": "The end (draft)",
+        "see-page-two": "OK, the real end"
+      }
+    },
+    "world-10-level-02": {
+      "title": "Nap Time",
+      "description": "The eraser had a long night. Please keep your voice down.",
+      "signs": {
+        "up-all-night": "Up all night",
+        "rest-area": "Rest area",
+        "no-hurry": "No hurry at all",
+        "snore": "Snore (sketch)",
+        "stairs": "Stairs (finished)",
+        "shh": "Shh",
+        "rest-area-2": "Rest area 2",
+        "power-nap": "Power nap",
+        "soft-landing": "Soft landing",
+        "sweet-dreams": "Sweet dreams"
+      }
+    },
+    "world-10-level-03": {
+      "title": "Pop Quiz",
+      "description": "Eight questions, five seconds each. The door did not study.",
+      "signs": {
+        "c1-name": "Name: Pip (draft)",
+        "c2-right": "Right answer",
+        "c3-grade": "Nice floor. A+",
+        "c4-absent": "Floor: absent",
+        "c5-count": "Question 5 of 4",
+        "c6-steps": "Show your steps",
+        "c7-hurry": "Hurry! Hurry!",
+        "c8-trick": "Trick question"
+      }
+    },
+    "world-10-level-04": {
+      "title": "Second Draft",
+      "description": "One page, corrected six times. Every version is the final one.",
+      "signs": {
+        "best-step": "Best step so far",
+        "version-1": "Version 1",
+        "version-2": "Version 2 (final)",
+        "final-final": "Final final",
+        "moved": "Moved to margin",
+        "a-wall": "A wall. Obviously.",
+        "see-version-1": "See version 1"
+      }
+    },
+    "world-10-level-05": {
+      "title": "The Last Page",
+      "description": "Nearly finished. So are you.",
+      "signs": {
+        "almost-done": "Almost done",
+        "due-yesterday": "Due: yesterday",
+        "nice-way": "Take the nice way",
+        "walk-dont-run": "Walk, don't run",
+        "jump-here": "Jump here",
+        "check-work": "Check your work",
+        "end-promise": "The end. Promise.",
+        "dont-look-back": "Don't look back",
+        "out-of-paper": "Out of paper"
       }
     }
   }
