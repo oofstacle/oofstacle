@@ -1789,49 +1789,138 @@
     "world-13-level-04": {
       "title": "Annual Picnic",
       "description": "Good food. The menu is mostly gates.",
+      "signs": {
+        "picnic-sign": "Free picnic!",
+        "economy-sign": "Economy class",
+        "vip-sign": "VIP lane",
+        "queue-sign": "Queue for rice",
+        "dessert-sign": "Dessert soon",
+        "rice-sign": "Rice: sold out"
+      },
       "shifts": {
-        "bhai-broke": "Empty pocket: come back later"
+        "bhai-menu": "Chanda Bhai: Entry is one coin. Prices are stable.",
+        "prices-up": "One more guest. Demand is up. So are the prices.",
+        "lunch": "Lunch is served!",
+        "broke-a": "Empty pocket: come back later",
+        "broke-b": "Empty pocket: come back later",
+        "broke-c": "Empty pocket: come back later"
       }
     },
     "world-13-level-05": {
       "title": "Keep the Receipt",
       "description": "Paper is money. Except when it is paper.",
+      "signs": {
+        "paper-sign": "Paperwork ahead",
+        "copies-sign": "Free copies!",
+        "lost-sign": "Lost and found",
+        "office-sign": "Stamp office",
+        "pending-sign": "Approval pending",
+        "approved-sign": "Approved!"
+      },
       "shifts": {
-        "bhai-broke": "Empty pocket: come back later"
+        "bhai-hello": "Chanda Bhai: Keep the receipt. I keep the coins.",
+        "bhai-paid": "Your receipt. It is worth more than my word.",
+        "bhai-again": "Another receipt. My printer wants a day off.",
+        "bhai-real": "An original! I have never seen one before.",
+        "bhai-twice": "No receipt? Then we have never met.",
+        "bhai-broke": "Empty pocket: come back later",
+        "bhai-broke-b": "Empty pocket: come back later"
       }
     },
     "world-13-level-06": {
       "title": "Fixed Price",
       "description": "One price. He has several.",
+      "signs": {
+        "half-sign": "Bridge: half off!",
+        "shop-sign": "No bargaining!",
+        "closing-sign": "Closing sale!",
+        "half-sign-2": "Other half off!",
+        "door-sign": "Fixed door"
+      },
       "shifts": {
-        "bhai-broke": "Empty pocket: come back later"
+        "bhai-fixed": "Chanda Bhai: Fixed price. Take your time.",
+        "bhai-sold": "Sold! Fixed means I fixed it just now.",
+        "bhai-broke": "Empty pocket: come back later",
+        "door-sale": "OOF SHIFT! The door is coming down in price."
       }
     },
     "world-13-level-07": {
       "title": "Meeting in Progress",
       "description": "The speech is free. The chairs are not.",
+      "signs": {
+        "brief-sign": "Short meeting",
+        "applause-sign": "Clap here",
+        "seat-sign": "Front row seat",
+        "questions-sign": "No questions",
+        "chair-sign": "Chairs: sold out",
+        "end-sign": "The end (part 1)"
+      },
       "shifts": {
+        "bhai-brief": "Chanda Bhai: I will be brief. Point one of ninety.",
+        "bhai-point": "Point two: why point one was so good.",
+        "bhai-last": "Thank you. That chair is taken. One last word.",
         "bhai-broke": "Empty pocket: come back later"
       }
     },
     "world-13-level-08": {
       "title": "Donation Drive",
       "description": "Want to donate? Catch him first.",
+      "signs": {
+        "donate-sign": "Donate here!",
+        "fast-sign": "Fast lane",
+        "plank-sign": "Strong plank",
+        "slow-sign": "Walk slowly",
+        "back-sign": "Back in 5 minutes",
+        "door-sign": "Doors need cardio"
+      },
       "shifts": {
-        "bhai-broke": "Empty pocket: come back later"
+        "bhai-bait": "Chanda Bhai: Donations here! Come closer.",
+        "bhai-drive": "I am not running away. This is a donation drive.",
+        "bhai-caught": "You caught me! Exercise is a noble cause.",
+        "bhai-again": "You again? My boys need a tea break.",
+        "bhai-broke": "Empty pocket: come back later",
+        "door-drive": "OOF SHIFT! The exit joined the donation drive."
       }
     },
     "world-13-level-09": {
       "title": "Rival Committee",
       "description": "Two committees, one road and you in the middle.",
+      "signs": {
+        "cheap-sign": "Cheapest gate!",
+        "cheaper-sign": "Cheaper gate!",
+        "joint-sign": "Our joint road",
+        "door-sign": "One door, 2 hosts"
+      },
       "shifts": {
-        "bhai-broke": "Empty pocket: come back later"
+        "rival-psst": "The other Bhai: Psst! I am cheaper!",
+        "bid-5": "Chanda Bhai: Five! He has no gate.",
+        "bid-4": "The other Bhai: Four! And I wear a taller hat.",
+        "bid-3": "Chanda Bhai: Three! Final price until lunch.",
+        "merger": "We are one committee now. One price: six.",
+        "bhai-broke": "Empty pocket: come back later",
+        "rival-broke": "Empty pocket: come back later",
+        "door-tug": "OOF SHIFT! Both want to open the door for you."
       }
     },
     "world-13-level-10": {
       "title": "Election Day",
       "description": "One day a year he gives. One day is enough.",
+      "signs": {
+        "vote-sign": "Vote for Bhai!",
+        "choice-sign": "Or for Bhai!",
+        "pit-sign": "Pit: next year",
+        "carpet-sign": "Red carpet",
+        "branch-sign": "Low promises",
+        "post-sign": "Fan mail",
+        "promise": "Free for everyone!",
+        "as-before": "Rates as before.",
+        "next-sign": "See you next vote"
+      },
       "shifts": {
+        "bhai-vote": "Chanda Bhai: Today everything is free. Vote for me!",
+        "bhai-carry": "Boys! Our dear voter does not walk today.",
+        "election-over": "Elections over. Rates as before.",
+        "bhai-thanks": "Thank you for your vote. And for my coins.",
         "bhai-broke": "Empty pocket: come back later"
       }
     }
