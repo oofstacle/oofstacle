@@ -1747,9 +1747,9 @@
       "description": "پورا پل۔ آدھا تو سچ میں ہے۔",
       "signs": {
         "road-sign": "سڑک: کمیٹی",
-        "job-sign": "کام! آج ہی پیسے۔",
+        "job-sign": "کام! نقد پیسے",
         "bridge-sign": "عظیم پل",
-        "veranda-sign": "میرا نیا برآمدہ",
+        "veranda-sign": "نیا برآمدہ",
         "show-sign": "آسان پیسہ!",
         "prize-sign": "فاتح!"
       },
@@ -1765,11 +1765,11 @@
       "title": "گھر والا ریٹ",
       "description": "لڑکے کہتے ہیں تم گھر کے ہو۔ گھر والوں کا ریٹ ڈبل۔",
       "signs": {
-        "two-sign": "ایک کے ساتھ ایک!",
+        "two-sign": "ایک پر ایک!",
         "cousin-sign": "ارے، کزن!",
         "boys-banner": "خوش آمدید، اپنے!",
         "lunch-sign": "مفت لنچ!",
-        "family-exit-sign": "گھر والوں کا گیٹ"
+        "family-exit-sign": "اپنوں کا گیٹ"
       },
       "shifts": {
         "bhai-family": "لڑکو، یہ اپنا ہے کیا؟ تو اپنا ریٹ: ڈبل۔",
