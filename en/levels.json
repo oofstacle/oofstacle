@@ -1642,9 +1642,7 @@
         "nothing-changed": "Nothing changed",
         "upside-down": "Upside down",
         "express-mail": "Express mail",
-        "not-slippery": "Not slippery",
-        "no-waiting": "No waiting",
-        "no-waiting-2": "No waiting"
+        "not-slippery": "Not slippery"
       },
       "shifts": {
         "heavy-key": "OOF SHIFT! Heavy key!"

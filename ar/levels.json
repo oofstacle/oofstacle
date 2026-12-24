@@ -1641,9 +1641,7 @@
         "nothing-changed": "لم يتغير شيء",
         "upside-down": "محفوظ بالمقلوب",
         "express-mail": "بريد سريع",
-        "not-slippery": "غير زلق",
-        "no-waiting": "بلا انتظار",
-        "no-waiting-2": "بلا انتظار"
+        "not-slippery": "غير زلق"
       },
       "shifts": {
         "heavy-key": "OOF SHIFT! المفتاح ثقيل!"
