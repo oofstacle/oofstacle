@@ -1734,12 +1734,15 @@
         "lane-sign": "Free lane!",
         "bump-sign": "Bump by committee",
         "cause-sign": "Sunset repairs",
+        "smooth-sign": "Smooth ahead!",
+        "road-sign": "New road!",
         "exit-sign": "Exit. No charge."
       },
       "shifts": {
         "bhai-hello": "Chanda Bhai: It's not a toll. It's a tradition.",
         "bhai-thanks": "Thank you for your voluntary donation.",
-        "bhai-khata": "No coin? I wrote it down. I write very big.",
+        "bhai-broke": "Empty pocket? Go see Mr. Feast. I'll wait. I always wait.",
+        "bhai-again": "You again! My favourite volunteer.",
         "exit-donates": "OOF SHIFT! The exit forgot to donate. It went back."
       }
     },
@@ -1751,14 +1754,18 @@
         "job-sign": "Job! Pays today.",
         "bridge-sign": "Grand Bridge",
         "veranda-sign": "My new veranda",
+        "boat-sign": "My new boat",
         "show-sign": "Easy money!",
         "prize-sign": "Winner!"
       },
       "shifts": {
         "bhai-bridge": "Which bridge? The one I am planning.",
-        "phase-1": "Phase 1 complete. Phase 2 needs a small donation.",
-        "phase-1-credit": "Built on credit. Like all great bridges.",
-        "phase-1-again": "Your bridge again. Still planning phase 2.",
+        "bhai-broke": "Empty pocket? That door is hiring. I'll wait. I always wait.",
+        "phase-1": "Phase 1 complete.",
+        "phase-2": "Phase 2 needs a small donation.",
+        "phase-1-again": "Your bridge again.",
+        "phase-2-again": "Still planning phase 2.",
+        "boat-trip": "Last stop! The other side is phase 3.",
         "job-done": "You got a job? Congratulations. The bridge is so proud."
       }
     },
@@ -1775,7 +1782,7 @@
       "shifts": {
         "bhai-family": "Boys, is he one of us? Then our rate: double.",
         "boys-paid": "Bhai! Bhai! Our cousin has paid!",
-        "boys-credit": "Between family, no money. Just this very big book."
+        "bhai-broke": "Empty pocket, cousin? Go see Mr. Feast. We'll wait."
       }
     }
   }
