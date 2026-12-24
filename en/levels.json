@@ -48,6 +48,10 @@
     "world-12": {
       "name": "Lost and Filed",
       "description": "One key, one door, every room in order. Nobody said which order."
+    },
+    "world-13": {
+      "name": "Chanda Bhai",
+      "description": "All Lane Unity Committee: one member, three loud boys."
     }
   },
   "levels": {
@@ -1721,6 +1725,57 @@
       },
       "shifts": {
         "approved": "OOF SHIFT! Approved!"
+      }
+    },
+    "world-13-level-01": {
+      "title": "Voluntary Donation",
+      "description": "One gate, one coin, one very good cause.",
+      "signs": {
+        "lane-sign": "Free lane!",
+        "bump-sign": "Bump by committee",
+        "cause-sign": "Sunset repair fund",
+        "exit-sign": "Exit. No charge."
+      },
+      "shifts": {
+        "bhai-hello": "Chanda Bhai: It's not a toll. It's a tradition.",
+        "bhai-thanks": "Thank you for your voluntary donation.",
+        "bhai-khata": "No coin? I wrote it down. I write very big.",
+        "exit-donates": "OOF SHIFT! The exit forgot to donate. It went back."
+      }
+    },
+    "world-13-level-02": {
+      "title": "Bridge Fund",
+      "description": "A whole bridge. Half of it is even real.",
+      "signs": {
+        "road-sign": "Road by committee",
+        "job-sign": "Job! Pays today.",
+        "bridge-sign": "Grand Bridge",
+        "veranda-sign": "My new veranda",
+        "show-sign": "Easy money!",
+        "prize-sign": "Winner!"
+      },
+      "shifts": {
+        "bhai-bridge": "Which bridge? The one I am planning.",
+        "phase-1": "Phase 1 complete. Phase 2 needs a small donation.",
+        "phase-1-credit": "Built on credit. Like all great bridges.",
+        "phase-1-again": "Your bridge again. Still planning phase 2.",
+        "job-done": "You got a job? Congratulations. The bridge is so proud."
+      }
+    },
+    "world-13-level-03": {
+      "title": "Family Rate",
+      "description": "The boys say you are family. Family pays double.",
+      "signs": {
+        "two-sign": "Two for one!",
+        "cousin-sign": "Hello, cousin!",
+        "boys-banner": "Welcome, family!",
+        "lunch-sign": "Free lunch!",
+        "family-exit-sign": "Family exit"
+      },
+      "shifts": {
+        "bhai-family": "Boys, is he one of us? Then our rate: double.",
+        "boys-paid": "Bhai! Bhai! Our cousin has paid!",
+        "boys-credit": "Between family, no money. Just this very big book."
       }
     }
   }
