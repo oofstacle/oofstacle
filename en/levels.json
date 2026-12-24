@@ -1742,7 +1742,7 @@
       "shifts": {
         "bhai-hello": "Chanda Bhai: It's not a toll. It's a tradition.",
         "bhai-thanks": "Thank you for your voluntary donation.",
-        "bhai-broke": "Empty pocket? Go see Mr. Feast. I'll wait. I always wait.",
+        "bhai-broke": "Empty pocket: come back later",
         "bhai-again": "You again! My favourite volunteer.",
         "exit-donates": "OOF SHIFT! The exit forgot to donate. It went back."
       }
@@ -1752,22 +1752,22 @@
       "description": "A whole bridge. Half of it is even real.",
       "signs": {
         "road-sign": "Road by committee",
-        "job-sign": "Job! Pays today.",
         "bridge-sign": "Grand Bridge",
         "veranda-sign": "My new veranda",
         "boat-sign": "My new boat",
-        "show-sign": "Easy money!",
-        "prize-sign": "Winner!"
+        "low-sign": "Grand Bridge 2",
+        "high-sign": "Grand Bridge 3",
+        "phase-sign": "Phase 3: done"
       },
       "shifts": {
         "bhai-bridge": "Which bridge? The one I am planning.",
-        "bhai-broke": "Empty pocket? That door is hiring. I'll wait. I always wait.",
+        "bhai-broke": "Empty pocket: come back later",
         "phase-1": "Phase 1 complete.",
         "phase-2": "Phase 2 needs a small donation.",
         "phase-1-again": "Your bridge again.",
         "phase-2-again": "Still planning phase 2.",
-        "boat-trip": "Last stop! The other side is phase 3.",
-        "job-done": "You got a job? Congratulations. The bridge is so proud."
+        "my-veranda": "My veranda. It only looks like a bridge.",
+        "boat-trip": "The boat is free. Getting off is phase 4."
       }
     },
     "world-13-level-03": {
@@ -1783,7 +1783,56 @@
       "shifts": {
         "bhai-family": "Boys, is he one of us? Then our rate: double.",
         "boys-paid": "Bhai! Bhai! Our cousin has paid!",
-        "bhai-broke": "Empty pocket, cousin? Go see Mr. Feast. We'll wait."
+        "bhai-broke": "Empty pocket: come back later"
+      }
+    },
+    "world-13-level-04": {
+      "title": "Annual Picnic",
+      "description": "Good food. The menu is mostly gates.",
+      "shifts": {
+        "bhai-broke": "Empty pocket: come back later"
+      }
+    },
+    "world-13-level-05": {
+      "title": "Keep the Receipt",
+      "description": "Paper is money. Except when it is paper.",
+      "shifts": {
+        "bhai-broke": "Empty pocket: come back later"
+      }
+    },
+    "world-13-level-06": {
+      "title": "Fixed Price",
+      "description": "One price. He has several.",
+      "shifts": {
+        "bhai-broke": "Empty pocket: come back later"
+      }
+    },
+    "world-13-level-07": {
+      "title": "Meeting in Progress",
+      "description": "The speech is free. The chairs are not.",
+      "shifts": {
+        "bhai-broke": "Empty pocket: come back later"
+      }
+    },
+    "world-13-level-08": {
+      "title": "Donation Drive",
+      "description": "Want to donate? Catch him first.",
+      "shifts": {
+        "bhai-broke": "Empty pocket: come back later"
+      }
+    },
+    "world-13-level-09": {
+      "title": "Rival Committee",
+      "description": "Two committees, one road and you in the middle.",
+      "shifts": {
+        "bhai-broke": "Empty pocket: come back later"
+      }
+    },
+    "world-13-level-10": {
+      "title": "Election Day",
+      "description": "One day a year he gives. One day is enough.",
+      "shifts": {
+        "bhai-broke": "Empty pocket: come back later"
       }
     }
   }
