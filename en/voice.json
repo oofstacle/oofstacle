@@ -59,6 +59,33 @@
     "difficult-jump-05": "Ten out of ten landing!",
     "difficult-jump-06": "Too clean!"
   },
+  "death-spikes": {
+    "death-spikes-01": "Why is everything so pointy?!"
+  },
+  "death-lava": {
+    "death-lava-01": "Hot feet! Hot feet!"
+  },
+  "death-saw": {
+    "death-saw-01": "That thing needs a warning label!"
+  },
+  "death-electric": {
+    "death-electric-01": "Bzzt! My hair!"
+  },
+  "death-crushed": {
+    "death-crushed-01": "I used to be rounder!"
+  },
+  "death-above": {
+    "death-above-01": "Nobody told me to look up!"
+  },
+  "death-fell": {
+    "death-fell-01": "Where did the ground go?!"
+  },
+  "death-projectile": {
+    "death-projectile-01": "Who's throwing things at me?!"
+  },
+  "death-door": {
+    "death-door-01": "I'm never trusting a door again!"
+  },
   "w8-open": {
     "w8-open-01": "A waiting room. My favorite."
   },

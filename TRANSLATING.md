@@ -64,6 +64,9 @@ of the English line ids is fine; each category should have at least two lines.
 | --- | --- | --- |
 | `death` | Right after dying. | 48 |
 | `trap-surprise` | A trap springs out of nowhere. | 48 |
+| `death-spikes`, `death-lava`, `death-saw`, `death-electric`, `death-crushed`, `death-fell`, `death-projectile` | Dying to that one thing: spikes, something hot, a blade, a shock, squashed from the side, a fall, a shot. Takes turns with `death`. | 48 |
+| `death-above` | A ceiling or a slab comes down on Pip, or just misses him. The line must fit both. | 48 |
+| `death-door` | A fake door bites, or vanishes when he touches it. The line must fit both. | 48 |
 | `falling` | Falling into a pit. | 48 |
 | `repeated-deaths` | Dying again and again (five or more in a row). | 48 |
 | `level-complete` | Reaching the exit. | 48 |

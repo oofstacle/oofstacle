@@ -59,6 +59,33 @@
     "difficult-jump-05": "दस में से दस!",
     "difficult-jump-06": "क्या सफ़ाई है!"
   },
+  "death-spikes": {
+    "death-spikes-01": "यहाँ सब कुछ इतना नुकीला क्यों है?!"
+  },
+  "death-lava": {
+    "death-lava-01": "पैर जल गए! पैर जल गए!"
+  },
+  "death-saw": {
+    "death-saw-01": "इस पर चेतावनी क्यों नहीं लिखी?!"
+  },
+  "death-electric": {
+    "death-electric-01": "बज़्ज़! मेरे बाल!"
+  },
+  "death-crushed": {
+    "death-crushed-01": "मैं पहले गोल हुआ करता था!"
+  },
+  "death-above": {
+    "death-above-01": "ऊपर देखना था? किसी ने बताया नहीं!"
+  },
+  "death-fell": {
+    "death-fell-01": "ज़मीन कहाँ चली गई?!"
+  },
+  "death-projectile": {
+    "death-projectile-01": "मुझ पर चीज़ें कौन फेंक रहा है?!"
+  },
+  "death-door": {
+    "death-door-01": "अब किसी दरवाज़े पर भरोसा नहीं!"
+  },
   "w8-open": {
     "w8-open-01": "वेटिंग रूम! मेरा फ़ेवरेट।"
   },
