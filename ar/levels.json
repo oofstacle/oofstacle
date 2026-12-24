@@ -1683,7 +1683,10 @@
         "do-not-touch": "ممنوع اللمس",
         "easy-pickings": "سهل جدًا",
         "nothing-to-declare": "لا شيء للتصريح",
-        "souvenirs": "ممنوع التذكارات"
+        "souvenirs": "ممنوع التذكارات",
+        "caught-free": "مفاتيح مجانية؟",
+        "caught-finders": "من وجده فهو له؟",
+        "caught-easy": "سهل جدًا؟"
       },
       "shifts": {
         "never-mind": "OOF SHIFT! لا شيء، انسَ الأمر!"

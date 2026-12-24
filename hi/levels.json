@@ -1683,7 +1683,10 @@
         "do-not-touch": "छूना मना है",
         "easy-pickings": "एकदम आसान",
         "nothing-to-declare": "कुछ छिपाया नहीं",
-        "souvenirs": "यादगार लेना मना"
+        "souvenirs": "यादगार लेना मना",
+        "caught-free": "मुफ़्त चाबियाँ?",
+        "caught-finders": "जो पाए उसी का?",
+        "caught-easy": "एकदम आसान?"
       },
       "shifts": {
         "never-mind": "OOF SHIFT! कुछ नहीं, रहने दो!"

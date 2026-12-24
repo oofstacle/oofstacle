@@ -1683,7 +1683,10 @@
         "do-not-touch": "হাত দেবে না",
         "easy-pickings": "একদম সহজ",
         "nothing-to-declare": "ঘোষণার কিছু নেই",
-        "souvenirs": "স্মারক নেওয়া মানা"
+        "souvenirs": "স্মারক নেওয়া মানা",
+        "caught-free": "ফ্রি চাবি?",
+        "caught-finders": "যে পায় তারই?",
+        "caught-easy": "একদম সহজ?"
       },
       "shifts": {
         "never-mind": "OOF SHIFT! কিছু না, বাদ দাও!"

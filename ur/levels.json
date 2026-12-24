@@ -1683,7 +1683,10 @@
         "do-not-touch": "چھونا منع",
         "easy-pickings": "بالکل آسان",
         "nothing-to-declare": "کچھ چھپایا نہیں",
-        "souvenirs": "یادگار لینا منع"
+        "souvenirs": "یادگار لینا منع",
+        "caught-free": "مفت چابیاں؟",
+        "caught-finders": "جو پائے اسی کا؟",
+        "caught-easy": "بالکل آسان؟"
       },
       "shifts": {
         "never-mind": "OOF SHIFT! کچھ نہیں، رہنے دو!"

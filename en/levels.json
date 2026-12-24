@@ -1684,7 +1684,10 @@
         "do-not-touch": "Do not touch",
         "easy-pickings": "Easy pickings",
         "nothing-to-declare": "Nothing to declare",
-        "souvenirs": "No souvenirs"
+        "souvenirs": "No souvenirs",
+        "caught-free": "Free keys?",
+        "caught-finders": "Finders keepers?",
+        "caught-easy": "Easy pickings?"
       },
       "shifts": {
         "never-mind": "OOF SHIFT! Never mind!"
