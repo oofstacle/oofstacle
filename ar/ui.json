@@ -107,6 +107,7 @@
   "complete.deathsLabel": "الوفيات",
   "complete.timeLabel": "الوقت",
   "complete.quip.few": "عدد الأوف: {count} فقط. احترامي.",
+  "complete.quip.few.one": "أوف واحدة فقط. احترامي.",
   "complete.quip.some": "عدد الوفيات: {count}. الأرضية لن تنساك.",
   "complete.quip.many": "عدد الوفيات: {count}. المثابرة مهارة أيضًا!",
   "complete.quip.lots": "عدد الوفيات: {count}. الفخاخ أُنهكت. لقد فزت.",

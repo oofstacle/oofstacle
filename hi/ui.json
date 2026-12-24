@@ -107,6 +107,7 @@
   "complete.deathsLabel": "मौतें",
   "complete.timeLabel": "समय",
   "complete.quip.few": "सिर्फ़ {count} उफ़। सलाम।",
+  "complete.quip.few.one": "सिर्फ़ एक उफ़। सलाम।",
   "complete.quip.some": "{count} मौतें। फ़र्श तुम्हें याद रखेगा।",
   "complete.quip.many": "{count} मौतें। लगे रहना भी एक हुनर है!",
   "complete.quip.lots": "{count} मौतें। जाल थक गए। तुम जीत गए।",

@@ -107,6 +107,7 @@
   "complete.deathsLabel": "Deaths",
   "complete.timeLabel": "Time",
   "complete.quip.few": "Only {count} oofs. Respect.",
+  "complete.quip.few.one": "Only one oof. Respect.",
   "complete.quip.some": "{count} deaths. The floor remembers you.",
   "complete.quip.many": "{count} deaths. Persistence is a skill too!",
   "complete.quip.lots": "{count} deaths. The traps are exhausted. You won.",

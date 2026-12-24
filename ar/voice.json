@@ -59,6 +59,33 @@
     "difficult-jump-05": "هبوط بعلامة عشرة من عشرة!",
     "difficult-jump-06": "مهارة خالصة!"
   },
+  "death-spikes": {
+    "death-spikes-01": "لماذا كل شيء هنا مدبّب؟!"
+  },
+  "death-lava": {
+    "death-lava-01": "قدماي تحترقان!"
+  },
+  "death-saw": {
+    "death-saw-01": "أين لافتة التحذير؟!"
+  },
+  "death-electric": {
+    "death-electric-01": "بزززت! شعري!"
+  },
+  "death-crushed": {
+    "death-crushed-01": "كنت مستديرًا قبل قليل!"
+  },
+  "death-above": {
+    "death-above-01": "لم يخبرني أحد أن أنظر إلى أعلى!"
+  },
+  "death-fell": {
+    "death-fell-01": "أين ذهبت الأرض؟!"
+  },
+  "death-projectile": {
+    "death-projectile-01": "من يرميني بالأشياء؟!"
+  },
+  "death-door": {
+    "death-door-01": "لن أثق بأي باب بعد اليوم!"
+  },
   "w8-open": {
     "w8-open-01": "غرفة انتظار! مكاني المفضل."
   },

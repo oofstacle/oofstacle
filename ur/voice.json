@@ -59,6 +59,33 @@
     "difficult-jump-05": "دس میں سے دس!",
     "difficult-jump-06": "کیا صفائی ہے!"
   },
+  "death-spikes": {
+    "death-spikes-01": "یہاں سب کچھ اتنا نوکیلا کیوں ہے؟!"
+  },
+  "death-lava": {
+    "death-lava-01": "پاؤں جل گئے! پاؤں جل گئے!"
+  },
+  "death-saw": {
+    "death-saw-01": "اس پر خبردار کیوں نہیں لکھا؟!"
+  },
+  "death-electric": {
+    "death-electric-01": "بززز! میرے بال!"
+  },
+  "death-crushed": {
+    "death-crushed-01": "میں پہلے گول ہوا کرتا تھا!"
+  },
+  "death-above": {
+    "death-above-01": "اوپر دیکھنا تھا؟ کسی نے بتایا نہیں!"
+  },
+  "death-fell": {
+    "death-fell-01": "زمین کہاں چلی گئی؟!"
+  },
+  "death-projectile": {
+    "death-projectile-01": "مجھ پر چیزیں کون پھینک رہا ہے؟!"
+  },
+  "death-door": {
+    "death-door-01": "اب کسی دروازے پر بھروسا نہیں!"
+  },
   "w8-open": {
     "w8-open-01": "ویٹنگ روم! میری پسندیدہ جگہ۔"
   },
