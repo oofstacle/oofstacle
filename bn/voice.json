@@ -59,6 +59,33 @@
     "difficult-jump-05": "কে আটকাবে আমাকে?",
     "difficult-jump-06": "দশে দশ!"
   },
+  "death-spikes": {
+    "death-spikes-01": "সবকিছু এত চোখা কেন?!"
+  },
+  "death-lava": {
+    "death-lava-01": "পা পুড়লো! পা পুড়লো!"
+  },
+  "death-saw": {
+    "death-saw-01": "এইটার গায়ে সাবধান লেখা নাই কেন?!"
+  },
+  "death-electric": {
+    "death-electric-01": "ঝিঁঝিঁ! আমার চুল!"
+  },
+  "death-crushed": {
+    "death-crushed-01": "আমি তো আগে গোল ছিলাম!"
+  },
+  "death-above": {
+    "death-above-01": "উপরে তাকাতে হবে, কেউ বলে নাই!"
+  },
+  "death-fell": {
+    "death-fell-01": "মাটিটা গেল কই?!"
+  },
+  "death-projectile": {
+    "death-projectile-01": "আমারে ঢিল মারে কে?!"
+  },
+  "death-door": {
+    "death-door-01": "আর কোনো দরজাকে বিশ্বাস করবো না!"
+  },
   "w8-open": {
     "w8-open-01": "ওয়েটিং রুম! আমার খুব প্রিয়।"
   },

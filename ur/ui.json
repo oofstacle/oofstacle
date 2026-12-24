@@ -107,6 +107,7 @@
   "complete.deathsLabel": "موتیں",
   "complete.timeLabel": "وقت",
   "complete.quip.few": "صرف {count} اُف۔ سلام ہے۔",
+  "complete.quip.few.one": "صرف ایک اُف۔ سلام ہے۔",
   "complete.quip.some": "{count} موتیں۔ فرش تمہیں یاد رکھے گا۔",
   "complete.quip.many": "{count} موتیں۔ ڈٹے رہنا بھی ایک ہنر ہے!",
   "complete.quip.lots": "{count} موتیں۔ جال تھک گئے۔ تم جیت گئے۔",
