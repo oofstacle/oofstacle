@@ -1742,7 +1742,7 @@
       "shifts": {
         "bhai-hello": "Chanda Bhai: It's not a toll. It's a tradition.",
         "bhai-thanks": "Thank you for your voluntary donation.",
-        "bhai-broke": "Empty pocket? Go see Mr. Feast. I'll wait. I always wait.",
+        "bhai-broke": "Empty pocket: come back later",
         "bhai-again": "You again! My favourite volunteer.",
         "exit-donates": "OOF SHIFT! The exit forgot to donate. It went back."
       }
@@ -1761,7 +1761,7 @@
       },
       "shifts": {
         "bhai-bridge": "Which bridge? The one I am planning.",
-        "bhai-broke": "Empty pocket? That door is hiring. I'll wait. I always wait.",
+        "bhai-broke": "Empty pocket: come back later",
         "phase-1": "Phase 1 complete.",
         "phase-2": "Phase 2 needs a small donation.",
         "phase-1-again": "Your bridge again.",
@@ -1783,7 +1783,7 @@
       "shifts": {
         "bhai-family": "Boys, is he one of us? Then our rate: double.",
         "boys-paid": "Bhai! Bhai! Our cousin has paid!",
-        "bhai-broke": "Empty pocket, cousin? Go see Mr. Feast. We'll wait."
+        "bhai-broke": "Empty pocket: come back later"
       }
     }
   }
