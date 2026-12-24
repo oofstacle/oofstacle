@@ -65,7 +65,7 @@
     },
     "world-1-level-02": {
       "title": "Pointy End Up",
-      "description": "Honest spikes, small hops and plenty of headroom.",
+      "description": "Spikes: honest, visible, and very committed. Big jumps, small hops, and one ceiling with a grudge.",
       "signs": {
         "pointy-no": "Pointy = no",
         "tiny-hop": "Tiny hop!"
@@ -73,14 +73,14 @@
     },
     "world-1-level-03": {
       "title": "The Grass Has Opinions",
-      "description": "Fresh air, soft grass and a nice relaxing walk.",
+      "description": "Some spikes hide in the grass and pop out when you get close. Watch for the wiggle, remember the spot.",
       "signs": {
         "grass-safe": "Grass: safe"
       }
     },
     "world-1-level-04": {
       "title": "Floor Not Included",
-      "description": "Solid ground all the way. Stop and enjoy the view.",
+      "description": "Cracks mean trouble. Some ground gives way, some platforms drop. Keep your feet moving.",
       "signs": {
         "zoom-sign": "← Speed booth",
         "floor-ok": "Floor: solid",
@@ -89,7 +89,7 @@
     },
     "world-1-level-05": {
       "title": "Door Number Two",
-      "description": "One meadow, one door and no tricks. Just walk in.",
+      "description": "Not every door is a door. Some are mouths. The real exit is never in a hurry to be found.",
       "signs": {
         "finish": "Finish!",
         "doors-lie": "Exit: just ahead"
@@ -97,7 +97,7 @@
     },
     "world-1-level-06": {
       "title": "Rush Hour in the Meadow",
-      "description": "A quiet meadow with a free ferry. Nobody is in a hurry.",
+      "description": "Things that move: a ferry, a lift, some rude spikes on a timer and a boulder with places to be.",
       "signs": {
         "ferry-free": "Ferry: free",
         "shelter": "Picnic spot"
@@ -105,7 +105,7 @@
     },
     "world-1-level-07": {
       "title": "Trust Fall",
-      "description": "Good stones, kind grass and a floor that stays put.",
+      "description": "Stepping stones that crumble, grass that bites, a floor that runs away. Trust nothing that holds you up.",
       "signs": {
         "trust-me": "Trust me :)"
       }
@@ -123,7 +123,7 @@
     },
     "world-1-level-09": {
       "title": "Musical Chairs",
-      "description": "Comfy chairs, nice music and nothing to worry about.",
+      "description": "Every chair over the pit has a spiky twin. When the music stops, they swap. Sit still and listen.",
       "signs": {
         "sit-wait-hop": "No time to sit!"
       },
@@ -173,7 +173,7 @@
     },
     "world-2-level-04": {
       "title": "Personal Space",
-      "description": "Five cosy rooms. HR measured them. Plenty of space.",
+      "description": "Five rooms where the walls move. HR says they are just being friendly.",
       "signs": {
         "c1-push": "Push to start",
         "c2-recycling": "Recycling",
@@ -206,7 +206,7 @@
     },
     "world-2-level-07": {
       "title": "Door on the Line",
-      "description": "Five rooms on the assembly line. Every door is checked.",
+      "description": "Five rooms at the end of the assembly line. Some of the doors are real. The rest are on strike.",
       "signs": {
         "c1-this-way": "This way out",
         "c2-now-boarding": "Now boarding",
@@ -234,7 +234,7 @@
     },
     "world-2-level-09": {
       "title": "Hazard Pay",
-      "description": "Five rooms with very calm floors. The union is jealous.",
+      "description": "Five rooms, five floors with a temper. The union has been informed. The floors have been informed too. They do not care.",
       "signs": {
         "c1-free-massage": "Free massage",
         "c2-penthouse": "Penthouse",
@@ -374,7 +374,7 @@
     },
     "world-4-level-01": {
       "title": "Drop Everything",
-      "description": "Professor Tuku asks. You answer by walking through a door.",
+      "description": "Welcome to the street quiz. Professor Tuku asks, you answer by walking through a door. Around here everything falls. Even grades.",
       "signs": {
         "pop-quiz": "Pop quiz ahead",
         "doors-answers": "Doors = answers"
@@ -418,7 +418,7 @@
     },
     "world-4-level-03": {
       "title": "The Wall Pushes Back",
-      "description": "Professor Tuku's walls are retired. They never move.",
+      "description": "Professor Tuku wants to talk about pushing walls. The walls around here sat in on his lectures. They took notes.",
       "signs": {
         "do-not-push": "Do not push",
         "exit-this-way": "Exit →"
@@ -460,7 +460,7 @@
     },
     "world-4-level-05": {
       "title": "Table Manners",
-      "description": "Professor Tuku's dinner: three doors and perfect manners.",
+      "description": "Professor Tuku has set the table: three floors, three doors, one question. Dinner is served, mostly in your direction.",
       "signs": {
         "mind-peas": "Soup of the day",
         "three-floors": "3 floors, 3 doors",
@@ -553,7 +553,7 @@
     },
     "world-4-level-09": {
       "title": "Straight Talk",
-      "description": "Professor Tuku turned on the lights. Both ways are lovely.",
+      "description": "Professor Tuku switched the lights on and now he has questions. Pick the wrong corridor and the light will answer them, at full speed.",
       "signs": {
         "floor-is-laser": "Freshly mopped",
         "easy-way": "Easy way →"
@@ -574,7 +574,7 @@
     },
     "world-4-level-10": {
       "title": "Final Exam (Bring a Helmet)",
-      "description": "Three questions, zero retakes and a very calm sky.",
+      "description": "Three questions, three doors, zero retakes. Professor Tuku promises two of them are revision. The anvils are not on the syllabus.",
       "signs": {
         "bring-helmet": "Hats off, please",
         "mind-gap": "Mind the gap",
@@ -620,7 +620,7 @@
     },
     "world-5-level-02": {
       "title": "Chat Loves You",
-      "description": "Chat is in a great mood today. It promised to sit still.",
+      "description": "The chat wall follows you from the left. It has a lot to say and no indoor voice.",
       "signs": {
         "chat-sign": "Chat: no rush",
         "gg-sign": "GG"
@@ -649,7 +649,7 @@
     },
     "world-5-level-05": {
       "title": "Last Lap",
-      "description": "iGoFast calls it a victory lap. Chat calls it content.",
+      "description": "Everything at once: the chat wall, a floor that keeps up, wide gaps and free pads. iGoFast calls it a victory lap. Chat calls it content.",
       "signs": {
         "lap-sign": "Final lap!",
         "floor-sign": "Floor: included",
@@ -662,7 +662,7 @@
     },
     "world-5-level-06": {
       "title": "Green Wave",
-      "description": "iGoFast found a road with only green lights. Chat checked.",
+      "description": "iGoFast found a road where every light is green. The road has spikes instead of lights. Chat says that counts.",
       "signs": {
         "easy-sign": "Chat: easy mode",
         "clip-sign": "Chat: clip that!",
@@ -688,7 +688,7 @@
     },
     "world-5-level-08": {
       "title": "Speed Bumps",
-      "description": "iGoFast added speed bumps. Small, soft and very friendly.",
+      "description": "iGoFast put speed bumps on the track to keep everyone safe. They were installed from above, a bit late and with a lot of feeling.",
       "signs": {
         "safety-sign": "Safety first!",
         "brakes-sign": "Chat: no brakes",
@@ -763,7 +763,7 @@
     },
     "world-6-level-04": {
       "title": "Pick a Door, Any Door",
-      "description": "Three doors, one prize. The coins always know the way.",
+      "description": "Three doors, one real exit. Mr. Feast promises the coins point the right way. Mr. Feast promises a lot of things.",
       "signs": {
         "door-1-sign": "Door 1",
         "follow-money": "Follow the money",
@@ -789,7 +789,7 @@
     },
     "world-6-level-06": {
       "title": "Ten Seconds in the Vault",
-      "description": "Mr. Feast opened his vault. Stay as long as you like!",
+      "description": "Mr. Feast opened his vault and said take whatever you like. He did not say for how long. He never does.",
       "signs": {
         "vault-sign": "Mr. Feast's vault",
         "take-time": "Take your time",
@@ -887,7 +887,7 @@
     },
     "world-7-level-03": {
       "title": "Playing Hard to Get",
-      "description": "The exit is right there. It cannot wait to meet you.",
+      "description": "The exit is not ready to commit. Give it some space.",
       "signs": {
         "exit-close": "Exit: 10 m →",
         "last-stop": "Last stop!",
@@ -896,7 +896,7 @@
     },
     "world-7-level-04": {
       "title": "Double Take",
-      "description": "Five rooms, five doors. Every one is an only child.",
+      "description": "Five rooms and a lot of doors that look alike. It runs in the family.",
       "signs": {
         "c1-one-door": "One door. Promise.",
         "c2-bogo": "Buy one, get one",
@@ -907,7 +907,7 @@
     },
     "world-7-level-05": {
       "title": "Copycat",
-      "description": "Five rooms, five doors, all handmade. No two are alike.",
+      "description": "Five rooms, each with a door. Some of them have a bit more door than they need.",
       "signs": {
         "c1-approx": "Doors: 1 (exactly)",
         "c2-rent": "Doors for rent",
@@ -918,7 +918,7 @@
     },
     "world-7-level-06": {
       "title": "Rush Job",
-      "description": "High ceilings, no deadline. Take a seat and relax.",
+      "description": "The ceiling has a meeting with the floor in a few seconds. You are on the agenda.",
       "signs": {
         "c1-headroom": "High ceilings",
         "c2-rest-stop": "Rest stop",
@@ -1012,7 +1012,7 @@
     },
     "world-8-level-04": {
       "title": "Please Wait",
-      "description": "Someone will be with you shortly. Do enjoy the magazines.",
+      "description": "Someone will be with you shortly. Or something. Do enjoy the ceiling.",
       "signs": {
         "c1-repairs": "Minor repairs",
         "c2-no-rush": "No rush",
@@ -1078,7 +1078,7 @@
     },
     "world-8-level-08": {
       "title": "Out of Order",
-      "description": "Everything here still works. Feel free to lean on it.",
+      "description": "Everything in this office still works. Just please do not touch, lean on or look at anything.",
       "signs": {
         "c1-queue": "No queue jumping",
         "c2-stairs": "Stairs: on strike",
@@ -1091,7 +1091,7 @@
     },
     "world-8-level-09": {
       "title": "Budget Cuts",
-      "description": "We found some small savings. The floor is here to stay.",
+      "description": "We found some small savings in this room. Please enjoy the floor while it lasts.",
       "signs": {
         "budget": "Budget: endless",
         "plans": "Big plans",
@@ -1183,7 +1183,7 @@
     },
     "world-9-level-05": {
       "title": "Express Lift",
-      "description": "It goes up. Only up. That is what lifts do.",
+      "description": "It goes up. It also goes other places.",
       "signs": {
         "max-pip": "Max 1 Pip",
         "stairs": "Easy way up",
@@ -1212,7 +1212,7 @@
     },
     "world-9-level-07": {
       "title": "Unsinkable",
-      "description": "Every ship needs a captain. This one is perfectly dry.",
+      "description": "Every ship needs a captain. This one needs a bucket.",
       "signs": {
         "captain": "Captain: Pip",
         "stairs": "Stairs, as usual",
@@ -1241,7 +1241,7 @@
     },
     "world-9-level-09": {
       "title": "Fall Upstairs",
-      "description": "Going up is easy. Just do not fall.",
+      "description": "Going up is easy. Most of it happens by accident.",
       "signs": {
         "step-up": "Watch your step up",
         "floor-briefly": "Floor 1, briefly",
@@ -1457,7 +1457,7 @@
     },
     "world-11-level-02": {
       "title": "Skull Drops By",
-      "description": "The screen is fixed in place. Nothing up there ever moves.",
+      "description": "The screen came loose. The death counter would like to meet you in person.",
       "signs": {
         "c1-screen": "Screen looks fine",
         "c2-screws": "Quality screws",
@@ -1505,7 +1505,7 @@
     },
     "world-11-level-06": {
       "title": "Works Nights",
-      "description": "The right button works day and night. It never rests.",
+      "description": "The right button is on the night shift. Please be patient.",
       "signs": {
         "c1-leave": "Leave it on",
         "c2-open": "Open all day",
@@ -1589,7 +1589,7 @@
     },
     "world-12-level-02": {
       "title": "Copy of a Copy",
-      "description": "Pull the lever, take the door. It works every time.",
+      "description": "Pull the lever, take the door. It works every time. That is the problem.",
       "signs": {
         "original": "Original",
         "plan": "You are here",
@@ -1666,7 +1666,7 @@
     },
     "world-12-level-07": {
       "title": "Wrong Way Up",
-      "description": "The key was filed the right way up. Very tidy system.",
+      "description": "The key was filed upside down. It is a very strict system.",
       "signs": {
         "right-side-up": "Right side up",
         "left-side-up": "Left side up",
@@ -1715,7 +1715,7 @@
     },
     "world-12-level-10": {
       "title": "Stamp of Approval",
-      "description": "One last signature. The boss is in a lovely mood.",
+      "description": "One last signature. The boss is on the way down.",
       "signs": {
         "press-hard": "Press hard",
         "in-triplicate": "In triplicate",
@@ -1749,7 +1749,7 @@
     },
     "world-13-level-02": {
       "title": "Bridge Fund",
-      "description": "A whole bridge, start to finish. The committee checked.",
+      "description": "A whole bridge. Half of it is even real.",
       "signs": {
         "road-sign": "Road by committee",
         "bridge-sign": "Grand Bridge",
