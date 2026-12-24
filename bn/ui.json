@@ -107,6 +107,7 @@
   "complete.deathsLabel": "মৃত্যু",
   "complete.timeLabel": "সময়",
   "complete.quip.few": "মাত্র {count} বার উফ! সাবাশ।",
+  "complete.quip.few.one": "মাত্র একবার উফ! সাবাশ।",
   "complete.quip.some": "{count} বার মৃত্যু। মেঝে তোমাকে মনে রাখবে।",
   "complete.quip.many": "{count} বার মৃত্যু। লেগে থাকাও একটা দক্ষতা!",
   "complete.quip.lots": "{count} বার মৃত্যু। ফাঁদগুলো ক্লান্ত। তুমিই জিতলে।",

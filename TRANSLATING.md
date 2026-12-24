@@ -216,7 +216,7 @@ Every key of `en/ui.json` must be translated (same keys, same `{placeholders}`).
 | `complete.deathsLabel`, `complete.timeLabel` | Tiny labels under the big numbers. | 12 |
 | `complete.newBest`, `complete.firstClear`, `complete.bestTime` | Badges next to the time. | 18 / 18 / 24 |
 | `complete.assisted` | One quiet line under the time, in place of the best time, after a run in which the player paid a booth for help (a bought checkpoint). It says the run counts but its time was not saved as a record. About 200 points wide, one line. | 36 |
-| `complete.quip.*` | One line about how many deaths it took (`{count}`). | 60 |
+| `complete.quip.*` | One line about how many deaths it took (`{count}`). `few.one` is the form for exactly one. | 60 |
 | `complete.parBeat`, `complete.parMissed` | The band at the bottom after a level of the speed world, which has a target time ("par", `{time}` like 0:12.0). Beating it earns one more bolt (the speed currency). `parBeat`: the run was faster; `parMissed`: it was slower. | 60 |
 | `complete.walletFull.*` | The band at the bottom when the wallet was already full, so the clear paid nothing (or less): `coins` or `bolts`. | 60 |
 | `complete.worldCleared`, `complete.nextWorld`, `complete.comingSoon`, `complete.lastForNow` | The band at the bottom after the last level of a world (`{world}` = a world name). | 80 |
