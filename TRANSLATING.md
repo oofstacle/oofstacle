@@ -170,15 +170,15 @@ native speaker: if you speak one of them, please improve them.
 
 ## Lines of one world
 
-Worlds 8 to 12 can have lines of their own, in `voice.json` and `roast.json`
+Worlds 8 to 12, 14 and 15 can have lines of their own, in `voice.json` and `roast.json`
 under the same category names (roast ids start with `roast-`). They only play
 in that world, 48 characters at most. A category without lines is fine: the
 usual lines play, or nothing does. Only use ids that `en/` already has.
 
 | Category | When it shows |
 | --- | --- |
-| `w8-open`, `w9-open`, `w10-open`, `w11-open`, `w12-open` | The first level of a visit to that world starts. |
-| `w8-clear`, `w9-clear`, `w10-clear`, `w11-clear`, `w12-clear` | Reaching the exit in that world. |
+| `w8-open`, `w9-open`, `w10-open`, `w11-open`, `w12-open`, `w14-open`, `w15-open` | The first level of a visit to that world starts. |
+| `w8-clear`, `w9-clear`, `w10-clear`, `w11-clear`, `w12-clear`, `w14-clear`, `w15-clear` | Reaching the exit in that world. |
 | `w8-lap` | A lap of the same room is cleared. |
 | `w8-death`, `w8-repeated-deaths` | Dying in world 8, and five or more times in a row. |
 | `w9-ink-close`, `w9-ink-fast` | The rising ink gets close, or speeds up. |
@@ -190,6 +190,10 @@ usual lines play, or nothing does. Only use ids that `en/` already has.
 | `w11-dark`, `w11-dark-death` | The lights go out, or Pip dies in the dark. |
 | `w12-lock`, `w12-key`, `w12-room` | The exit is locked, Pip takes a key, or a room changed since the last visit. |
 | `w12-death` | Dying in world 12. |
+| `w14-low`, `w14-fake` | Pip's battery is nearly empty, or he used a charger that is only a sticker. |
+| `w14-empty`, `w14-death` | The battery ran out and Pip switched off, or he died of anything else in world 14. |
+| `w15-vote`, `w15-lost` | The chat starts a vote about Pip, or a later vote is decided. |
+| `w15-death` | Dying in world 15. |
 
 ## ui.json
 

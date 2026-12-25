@@ -48,7 +48,7 @@ export const ROAST_FILE = 'roast.json';
  * The categories roast.json may use. The others always use voice.json. A category
  * nobody has written lines for yet is fine: leave it out, or leave it empty ({}).
  *   first line     the usual moments
- *   w8- to w12-    moments of one world (TRANSLATING.md, "Lines of one world")
+ *   w8- to w15-    moments of one world (TRANSLATING.md, "Lines of one world")
  *   last line      special moments that exist in Roast mode only
  */
 export const ROAST_CATEGORIES = [
@@ -58,6 +58,8 @@ export const ROAST_CATEGORIES = [
   'w10-open', 'w10-chase', 'w10-death', 'w10-time', 'w10-clear',
   'w11-open', 'w11-swap', 'w11-swap-death', 'w11-dark', 'w11-dark-death', 'w11-clear',
   'w12-open', 'w12-lock', 'w12-key', 'w12-room', 'w12-death', 'w12-clear',
+  'w14-open', 'w14-low', 'w14-fake', 'w14-empty', 'w14-death', 'w14-clear',
+  'w15-open', 'w15-vote', 'w15-lost', 'w15-death', 'w15-clear',
   'again', 'cleared', 'quick', 'streak', 'grudge',
 ];
 /** Quiz host lines: optional per language (see TRANSLATING.md, "host.json"). */

@@ -170,5 +170,39 @@
   "w12-clear": {
     "roast-w12-clear-01": "You wore out your shoes for one signature.",
     "roast-w12-clear-02": "Approved? The clerk was surely asleep."
+  },
+  "w14-open": {
+    "roast-w14-open-01": "Fully charged. You'll waste it anyway."
+  },
+  "w14-low": {
+    "roast-w14-low-01": "Low battery. Like your skills."
+  },
+  "w14-fake": {
+    "roast-w14-fake-01": "You plugged into a sticker. Wow."
+  },
+  "w14-empty": {
+    "roast-w14-empty-01": "Off again. Your best feature."
+  },
+  "w14-death": {
+    "roast-w14-death-01": "No warranty covers your playing."
+  },
+  "w14-clear": {
+    "roast-w14-clear-01": "One star. And that's for me."
+  },
+  "w15-open": {
+    "roast-w15-open-01": "Chat hates you already. Fair."
+  },
+  "w15-vote": {
+    "roast-w15-vote-01": "Nobody voted for you. Ever."
+  },
+  "w15-lost": {
+    "roast-w15-lost-01": "Even chat saw that coming."
+  },
+  "w15-death": {
+    "roast-w15-death-01": "Not lag. Just you.",
+    "roast-w15-death-02": "Clip it. Everyone should see."
+  },
+  "w15-clear": {
+    "roast-w15-clear-01": "You won? Chat must be asleep."
   }
 }

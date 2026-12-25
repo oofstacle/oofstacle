@@ -178,5 +178,39 @@
   "w12-clear": {
     "w12-clear-01": "Done! And nobody said come tomorrow!",
     "w12-clear-02": "My file moved! In this office!"
+  },
+  "w14-open": {
+    "w14-open-01": "Fully charged. That feels suspicious."
+  },
+  "w14-low": {
+    "w14-low-01": "Low battery! Run, run, run!"
+  },
+  "w14-fake": {
+    "w14-fake-01": "That charger was a sticker?!"
+  },
+  "w14-empty": {
+    "w14-empty-01": "I just... switched off."
+  },
+  "w14-death": {
+    "w14-death-01": "Warranty does not cover that."
+  },
+  "w14-clear": {
+    "w14-clear-01": "Five stars! Okay, four."
+  },
+  "w15-open": {
+    "w15-open-01": "Hi chat! Please be nice."
+  },
+  "w15-vote": {
+    "w15-vote-01": "Wait, I get no vote?"
+  },
+  "w15-lost": {
+    "w15-lost-01": "Ninety percent? Really?"
+  },
+  "w15-death": {
+    "w15-death-01": "That was lag. Probably.",
+    "w15-death-02": "Clip that and I leave."
+  },
+  "w15-clear": {
+    "w15-clear-01": "Chat lost. I won. GG."
   }
 }
