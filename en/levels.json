@@ -56,6 +56,10 @@
     "world-14": {
       "name": "Uncle Unbox",
       "description": "He reviews everything out of five. Today it is Pip."
+    },
+    "world-15": {
+      "name": "Chat Decides",
+      "description": "Lag Bro is live. Chat picks the trap. Lag takes the blame."
     }
   },
   "levels": {
@@ -1975,6 +1979,112 @@
         "fast-line": "Zero to a hundred. I counted myself.",
         "update-line": "Small update. It only needs your battery.",
         "new-model": "That door is last year's model."
+      }
+    },
+    "world-15-level-01": {
+      "title": "Let Him Win?",
+      "description": "Lag Bro is live. Chat has the remote. Nobody has a plan.",
+      "signs": {
+        "pro-sign": "Pro floor",
+        "wait-sign": "Waiting spot",
+        "fair-sign": "Fair vote",
+        "gg-sign": "Free win",
+        "vote-block.question": "What falls?",
+        "vote-block.a": "Block one",
+        "vote-block.b": "Block two",
+        "vote-again.question": "And now?",
+        "vote-again.a": "The other one",
+        "vote-again.b": "That one too",
+        "vote-half.question": "Which half goes?",
+        "vote-half.a": "Left half",
+        "vote-half.b": "Right half",
+        "vote-win.question": "Let him win?",
+        "vote-win.a": "Yes",
+        "vote-win.b": "No",
+        "vote-sorry.question": "Say sorry?",
+        "vote-sorry.a": "No",
+        "vote-sorry.b": "Fine, sorry"
+      },
+      "shifts": {
+        "bro-floor": "Lag Bro: that floor? 100% safe. I am a pro.",
+        "bro-gate": "Lag Bro: relax, chat is on our side.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (it was not)",
+        "cam.lag1": "Lag! You all saw that lag!",
+        "cam.lag2": "My mouse is wet. That was lag.",
+        "cam.lag3": "That spike was not on my screen.",
+        "cam.lag4": "Lag from the future. It happens."
+      }
+    },
+    "world-15-level-02": {
+      "title": "Chat Is Watching",
+      "description": "They vote on where you stand. Then on where you do not.",
+      "signs": {
+        "stand-sign": "Stand here",
+        "step-sign": "Step: soon",
+        "door-sign": "Door stays put",
+        "mid-sign": "Mid is boring",
+        "vote-stone.question": "Which stone goes?",
+        "vote-stone.a": "His",
+        "vote-stone.b": "His",
+        "vote-stone.c": "Also his",
+        "vote-step.question": "Where's the step?",
+        "vote-step.a": "Over here",
+        "vote-step.b": "Over there",
+        "vote-door-1.question": "Door goes where?",
+        "vote-door-1.a": "Left",
+        "vote-door-1.b": "Right",
+        "vote-door-2.question": "Door goes where?",
+        "vote-door-2.a": "Left",
+        "vote-door-2.b": "Right",
+        "vote-door-3.question": "Door goes where?",
+        "vote-door-3.a": "Left",
+        "vote-door-3.b": "Right",
+        "vote-door-4.question": "Door goes where?",
+        "vote-door-4.a": "Left",
+        "vote-door-4.b": "Right",
+        "vote-bored.question": "Bored now",
+        "vote-bored.a": "Leave it",
+        "vote-bored.b": "Whatever"
+      },
+      "shifts": {
+        "bro-stand": "Lag Bro: chat loves you. Just stand still.",
+        "bro-door": "Lag Bro: doors do not move. Basic science.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (again, not really)",
+        "cam.lag1": "My chair lagged.",
+        "cam.lag2": "The game heard me. Then it lagged.",
+        "cam.lag3": "I pressed jump tomorrow.",
+        "cam.lag4": "Lag, wind and one bad banana."
+      }
+    },
+    "world-15-level-03": {
+      "title": "Pip or the Floor",
+      "description": "The final poll. Your vote does not count.",
+      "signs": {
+        "down-sign": "This side up",
+        "hat-sign": "No hats needed",
+        "deck-sign": "Solid deck",
+        "vote-up.question": "Which way is down?",
+        "vote-up.a": "Down",
+        "vote-up.b": "Up",
+        "vote-slab.question": "Drop which one?",
+        "vote-slab.a": "On his head",
+        "vote-slab.b": "On his hat",
+        "vote-slab.c": "On his plans",
+        "vote-last.question": "Who wins?",
+        "vote-last.a": "Pip",
+        "vote-last.b": "The floor"
+      },
+      "shifts": {
+        "bro-gravity": "Lag Bro: gravity is only a suggestion.",
+        "bro-won": "Lag Bro: he won?! That is lag. Report him.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (chat did it)",
+        "cam.lag1": "Gravity lagged. Look it up.",
+        "cam.lag2": "I was winning until the losing part.",
+        "cam.lag3": "The replay is lagging too.",
+        "cam.lag4": "Even my excuse lagged."
       }
     }
   }
