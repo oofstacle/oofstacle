@@ -1933,7 +1933,7 @@
       "description": "Pip is out of the box. The charger was extra.",
       "signs": {
         "days-sign": "Battery: 2 days",
-        "glass-sign": "Unbreakable glass",
+        "glass-sign": "Never breaks",
         "drop-sign": "Drop proof",
         "water-sign": "Loves water",
         "charger-sign": "Charger included"
@@ -1951,7 +1951,7 @@
         "sofa-sign": "Case not needed",
         "roof-sign": "Survives 1 cm",
         "scratch-sign": "Scratch proof",
-        "bench-sign": "Door: drop proof"
+        "bench-sign": "Strong door"
       },
       "shifts": {
         "test-1": "Test 1: from the sofa.",
@@ -1964,7 +1964,7 @@
       "title": "Sold Separately",
       "description": "0 to 100 before the door shuts. In theory.",
       "signs": {
-        "fast-sign": "Fast charging: yes",
+        "fast-sign": "Charges fast",
         "speed-sign": "Speed: excellent",
         "update-sign": "Now with charger",
         "fold-sign": "Folds: just once",
