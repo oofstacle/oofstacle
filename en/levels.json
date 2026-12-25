@@ -52,6 +52,10 @@
     "world-13": {
       "name": "Chanda Bhai",
       "description": "All Lane Unity Committee: one member, three loud boys."
+    },
+    "world-14": {
+      "name": "Uncle Unbox",
+      "description": "He reviews everything out of five. Today it is Pip."
     }
   },
   "levels": {
@@ -1922,6 +1926,55 @@
         "election-over": "Elections over. Rates as before.",
         "bhai-thanks": "Thank you for your vote. And for my coins.",
         "bhai-broke": "Empty pocket: come back later"
+      }
+    },
+    "world-14-level-01": {
+      "title": "First Charge",
+      "description": "Pip is out of the box. The charger was extra.",
+      "signs": {
+        "days-sign": "Battery: 2 days",
+        "glass-sign": "Unbreakable glass",
+        "drop-sign": "Drop proof",
+        "water-sign": "Loves water",
+        "charger-sign": "Charger included"
+      },
+      "shifts": {
+        "hello": "Today I review a small round thing.",
+        "notch-line": "All screen. You will not notice the notch.",
+        "score-line": "My score. The box alone lost you a star."
+      }
+    },
+    "world-14-level-02": {
+      "title": "Drop Test",
+      "description": "Four floors down. The lift is not part of the test.",
+      "signs": {
+        "sofa-sign": "Case not needed",
+        "roof-sign": "Survives 1 cm",
+        "scratch-sign": "Scratch proof",
+        "bench-sign": "Door: drop proof"
+      },
+      "shifts": {
+        "test-1": "Test 1: from the sofa.",
+        "test-2": "Test 2: from the roof.",
+        "test-3": "Test 3: from a much better roof.",
+        "test-4": "OOF SHIFT! Test 4: the door."
+      }
+    },
+    "world-14-level-03": {
+      "title": "Sold Separately",
+      "description": "0 to 100 before the door shuts. In theory.",
+      "signs": {
+        "fast-sign": "Fast charging: yes",
+        "speed-sign": "Speed: excellent",
+        "update-sign": "Now with charger",
+        "fold-sign": "Folds: just once",
+        "model-sign": "New: same door"
+      },
+      "shifts": {
+        "no-charger": "Not in the box. Nothing is in the box.",
+        "fast-line": "Zero to a hundred. I counted myself.",
+        "update-line": "Small update. It only needs your battery.",
+        "new-model": "That door is last year's model."
       }
     }
   }
