@@ -1981,6 +1981,130 @@
         "new-model": "That door is last year's model."
       }
     },
+    "world-14-level-04": {
+      "title": "Water Resistant",
+      "description": "Tested down to two metres. Of carpet.",
+      "signs": {
+        "rain-sign": "Sings in the rain",
+        "swim-sign": "Swims like a fish",
+        "bath-sign": "Bath mode: on",
+        "dry-sign": "Keeps water out",
+        "sea-sign": "Sea view included"
+      },
+      "shifts": {
+        "bath-time": "Water test today. I brought a towel. For me.",
+        "one-drop": "Water went in. The battery went out.",
+        "splash": "Wet feet open the door. New this year.",
+        "door-floats": "OOF SHIFT! The door floats. Good for the door."
+      }
+    },
+    "world-14-level-05": {
+      "title": "Charger Not Included",
+      "description": "There is a charger. It has other plans.",
+      "signs": {
+        "near-sign": "Charger: nearby",
+        "again-sign": "Reusable",
+        "still-sign": "Hold very still",
+        "wait-sign": "Zero waiting",
+        "full-sign": "Almost full",
+        "gym-sign": "Fitness mode"
+      },
+      "shifts": {
+        "saw-it": "The charger is real. I saw it once.",
+        "runs-off": "OOF SHIFT! The charger needs some space.",
+        "comes-back": "OOF SHIFT! Fine. It missed you too.",
+        "step-comes": "OOF SHIFT! Your step has arrived. Wrong address.",
+        "no-fast": "The fast one is only for display.",
+        "too-fast": "So fast that I forgot to film it.",
+        "all-here": "There they are! All the chargers."
+      }
+    },
+    "world-14-level-06": {
+      "title": "Unboxing",
+      "description": "It came in a box. The box came in a box.",
+      "signs": {
+        "extra-sign": "Box sold with box",
+        "light-sign": "Light packaging",
+        "assembly-sign": "Stairs: built in",
+        "stock-sign": "Exit: in stock"
+      },
+      "shifts": {
+        "hello": "First I review the box. Then the box inside it.",
+        "small-parts": "Careful. The label says small parts.",
+        "online": "Oh. It looked bigger online.",
+        "out-for-delivery": "OOF SHIFT! Your door is out for delivery."
+      }
+    },
+    "world-14-level-07": {
+      "title": "Small Update",
+      "description": "It installs itself. You restart yourself.",
+      "signs": {
+        "final-sign": "Version: final 4"
+      },
+      "shifts": {
+        "update-1": "OOF SHIFT! Update 1: moved the door. Cleaner look.",
+        "v1-line": "So tidy. Even I cannot reach it.",
+        "ask-2": "OOF SHIFT! Update 2: removed the floor. Nobody used it.",
+        "update-2": "OOF SHIFT! Update 2: removed the floor. Nobody used it.",
+        "v2-line": "Look, a hidden feature. It was under the floor.",
+        "ask-3": "OOF SHIFT! Update 3: brought the old door back.",
+        "update-3": "OOF SHIFT! Update 3: brought the old door back."
+      }
+    },
+    "world-14-level-08": {
+      "title": "Benchmark",
+      "description": "A very high score. Nobody knows what it counts.",
+      "signs": {
+        "score-sign": "Score: yes",
+        "smooth-sign": "Never stutters",
+        "turbo-sign": "Turbo: for looks",
+        "cool-sign": "Stays cool",
+        "all-sign": "Uses 1% battery"
+      },
+      "shifts": {
+        "start-line": "Run. I will shout a number.",
+        "score-line": "Nine thousand! Of what? Nobody knows.",
+        "too-small": "I see a score! No, that is dust.",
+        "turbo-line": "Is that cheating? Do it again.",
+        "review-line": "The review is written. Now the test."
+      }
+    },
+    "world-14-level-09": {
+      "title": "Durability Test",
+      "description": "Dropped, bent and scratched. The phones too.",
+      "signs": {
+        "rain-odds-sign": "Rain: unlikely",
+        "bend-sign": "Never bends",
+        "scratch-off-sign": "Hard as a diamond",
+        "spare-sign": "Power to spare"
+      },
+      "shifts": {
+        "forecast": "Light rain today. Mostly phones.",
+        "it-bends": "OOF SHIFT! It bends. Now it is stairs.",
+        "soft-saw": "Scratch test. I took the soft saw.",
+        "all-fine": "Not a scratch! On me, I mean."
+      }
+    },
+    "world-14-level-10": {
+      "title": "Final Verdict",
+      "description": "Unbox it. Drop it. Judge it. Then look for the door.",
+      "signs": {
+        "piece-sign": "Ships in one piece",
+        "style-sign": "Falls in style",
+        "damp-sign": "Slightly damp",
+        "patient-sign": "Patient door",
+        "walk-sign": "Nice short walk",
+        "used-sign": "Exit: like new"
+      },
+      "shifts": {
+        "good-socks": "The last test. I wore my good socks.",
+        "downstairs": "Delivered! To somebody downstairs.",
+        "guests-only": "That one is for guests. I am the guest.",
+        "still-pouring": "So quick! My tea is still pouring.",
+        "no-door-line": "OOF SHIFT! The door comes in a separate parcel.",
+        "warm-line": "My favourite so far. Minus one star: too round."
+      }
+    },
     "world-15-level-01": {
       "title": "Let Him Win?",
       "description": "Lag Bro is live. Chat has the remote. Nobody has a plan.",
