@@ -2580,6 +2580,32 @@
         "cap": "No swim cap, no A",
         "broom": "Broom: broken too"
       }
+    },
+    "world-17-level-04": {
+      "title": "Slippery When Solid",
+      "description": "The floor was polished this morning. Nobody said why.",
+      "signs": {
+        "grip": "Now with grip!",
+        "strong": "Glass: very strong",
+        "brakes": "Brakes: on order",
+        "beams": "Lights: harmless"
+      }
+    },
+    "world-17-level-05": {
+      "title": "Do Not Add Water",
+      "description": "The metal is fine. The metal has always been fine.",
+      "signs": {
+        "deposit-sign": "Breakage deposit",
+        "stable": "Perfectly stable",
+        "stairs": "Stairs: like new",
+        "quiet": "Quiet, please",
+        "bridge": "A normal bridge"
+      },
+      "shifts": {
+        "deposit-paid": "Deposit received. You will not be seeing it again.",
+        "deposit-short": "Empty pocket: come back later",
+        "deposit-again": "Back already? The deposit is still gone."
+      }
     }
   }
 }
