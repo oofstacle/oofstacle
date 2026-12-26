@@ -61,6 +61,10 @@
       "name": "Lag Bro",
       "description": "Lag Bro is live. Chat picks the trap. Lag takes the blame."
     },
+    "world-16": {
+      "name": "Roast Master",
+      "description": "He roasts how you play. The jokes hit hard."
+    },
     "world-17": {
       "name": "Chemistry 101",
       "description": "Heat it, cool it, do not lick it. Today it is you."
@@ -2550,6 +2554,244 @@
         "cam.lag2": "My router is tearing up.",
         "cam.lag3": "Farewell lag. Very emotional.",
         "cam.lag4": "One day you will miss this lag."
+      }
+    },
+    "world-16-level-01": {
+      "title": "Open Mic",
+      "description": "Everybody gets five minutes. Pip gets insulted.",
+      "signs": {
+        "step-sign": "Safe step",
+        "stairs-sign": "Stairs: on strike",
+        "nice-sign": "Trust nice words",
+        "bow-sign": "Free red carpet"
+      },
+      "shifts": {
+        "ride.text": "You jump like wet bread",
+        "lift.text": "Stairs would beat you too",
+        "praise.text": "Great jump, superstar!",
+        "taxi.text": "A potato has better timing",
+        "bridge.text": "Take a bow, legend!"
+      }
+    },
+    "world-16-level-02": {
+      "title": "Burn",
+      "description": "Some jokes land. Some jokes land on you.",
+      "signs": {
+        "tall-sign": "Stand tall",
+        "calm-sign": "Laugh now",
+        "slow-sign": "No running"
+      },
+      "shifts": {
+        "ink-1.text": "I have seen faster puddles",
+        "burn-1.text": "Even your deaths are late",
+        "low.text": "The floor misses you",
+        "high.text": "Nice view. Shame about the jump",
+        "chase.text": "Run! It's your only trick"
+      }
+    },
+    "world-16-level-03": {
+      "title": "Comeback",
+      "description": "He has an answer for everything. Time you had one.",
+      "signs": {
+        "quiet-sign": "Never answer back",
+        "joke-sign": "He can take a joke",
+        "stool-sign": "Very safe stool",
+        "pad-1.reply": "No, you!",
+        "pad-2.reply": "Says the stool!",
+        "pad-3.reply": "You did!"
+      },
+      "shifts": {
+        "first.text": "Is that a jump or a sneeze?",
+        "bait.text": "My stool plays better",
+        "burn-2.text": "You lost to level one",
+        "burn-3.text": "Go on, press a button!",
+        "burn-4.text": "Hey, who taught you that?"
+      }
+    },
+    "world-16-level-04": {
+      "title": "Punchline",
+      "description": "The last word is always the heaviest.",
+      "signs": {
+        "seat-sign": "Best seat",
+        "light-sign": "Light jokes only",
+        "door-sign": "Door: easy",
+        "lunch.drop": "My sandwich",
+        "party.drop": "New Year!",
+        "skill-1.drop": "Falling",
+        "skill-2.drop": "Waiting",
+        "skill-3.drop": "Falling again",
+        "knock.drop": "Not you",
+        "encore.drop": "There's no door"
+      },
+      "shifts": {
+        "door-leaves": "OOF SHIFT! The door heard enough and left.",
+        "lunch.text": "You know who jumps higher?",
+        "party.text": "That climb took ages. Happy",
+        "skill-1.text": "Your top three skills:",
+        "skill-2.text": "Number two:",
+        "skill-3.text": "And your best one:",
+        "knock.text": "Knock knock. Who's there?",
+        "chase.text": "Don't run, it's only a joke",
+        "encore.text": "And the best part is"
+      }
+    },
+    "world-16-level-05": {
+      "title": "Heckler",
+      "description": "Now two people know better than you.",
+      "signs": {
+        "quiet-sign": "Quiet audience",
+        "rush-sign": "No need to rush",
+        "one-sign": "One at a time"
+      },
+      "shifts": {
+        "tired": "Even your battery is tired of you.",
+        "no-fast": "Slow is free. You are very good at slow.",
+        "too-fast": "Wow. Now you can fail faster.",
+        "host-burn.text": "Look who's back. Why?",
+        "heckle.text": "I want my money back!",
+        "ride.text": "Hold on tight. I won't",
+        "cross.text": "Wrong way, genius!",
+        "boo.text": "Booooooooooooo!",
+        "second.text": "Ignore him. I'm funny",
+        "leave.text": "Fine, I'm leaving!"
+      }
+    },
+    "world-16-level-06": {
+      "title": "Tight Five",
+      "description": "Five jokes in a row. He counted them himself.",
+      "signs": {
+        "front-sign": "Front row seats",
+        "five-sign": "Exactly five jokes",
+        "end-sign": "The end. Promise.",
+        "check.drop": "It is on!",
+        "five.drop": "Goodnight!"
+      },
+      "shifts": {
+        "check.text": "Is this thing on?",
+        "one.text": "Number one: your jump",
+        "two.text": "Number two: your plan",
+        "three.text": "Number three!",
+        "four.text": "Number four: bravo!",
+        "five.text": "Number five: still here?",
+        "six.text": "Number six!"
+      }
+    },
+    "world-16-level-07": {
+      "title": "Bad Crowd",
+      "description": "They came for a good laugh. Then Pip walked in.",
+      "signs": {
+        "free-sign": "Free entry",
+        "seat-sign": "Worst seat",
+        "crowd-sign": "Friendly crowd",
+        "out-sign": "Tell your friends"
+      },
+      "shifts": {
+        "ticket-paid": "Enjoy the show. No refunds.",
+        "ticket-again": "Back already? We kept your seat warm.",
+        "ticket-broke": "No ticket, no insults. Come back later.",
+        "back-row.text": "I paid for this?",
+        "front-row.text": "Watch out, behind you!",
+        "r1.text": "Look, he found the pit!",
+        "r2.text": "Boo! Do a flip!",
+        "r3.text": "He practised for this",
+        "r4.text": "Thank you, lovely crowd!",
+        "r5.text": "We would never lie!",
+        "r6.text": "Still no refunds!"
+      }
+    },
+    "world-16-level-08": {
+      "title": "Encore",
+      "description": "He always does one more. Nobody ever asks.",
+      "signs": {
+        "short-sign": "A short show",
+        "stairs-sign": "Stairs: soon",
+        "over-sign": "Show is over",
+        "real-sign": "Now it is over",
+        "pad-1.reply": "Not really!",
+        "pad-2.reply": "No!",
+        "pad-3.reply": "Still no!",
+        "pad-4.reply": "You first!",
+        "pad-5.reply": "Good night!"
+      },
+      "shifts": {
+        "more": "Encore! Nobody leaves before my best one.",
+        "one.text": "You jump like a typo",
+        "two.text": "I rehearsed. It shows",
+        "lane-1.text": "Mind the floor",
+        "lane-2.text": "Who let you up?",
+        "lane-3.text": "Get off my roof!",
+        "encore-1.text": "Leaving already?",
+        "encore-2.text": "One more for the road!",
+        "encore-3.text": "I have all night"
+      }
+    },
+    "world-16-level-09": {
+      "title": "Roast Battle",
+      "description": "Pip got a microphone. That was somebody's mistake.",
+      "signs": {
+        "fair-sign": "A fair fight",
+        "vip-sign": "Always open",
+        "late-sign": "Almost made it",
+        "quiet-sign": "Quiet corner",
+        "pad-1.reply": "Not any more!",
+        "pad-2.reply": "Your turn!",
+        "pad-left.reply": "Hush!",
+        "pad-right.reply": "You hush!"
+      },
+      "shifts": {
+        "no-vip": "No VIP today? Then walk. I love slow comedy.",
+        "vip-line": "A VIP! My fastest insult, just for you.",
+        "his-mic": "Hey! Who gave him a microphone?",
+        "ride.text": "Is this thing on?",
+        "boo-1.text": "Turn it off!",
+        "boo-2.text": "Who booked him?",
+        "boo-3.text": "This is my side!",
+        "limo.text": "Out of my way, slowpoke!",
+        "limo-2.text": "And one for latecomers!",
+        "trade-1.text": "You brought notes?",
+        "trade-2.text": "Nice timing, by the way",
+        "trade-3.text": "I was being polite",
+        "trade-4.text": "I brought a spare joke",
+        "mine.text": "Now it is my turn!",
+        "right-1.text": "Last round!",
+        "left-1.text": "Let me try one!",
+        "right-2.text": "Get your own show!",
+        "left-2.text": "I bought a ticket!"
+      }
+    },
+    "world-16-level-10": {
+      "title": "Mic Drop",
+      "description": "The last show. Three acts, one microphone, no refunds.",
+      "signs": {
+        "row-sign": "Pip: front row",
+        "safe-sign": "Best seat",
+        "crowd-sign": "Smart crowd",
+        "five-sign": "Five nice words",
+        "mic-sign": "Mic hangs safely",
+        "bye-sign": "No encore",
+        "ending.drop": "SPLAT!",
+        "last-word.drop": "OOF",
+        "pad-1.reply": "Finally!",
+        "pad-2.reply": "Good, stop!"
+      },
+      "shifts": {
+        "your-turn": "Fine! Take the microphone, then.",
+        "mine.text": "Tonight I go first!",
+        "praise.text": "Welcome back, champion!",
+        "taxi.text": "Still jumping like a sofa",
+        "ending.text": "Want to hear the ending?",
+        "front.text": "You duck like a giraffe",
+        "behind.text": "Wrong side, genius!",
+        "five-1.text": "One!",
+        "five-2.text": "Two!",
+        "five-3.text": "Three!",
+        "five-4.text": "Nope!",
+        "five-5.text": "Five!",
+        "final-1.text": "This is my last joke",
+        "heckle.text": "He always says that!",
+        "final-2.text": "This time I mean it",
+        "last-word.text": "And here is my last word:",
+        "bravo.text": "Fine. That was funny."
       }
     },
     "world-17-level-01": {

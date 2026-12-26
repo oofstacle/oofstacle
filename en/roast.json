@@ -204,5 +204,23 @@
   },
   "w15-clear": {
     "roast-w15-clear-01": "You won? Must be lag."
+  },
+  "w16-open": {
+    "roast-w16-open-01": "Great. Now two of us mock you."
+  },
+  "w16-burn": {
+    "roast-w16-burn-01": "Even the joke saw you coming."
+  },
+  "w16-back": {
+    "roast-w16-back-01": "Wow. You pressed one button."
+  },
+  "w16-crush": {
+    "roast-w16-crush-01": "Flattened by a word. A word!"
+  },
+  "w16-death": {
+    "roast-w16-death-01": "They paid to watch this."
+  },
+  "w16-clear": {
+    "roast-w16-clear-01": "You won. The host is shocked."
   }
 }
