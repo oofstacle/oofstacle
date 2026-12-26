@@ -198,7 +198,7 @@
     "w14-clear-01": "Five stars! Okay, four."
   },
   "w15-open": {
-    "w15-open-01": "Hi chat! Please be nice."
+    "w15-open-01": "Lag Bro, tell chat to be nice!"
   },
   "w15-vote": {
     "w15-vote-01": "Wait, I get no vote?"
@@ -211,6 +211,6 @@
     "w15-death-02": "Clip that and I leave."
   },
   "w15-clear": {
-    "w15-clear-01": "Chat lost. I won. GG."
+    "w15-clear-01": "No lag this time, bro. I won."
   }
 }
