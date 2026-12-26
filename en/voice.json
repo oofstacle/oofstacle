@@ -212,5 +212,23 @@
   },
   "w15-clear": {
     "w15-clear-01": "No lag this time, bro. I won."
+  },
+  "w16-open": {
+    "w16-open-01": "A comedy show? I love jokes!"
+  },
+  "w16-burn": {
+    "w16-burn-01": "Ow! That joke was hot."
+  },
+  "w16-back": {
+    "w16-back-01": "Ha! Right back at you!"
+  },
+  "w16-crush": {
+    "w16-crush-01": "That word hit me hard."
+  },
+  "w16-death": {
+    "w16-death-01": "Tough crowd tonight."
+  },
+  "w16-clear": {
+    "w16-clear-01": "Thank you, I'm here all week!"
   }
 }
