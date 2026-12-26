@@ -2603,6 +2603,101 @@
         "burn-3.text": "Go on, press a button!",
         "burn-4.text": "Hey, who taught you that?"
       }
+    },
+    "world-16-level-08": {
+      "title": "Encore",
+      "description": "He always does one more. Nobody ever asks.",
+      "signs": {
+        "short-sign": "A short show",
+        "stairs-sign": "Stairs: soon",
+        "over-sign": "Show is over",
+        "real-sign": "Now it is over",
+        "pad-1.reply": "Not really!",
+        "pad-2.reply": "No!",
+        "pad-3.reply": "Still no!",
+        "pad-4.reply": "You first!",
+        "pad-5.reply": "Good night!"
+      },
+      "shifts": {
+        "more": "Encore! Nobody leaves before my best one.",
+        "one.text": "You jump like a typo",
+        "two.text": "I rehearsed. It shows",
+        "lane-1.text": "Mind the floor",
+        "lane-2.text": "Who let you up?",
+        "lane-3.text": "Get off my roof!",
+        "encore-1.text": "Leaving already?",
+        "encore-2.text": "One more for the road!",
+        "encore-3.text": "I have all night"
+      }
+    },
+    "world-16-level-09": {
+      "title": "Roast Battle",
+      "description": "Pip got a microphone. That was somebody's mistake.",
+      "signs": {
+        "fair-sign": "A fair fight",
+        "vip-sign": "Always open",
+        "late-sign": "Almost made it",
+        "quiet-sign": "Quiet corner",
+        "pad-1.reply": "Not any more!",
+        "pad-2.reply": "Your turn!",
+        "pad-left.reply": "Hush!",
+        "pad-right.reply": "You hush!"
+      },
+      "shifts": {
+        "no-vip": "No VIP today? Then walk. I love slow comedy.",
+        "vip-line": "A VIP! My fastest insult, just for you.",
+        "his-mic": "Hey! Who gave him a microphone?",
+        "ride.text": "Is this thing on?",
+        "boo-1.text": "Turn it off!",
+        "boo-2.text": "Who booked him?",
+        "boo-3.text": "This is my side!",
+        "limo.text": "Out of my way, slowpoke!",
+        "limo-2.text": "And one for latecomers!",
+        "trade-1.text": "You brought notes?",
+        "trade-2.text": "Nice timing, by the way",
+        "trade-3.text": "I was being polite",
+        "trade-4.text": "I brought a spare joke",
+        "mine.text": "Now it is my turn!",
+        "right-1.text": "Last round!",
+        "left-1.text": "Let me try one!",
+        "right-2.text": "Get your own show!",
+        "left-2.text": "I bought a ticket!"
+      }
+    },
+    "world-16-level-10": {
+      "title": "Mic Drop",
+      "description": "The last show. Three acts, one microphone, no refunds.",
+      "signs": {
+        "row-sign": "Pip: front row",
+        "safe-sign": "Best seat",
+        "crowd-sign": "Smart crowd",
+        "five-sign": "Five nice words",
+        "mic-sign": "Mic hangs safely",
+        "bye-sign": "No encore",
+        "ending.drop": "SPLAT!",
+        "last-word.drop": "OOF",
+        "pad-1.reply": "Finally!",
+        "pad-2.reply": "Good, stop!"
+      },
+      "shifts": {
+        "your-turn": "Fine! Take the microphone, then.",
+        "mine.text": "Tonight I go first!",
+        "praise.text": "Welcome back, champion!",
+        "taxi.text": "Still jumping like a sofa",
+        "ending.text": "Want to hear the ending?",
+        "front.text": "You duck like a giraffe",
+        "behind.text": "Wrong side, genius!",
+        "five-1.text": "One!",
+        "five-2.text": "Two!",
+        "five-3.text": "Three!",
+        "five-4.text": "Nope!",
+        "five-5.text": "Five!",
+        "final-1.text": "This is my last joke",
+        "heckle.text": "He always says that!",
+        "final-2.text": "This time I mean it",
+        "last-word.text": "And here is my last word:",
+        "bravo.text": "Fine. That was funny."
+      }
     }
   }
 }
