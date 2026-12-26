@@ -2631,6 +2631,48 @@
         "rent-short": "The glassware is resting. So is the door.",
         "rent-again": "Welcome back. Is any of the glass left?"
       }
+    },
+    "world-17-level-08": {
+      "title": "Triple Point",
+      "description": "Three states, one Pip. The room has no favourite.",
+      "signs": {
+        "welcome": "All states welcome",
+        "feet": "Cold feet? Normal",
+        "simple": "That was simple"
+      }
+    },
+    "world-17-level-09": {
+      "title": "Exothermic",
+      "description": "The heating is broken. The lab is working on it, loudly.",
+      "signs": {
+        "bill": "Heating meter",
+        "toasty": "Room: toasty",
+        "exit-sign": "So close",
+        "nothing": "Nothing reacts"
+      },
+      "shifts": {
+        "meter-paid": "Heating bill paid. The heating did not notice.",
+        "meter-short": "Empty pocket: come back later",
+        "meter-again": "Paid already. It is still cold. Funny, that."
+      }
+    },
+    "world-17-level-10": {
+      "title": "Final Exam",
+      "description": "Closed book. Open windows. No talking to the samples.",
+      "signs": {
+        "no-copying": "Do not copy ice",
+        "spelling": "Spelling counts",
+        "snacks": "No food. No salt",
+        "easy": "The easy part",
+        "end": "End of exam"
+      },
+      "shifts": {
+        "part-one": "Part one. The clock started yesterday.",
+        "part-two": "Part two. Please do not lick the questions.",
+        "part-three": "Part three. The examiner has left the building.",
+        "back-page": "Wait. There is a back page.",
+        "graded": "Your paper is wet. That counts as an answer."
+      }
     }
   }
 }
