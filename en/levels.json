@@ -2606,6 +2606,31 @@
         "deposit-short": "Empty pocket: come back later",
         "deposit-again": "Back already? The deposit is still gone."
       }
+    },
+    "world-17-level-06": {
+      "title": "Solution",
+      "description": "Salt is part of the solution. Soon Pip is too.",
+      "signs": {
+        "strong": "Salt: load-bearing",
+        "pinch": "Just a pinch",
+        "lid-sign": "Lid: do not salt",
+        "chef": "Season to taste"
+      }
+    },
+    "world-17-level-07": {
+      "title": "Distillation",
+      "description": "The heating is off today. The still is not.",
+      "signs": {
+        "rent-sign": "Glassware rental",
+        "cosy": "Bring a jumper",
+        "pipes": "Pipes: cleaned",
+        "pure": "100% pure Pip"
+      },
+      "shifts": {
+        "rent-paid": "Glassware rented. Please return all the pieces.",
+        "rent-short": "The glassware is resting. So is the door.",
+        "rent-again": "Welcome back. Is any of the glass left?"
+      }
     }
   }
 }
