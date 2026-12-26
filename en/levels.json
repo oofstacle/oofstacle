@@ -2652,6 +2652,49 @@
         "leave.text": "Fine, I'm leaving!"
       }
     },
+    "world-16-level-06": {
+      "title": "Tight Five",
+      "description": "Five jokes in a row. He counted them himself.",
+      "signs": {
+        "front-sign": "Front row seats",
+        "five-sign": "Exactly five jokes",
+        "end-sign": "The end. Promise.",
+        "check.drop": "It is on!",
+        "five.drop": "Goodnight!"
+      },
+      "shifts": {
+        "check.text": "Is this thing on?",
+        "one.text": "Number one: your jump",
+        "two.text": "Number two: your plan",
+        "three.text": "Number three!",
+        "four.text": "Number four: bravo!",
+        "five.text": "Number five: still here?",
+        "six.text": "Number six!"
+      }
+    },
+    "world-16-level-07": {
+      "title": "Bad Crowd",
+      "description": "They came for a good laugh. Then Pip walked in.",
+      "signs": {
+        "free-sign": "Free entry",
+        "seat-sign": "Worst seat",
+        "crowd-sign": "Friendly crowd",
+        "out-sign": "Tell your friends"
+      },
+      "shifts": {
+        "ticket-paid": "Enjoy the show. No refunds.",
+        "ticket-again": "Back already? We kept your seat warm.",
+        "ticket-broke": "No ticket, no insults. Come back later.",
+        "back-row.text": "I paid for this?",
+        "front-row.text": "Watch out, behind you!",
+        "r1.text": "Look, he found the pit!",
+        "r2.text": "Boo! Do a flip!",
+        "r3.text": "He practised for this",
+        "r4.text": "Thank you, lovely crowd!",
+        "r5.text": "We would never lie!",
+        "r6.text": "Still no refunds!"
+      }
+    },
     "world-16-level-08": {
       "title": "Encore",
       "description": "He always does one more. Nobody ever asks.",
