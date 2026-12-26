@@ -60,6 +60,10 @@
     "world-15": {
       "name": "Lag Bro",
       "description": "Lag Bro is live. Chat picks the trap. Lag takes the blame."
+    },
+    "world-17": {
+      "name": "Chemistry 101",
+      "description": "Heat it, cool it, do not lick it. Today it is you."
     }
   },
   "levels": {
@@ -2546,6 +2550,35 @@
         "cam.lag2": "My router is tearing up.",
         "cam.lag3": "Farewell lag. Very emotional.",
         "cam.lag4": "One day you will miss this lag."
+      }
+    },
+    "world-17-level-01": {
+      "title": "Melting Point",
+      "description": "Today's sample is you. Please try to stay in one piece.",
+      "signs": {
+        "goggles": "Goggles: optional",
+        "mop": "Wet floor: you",
+        "lunch": "Not a lunch fridge",
+        "sliding": "No sliding"
+      }
+    },
+    "world-17-level-02": {
+      "title": "Boiling Point",
+      "description": "Nobody told the kettle it was being graded.",
+      "signs": {
+        "inhale": "Do not inhale Pip",
+        "drill": "Fire drill: later",
+        "back-room": "Nobody back here",
+        "kettle": "Kettle: on a break"
+      }
+    },
+    "world-17-level-03": {
+      "title": "Freeze",
+      "description": "Everyone breaks some glassware on the first day.",
+      "signs": {
+        "gentle": "Glass: be gentle",
+        "cap": "No swim cap, no A",
+        "broom": "Broom: broken too"
       }
     }
   }
