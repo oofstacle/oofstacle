@@ -60,6 +60,10 @@
     "world-15": {
       "name": "Lag Bro",
       "description": "Lag Bro is live. Chat picks the trap. Lag takes the blame."
+    },
+    "world-16": {
+      "name": "Roast Master",
+      "description": "He roasts how you play. The jokes hit hard."
     }
   },
   "levels": {
@@ -2546,6 +2550,58 @@
         "cam.lag2": "My router is tearing up.",
         "cam.lag3": "Farewell lag. Very emotional.",
         "cam.lag4": "One day you will miss this lag."
+      }
+    },
+    "world-16-level-01": {
+      "title": "Open Mic",
+      "description": "Everybody gets five minutes. Pip gets insulted.",
+      "signs": {
+        "step-sign": "Safe step",
+        "stairs-sign": "Stairs: on strike",
+        "nice-sign": "Trust nice words",
+        "bow-sign": "Free red carpet"
+      },
+      "shifts": {
+        "ride.text": "You jump like wet bread",
+        "lift.text": "Stairs would beat you too",
+        "praise.text": "Great jump, superstar!",
+        "taxi.text": "A potato has better timing",
+        "bridge.text": "Take a bow, legend!"
+      }
+    },
+    "world-16-level-02": {
+      "title": "Burn",
+      "description": "Some jokes land. Some jokes land on you.",
+      "signs": {
+        "tall-sign": "Stand tall",
+        "calm-sign": "Laugh now",
+        "slow-sign": "No running"
+      },
+      "shifts": {
+        "ink-1.text": "I have seen faster puddles",
+        "burn-1.text": "Even your deaths are late",
+        "low.text": "The floor misses you",
+        "high.text": "Nice view. Shame about the jump",
+        "chase.text": "Run! It's your only trick"
+      }
+    },
+    "world-16-level-03": {
+      "title": "Comeback",
+      "description": "He has an answer for everything. Time you had one.",
+      "signs": {
+        "quiet-sign": "Never answer back",
+        "joke-sign": "He can take a joke",
+        "stool-sign": "Very safe stool",
+        "pad-1.reply": "No, you!",
+        "pad-2.reply": "Says the stool!",
+        "pad-3.reply": "You did!"
+      },
+      "shifts": {
+        "first.text": "Is that a jump or a sneeze?",
+        "bait.text": "My stool plays better",
+        "burn-2.text": "You lost to level one",
+        "burn-3.text": "Go on, press a button!",
+        "burn-4.text": "Hey, who taught you that?"
       }
     }
   }
