@@ -2604,6 +2604,54 @@
         "burn-4.text": "Hey, who taught you that?"
       }
     },
+    "world-16-level-04": {
+      "title": "Punchline",
+      "description": "The last word is always the heaviest.",
+      "signs": {
+        "seat-sign": "Best seat",
+        "light-sign": "Light jokes only",
+        "door-sign": "Door: easy",
+        "lunch.drop": "My sandwich",
+        "party.drop": "New Year!",
+        "skill-1.drop": "Falling",
+        "skill-2.drop": "Waiting",
+        "skill-3.drop": "Falling again",
+        "knock.drop": "Not you",
+        "encore.drop": "There's no door"
+      },
+      "shifts": {
+        "door-leaves": "OOF SHIFT! The door heard enough and left.",
+        "lunch.text": "You know who jumps higher?",
+        "party.text": "That climb took ages. Happy",
+        "skill-1.text": "Your top three skills:",
+        "skill-2.text": "Number two:",
+        "skill-3.text": "And your best one:",
+        "knock.text": "Knock knock. Who's there?",
+        "chase.text": "Don't run, it's only a joke",
+        "encore.text": "And the best part is"
+      }
+    },
+    "world-16-level-05": {
+      "title": "Heckler",
+      "description": "Now two people know better than you.",
+      "signs": {
+        "quiet-sign": "Quiet audience",
+        "rush-sign": "No need to rush",
+        "one-sign": "One at a time"
+      },
+      "shifts": {
+        "tired": "Even your battery is tired of you.",
+        "no-fast": "Slow is free. You are very good at slow.",
+        "too-fast": "Wow. Now you can fail faster.",
+        "host-burn.text": "Look who's back. Why?",
+        "heckle.text": "I want my money back!",
+        "ride.text": "Hold on tight. I won't",
+        "cross.text": "Wrong way, genius!",
+        "boo.text": "Booooooooooooo!",
+        "second.text": "Ignore him. I'm funny",
+        "leave.text": "Fine, I'm leaving!"
+      }
+    },
     "world-16-level-08": {
       "title": "Encore",
       "description": "He always does one more. Nobody ever asks.",
