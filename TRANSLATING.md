@@ -111,7 +111,7 @@ player.
 
 ## roast.json (Roast mode)
 
-Roast mode is a switch in Settings, off by default. When a player turns it on,
+Roast mode is a switch in Settings, on by default for new players. When it is on,
 the lines in a speech bubble after a death, a fall, a sprung trap, a run of
 deaths or a finished level come from `roast.json` instead of `voice.json`.
 They are cheekier: instead of Pip complaining about his own luck, the bubble
