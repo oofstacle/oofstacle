@@ -9,10 +9,6 @@
       "name": "Broken Factory",
       "description": "Conveyors, crushers and warning lights."
     },
-    "world-3": {
-      "name": "Glitch Dimension",
-      "description": "Up is down. Down is also down. Sometimes."
-    },
     "world-4": {
       "name": "Professor Tuku",
       "description": "A street quiz: physics laws, answer doors, no partial credit."
@@ -25,13 +21,33 @@
       "name": "Mr. Feast",
       "description": "A game show with silly tasks and shiny coins. Terms apply."
     },
+    "world-13": {
+      "name": "Chanda Bhai",
+      "description": "All Lane Unity Committee: one member, three loud boys."
+    },
+    "world-14": {
+      "name": "Uncle Unbox",
+      "description": "He reviews everything out of five. Today it is Pip."
+    },
+    "world-3": {
+      "name": "Glitch Dimension",
+      "description": "Up is down. Down is also down. Sometimes."
+    },
     "world-7": {
       "name": "Trust Issues",
       "description": "Small rooms, tidy floors, polite doors. Nothing to worry about."
     },
+    "world-15": {
+      "name": "Lag Bro",
+      "description": "Lag Bro is live. Chat picks the trap. Lag takes the blame."
+    },
     "world-8": {
       "name": "Try Again",
       "description": "Take a number. The door says Next. It does not say next what."
+    },
+    "world-16": {
+      "name": "Roast Master",
+      "description": "He roasts how you play. The jokes hit hard."
     },
     "world-9": {
       "name": "Upstairs",
@@ -48,22 +64,6 @@
     "world-12": {
       "name": "Lost and Filed",
       "description": "One key, one door, every room in order. Nobody said which order."
-    },
-    "world-13": {
-      "name": "Chanda Bhai",
-      "description": "All Lane Unity Committee: one member, three loud boys."
-    },
-    "world-14": {
-      "name": "Uncle Unbox",
-      "description": "He reviews everything out of five. Today it is Pip."
-    },
-    "world-15": {
-      "name": "Lag Bro",
-      "description": "Lag Bro is live. Chat picks the trap. Lag takes the blame."
-    },
-    "world-16": {
-      "name": "Roast Master",
-      "description": "He roasts how you play. The jokes hit hard."
     },
     "world-17": {
       "name": "Chemistry 101",
@@ -268,124 +268,6 @@
         "pancake-day": "Free parking",
         "way-out": "Way out",
         "lights-off": "Lights off, please"
-      }
-    },
-    "world-3-level-01": {
-      "title": "Ceiling Fan",
-      "description": "Welcome to the Glitch Dimension. Physics is on a short break. Nobody knows when it comes back.",
-      "signs": {
-        "gravity-on-duty": "Gravity: on duty",
-        "free-rides": "Free rides",
-        "puddle-dry": "Puddle (dry)",
-        "another-puddle": "Also dry"
-      }
-    },
-    "world-3-level-02": {
-      "title": "Upside Downstairs",
-      "description": "Five small rooms, back from the repair shop. Nobody checked which way up they go.",
-      "signs": {
-        "c1-ceiling-tested": "Ceiling: tested",
-        "c2-this-side-up": "This side up",
-        "c3-bridge-next-year": "Bridge: next year",
-        "c4-roof": "Roof: 100% roof",
-        "c5-almost-upright": "Almost upright"
-      }
-    },
-    "world-3-level-03": {
-      "title": "Copy, Paste, Oops",
-      "description": "Somebody copied this level and pasted it a little wrong. Then pressed undo. Then pasted again.",
-      "signs": {
-        "fast-travel": "Fast travel",
-        "elevator-beta": "Elevator (beta)",
-        "free-spikes": "Free spikes"
-      },
-      "shifts": {
-        "undo": "OOF SHIFT! Someone pressed undo."
-      }
-    },
-    "world-3-level-04": {
-      "title": "Drop the Beat",
-      "description": "Five rooms, one playlist. The DJ is gravity, and the DJ takes no requests.",
-      "signs": {
-        "c1-dance-floor": "Dance floor",
-        "c2-skylight": "Skylight",
-        "c3-staff-only": "Staff only",
-        "c4-easy-mode": "Easy mode",
-        "c5-encore": "Encore!"
-      }
-    },
-    "world-3-level-05": {
-      "title": "Turn It Off and On Again",
-      "description": "Support says to turn it off and on again. The level heard that and took it personally.",
-      "signs": {
-        "out-of-order": "Out of order",
-        "ticket-404": "Ticket #404",
-        "works-now": "It works now"
-      }
-    },
-    "world-3-level-06": {
-      "title": "Swap Meet",
-      "description": "The glitch runs a flea market now. Everything is up for trade and nothing comes with a receipt.",
-      "signs": {
-        "c1-like-new": "Bridge: like new",
-        "c2-barely-used": "Door, barely used",
-        "c3-plank-day": "Plank of the day",
-        "c4-two-for-one": "Two for one",
-        "c5-last-call": "Last call"
-      },
-      "shifts": {
-        "c1-swap": "OOF SHIFT! Everything must go!",
-        "c2-swap": "OOF SHIFT! Fair trade.",
-        "c3-swap": "OOF SHIFT! Plank delivered.",
-        "c3-undo": "OOF SHIFT! Return to sender.",
-        "c4-swap": "OOF SHIFT! Trade accepted.",
-        "c5-swap": "OOF SHIFT! Sold!",
-        "c5-undo": "OOF SHIFT! Refund approved."
-      }
-    },
-    "world-3-level-07": {
-      "title": "Paste Special",
-      "description": "Somebody copied the first half of this level and pasted it upside down. They swear it is the exact same level.",
-      "signs": {
-        "original": "Original",
-        "copy-below": "Copy: 100% same",
-        "undo-disabled": "Ctrl+Z: off"
-      }
-    },
-    "world-3-level-08": {
-      "title": "Reply All",
-      "description": "The pads in these rooms run on office email. Everybody gets forwarded and nobody reads the whole thread.",
-      "signs": {
-        "c1-inbox": "Inbox (3)",
-        "c2-out-of-office": "Out of office",
-        "c3-read-receipt": "Read receipt",
-        "c4-spam": "Spam folder",
-        "c5-inbox-zero": "Inbox zero"
-      }
-    },
-    "world-3-level-09": {
-      "title": "Lag Spike",
-      "description": "Five rooms hosted on the cheapest server in the dimension. Please do not press anything twice.",
-      "signs": {
-        "c1-ping": "Ping: 999",
-        "c2-buffering": "Buffering...",
-        "c3-please-wait": "Please wait",
-        "c4-frame-skip": "Frame skip",
-        "c5-wifi": "Wi-Fi: 1 bar"
-      }
-    },
-    "world-3-level-10": {
-      "title": "Ctrl+Alt+Defeat",
-      "description": "The final build of the Glitch Dimension. Every known bug made it in. The release notes just say: works on my machine.",
-      "signs": {
-        "final-build": "Final build",
-        "elevator-fixed": "Elevator (fixed)",
-        "bridge-v2": "Bridge v2.0",
-        "patch-notes": "Patch notes",
-        "just-walk-in": "Just walk in"
-      },
-      "shifts": {
-        "redo": "OOF SHIFT! Undoing the undo."
       }
     },
     "world-4-level-01": {
@@ -879,6 +761,493 @@
         "season-end": "OOF SHIFT! The real prize was the friends we made!"
       }
     },
+    "world-13-level-01": {
+      "title": "Voluntary Donation",
+      "description": "One gate, one coin, one very good cause.",
+      "signs": {
+        "lane-sign": "Free lane!",
+        "bump-sign": "No bumps here",
+        "cause-sign": "Sunset repairs",
+        "smooth-sign": "Smooth ahead!",
+        "road-sign": "New road!",
+        "exit-sign": "Exit. No charge."
+      },
+      "shifts": {
+        "bhai-hello": "Chanda Bhai: It's not a toll. It's a tradition.",
+        "bhai-thanks": "Thank you for your voluntary donation.",
+        "bhai-broke": "Empty pocket: come back later",
+        "bhai-again": "You again! My favourite volunteer.",
+        "exit-donates": "OOF SHIFT! The exit forgot to donate. It went back."
+      }
+    },
+    "world-13-level-02": {
+      "title": "Bridge Fund",
+      "description": "A whole bridge. Half of it is even real.",
+      "signs": {
+        "road-sign": "Road by committee",
+        "bridge-sign": "Grand Bridge",
+        "veranda-sign": "My new veranda",
+        "boat-sign": "My new boat",
+        "low-sign": "Grand Bridge 2",
+        "high-sign": "Grand Bridge 3",
+        "phase-sign": "Phase 3: done"
+      },
+      "shifts": {
+        "bhai-bridge": "Which bridge? The one I am planning.",
+        "bhai-broke": "Empty pocket: come back later",
+        "phase-1": "Phase 1 complete.",
+        "phase-2": "Phase 2 needs a small donation.",
+        "phase-1-again": "Your bridge again.",
+        "phase-2-again": "Still planning phase 2.",
+        "my-veranda": "My veranda. It only looks like a bridge.",
+        "boat-trip": "The boat is free. Getting off is phase 4."
+      }
+    },
+    "world-13-level-03": {
+      "title": "Family Rate",
+      "description": "The boys say you are family. Family pays double.",
+      "signs": {
+        "two-sign": "Two for one!",
+        "cousin-sign": "Hello, cousin!",
+        "boys-banner": "Welcome, family!",
+        "lunch-sign": "Free lunch!",
+        "family-exit-sign": "Family exit"
+      },
+      "shifts": {
+        "bhai-family": "Boys, is he one of us? Then our rate: double.",
+        "boys-paid": "Bhai! Bhai! Our cousin has paid!",
+        "bhai-broke": "Empty pocket: come back later"
+      }
+    },
+    "world-13-level-04": {
+      "title": "Annual Picnic",
+      "description": "Good food. The menu is mostly gates.",
+      "signs": {
+        "picnic-sign": "Free picnic!",
+        "economy-sign": "Economy class",
+        "vip-sign": "VIP lane",
+        "queue-sign": "Queue for rice",
+        "dessert-sign": "Dessert soon",
+        "rice-sign": "Rice: sold out"
+      },
+      "shifts": {
+        "bhai-menu": "Chanda Bhai: Entry is one coin. Prices are stable.",
+        "prices-up": "One more guest. Demand is up. So are the prices.",
+        "lunch": "Lunch is served!",
+        "broke-a": "Empty pocket: come back later",
+        "broke-b": "Empty pocket: come back later",
+        "broke-c": "Empty pocket: come back later"
+      }
+    },
+    "world-13-level-05": {
+      "title": "Keep the Receipt",
+      "description": "Paper is money. Except when it is paper.",
+      "signs": {
+        "paper-sign": "Paperwork ahead",
+        "copies-sign": "Free copies!",
+        "lost-sign": "Lost and found",
+        "office-sign": "Stamp office",
+        "pending-sign": "Approval pending",
+        "approved-sign": "Approved!"
+      },
+      "shifts": {
+        "bhai-hello": "Chanda Bhai: Keep the receipt. I keep the coins.",
+        "bhai-paid": "Your receipt. It is worth more than my word.",
+        "bhai-again": "Another receipt. My printer wants a day off.",
+        "bhai-real": "An original! I have never seen one before.",
+        "bhai-twice": "No receipt? Then we have never met.",
+        "bhai-broke": "Empty pocket: come back later",
+        "bhai-broke-b": "Empty pocket: come back later"
+      }
+    },
+    "world-13-level-06": {
+      "title": "Fixed Price",
+      "description": "One price. He has several.",
+      "signs": {
+        "half-sign": "Bridge: half off!",
+        "shop-sign": "No bargaining!",
+        "closing-sign": "Closing sale!",
+        "half-sign-2": "Other half off!",
+        "door-sign": "Fixed door"
+      },
+      "shifts": {
+        "bhai-fixed": "Chanda Bhai: Fixed price. Take your time.",
+        "bhai-sold": "Sold! Fixed means I fixed it just now.",
+        "bhai-broke": "Empty pocket: come back later",
+        "door-sale": "OOF SHIFT! The door is coming down in price."
+      }
+    },
+    "world-13-level-07": {
+      "title": "Meeting in Progress",
+      "description": "The speech is free. The chairs are not.",
+      "signs": {
+        "brief-sign": "Short meeting",
+        "applause-sign": "Clap here",
+        "seat-sign": "Front row seat",
+        "questions-sign": "No questions",
+        "chair-sign": "Chairs: sold out",
+        "end-sign": "The end (part 1)"
+      },
+      "shifts": {
+        "bhai-brief": "Chanda Bhai: I will be brief. Point one of ninety.",
+        "bhai-point": "Point two: why point one was so good.",
+        "bhai-last": "Thank you. That chair is taken. One last word.",
+        "bhai-broke": "Empty pocket: come back later"
+      }
+    },
+    "world-13-level-08": {
+      "title": "Donation Drive",
+      "description": "Want to donate? Catch him first.",
+      "signs": {
+        "donate-sign": "Donate here!",
+        "fast-sign": "Fast lane",
+        "plank-sign": "Strong plank",
+        "slow-sign": "Walk slowly",
+        "back-sign": "Back in 5 minutes",
+        "door-sign": "Doors need cardio"
+      },
+      "shifts": {
+        "bhai-bait": "Chanda Bhai: Donations here! Come closer.",
+        "bhai-drive": "I am not running away. This is a donation drive.",
+        "bhai-caught": "You caught me! Exercise is a noble cause.",
+        "bhai-again": "You again? My boys need a tea break.",
+        "bhai-broke": "Empty pocket: come back later",
+        "door-drive": "OOF SHIFT! The exit joined the donation drive."
+      }
+    },
+    "world-13-level-09": {
+      "title": "Rival Committee",
+      "description": "Two committees, one road and you in the middle.",
+      "signs": {
+        "cheap-sign": "Cheapest gate!",
+        "cheaper-sign": "Cheaper gate!",
+        "joint-sign": "Our joint road",
+        "door-sign": "One door, 2 hosts"
+      },
+      "shifts": {
+        "rival-psst": "The other Bhai: Psst! I am cheaper!",
+        "bid-5": "Chanda Bhai: Five! He has no gate.",
+        "bid-4": "The other Bhai: Four! And I wear a taller hat.",
+        "bid-3": "Chanda Bhai: Three! Final price until lunch.",
+        "merger": "We are one committee now. One price: six.",
+        "bhai-broke": "Empty pocket: come back later",
+        "rival-broke": "Empty pocket: come back later",
+        "door-tug": "OOF SHIFT! Both want to open the door for you."
+      }
+    },
+    "world-13-level-10": {
+      "title": "Election Day",
+      "description": "One day a year he gives. One day is enough.",
+      "signs": {
+        "vote-sign": "Vote for Bhai!",
+        "choice-sign": "Or for Bhai!",
+        "pit-sign": "Pit: next year",
+        "carpet-sign": "Red carpet",
+        "branch-sign": "Low promises",
+        "post-sign": "Fan mail",
+        "promise": "Free for everyone!",
+        "as-before": "Rates as before.",
+        "next-sign": "See you next vote"
+      },
+      "shifts": {
+        "bhai-vote": "Chanda Bhai: Today everything is free. Vote for me!",
+        "bhai-carry": "Boys! Our dear voter does not walk today.",
+        "election-over": "Elections over. Rates as before.",
+        "bhai-thanks": "Thank you for your vote. And for my coins.",
+        "bhai-broke": "Empty pocket: come back later"
+      }
+    },
+    "world-14-level-01": {
+      "title": "First Charge",
+      "description": "Pip is out of the box. The charger was extra.",
+      "signs": {
+        "days-sign": "Battery: 2 days",
+        "glass-sign": "Never breaks",
+        "drop-sign": "Drop proof",
+        "water-sign": "Loves water",
+        "charger-sign": "Charger included"
+      },
+      "shifts": {
+        "hello": "Today I review a small round thing.",
+        "notch-line": "All screen. You will not notice the notch.",
+        "score-line": "My score. The box alone lost you a star."
+      }
+    },
+    "world-14-level-02": {
+      "title": "Drop Test",
+      "description": "Four floors down. The lift is not part of the test.",
+      "signs": {
+        "sofa-sign": "Case not needed",
+        "roof-sign": "Survives 1 cm",
+        "scratch-sign": "Scratch proof",
+        "bench-sign": "Strong door"
+      },
+      "shifts": {
+        "test-1": "Test 1: from the sofa.",
+        "test-2": "Test 2: from the roof.",
+        "test-3": "Test 3: from a much better roof.",
+        "test-4": "OOF SHIFT! Test 4: the door."
+      }
+    },
+    "world-14-level-03": {
+      "title": "Sold Separately",
+      "description": "0 to 100 before the door shuts. In theory.",
+      "signs": {
+        "fast-sign": "Charges fast",
+        "speed-sign": "Speed: excellent",
+        "update-sign": "Now with charger",
+        "fold-sign": "Folds: just once",
+        "model-sign": "New: same door"
+      },
+      "shifts": {
+        "no-charger": "Not in the box. Nothing is in the box.",
+        "fast-line": "Zero to a hundred. I counted myself.",
+        "update-line": "Small update. It only needs your battery.",
+        "new-model": "That door is last year's model."
+      }
+    },
+    "world-14-level-04": {
+      "title": "Water Resistant",
+      "description": "Tested down to two metres. Of carpet.",
+      "signs": {
+        "rain-sign": "Sings in the rain",
+        "swim-sign": "Swims like a fish",
+        "bath-sign": "Bath mode: on",
+        "dry-sign": "Keeps water out",
+        "sea-sign": "Sea view included"
+      },
+      "shifts": {
+        "bath-time": "Water test today. I brought a towel. For me.",
+        "one-drop": "Water went in. The battery went out.",
+        "splash": "Wet feet open the door. New this year.",
+        "door-floats": "OOF SHIFT! The door floats. Good for the door."
+      }
+    },
+    "world-14-level-05": {
+      "title": "Charger Not Included",
+      "description": "There is a charger. It has other plans.",
+      "signs": {
+        "near-sign": "Charger: nearby",
+        "again-sign": "Reusable",
+        "still-sign": "Hold very still",
+        "wait-sign": "Zero waiting",
+        "full-sign": "Almost full",
+        "gym-sign": "Fitness mode"
+      },
+      "shifts": {
+        "saw-it": "The charger is real. I saw it once.",
+        "runs-off": "OOF SHIFT! The charger needs some space.",
+        "comes-back": "OOF SHIFT! Fine. It missed you too.",
+        "step-comes": "OOF SHIFT! Your step has arrived. Wrong address.",
+        "no-fast": "The fast one is only for display.",
+        "too-fast": "So fast that I forgot to film it.",
+        "all-here": "There they are! All the chargers."
+      }
+    },
+    "world-14-level-06": {
+      "title": "Unboxing",
+      "description": "It came in a box. The box came in a box.",
+      "signs": {
+        "extra-sign": "Box sold with box",
+        "light-sign": "Light packaging",
+        "assembly-sign": "Stairs: built in",
+        "stock-sign": "Exit: in stock"
+      },
+      "shifts": {
+        "hello": "First I review the box. Then the box inside it.",
+        "small-parts": "Careful. The label says small parts.",
+        "online": "Oh. It looked bigger online.",
+        "out-for-delivery": "OOF SHIFT! Your door is out for delivery."
+      }
+    },
+    "world-14-level-07": {
+      "title": "Small Update",
+      "description": "It installs itself. You restart yourself.",
+      "signs": {
+        "final-sign": "Version: final 4"
+      },
+      "shifts": {
+        "update-1": "OOF SHIFT! Update 1: moved the door. Cleaner look.",
+        "v1-line": "So tidy. Even I cannot reach it.",
+        "ask-2": "OOF SHIFT! Update 2: removed the floor. Nobody used it.",
+        "update-2": "OOF SHIFT! Update 2: removed the floor. Nobody used it.",
+        "v2-line": "Look, a hidden feature. It was under the floor.",
+        "ask-3": "OOF SHIFT! Update 3: brought the old door back.",
+        "update-3": "OOF SHIFT! Update 3: brought the old door back."
+      }
+    },
+    "world-14-level-08": {
+      "title": "Benchmark",
+      "description": "A very high score. Nobody knows what it counts.",
+      "signs": {
+        "score-sign": "Score: yes",
+        "smooth-sign": "Never stutters",
+        "turbo-sign": "Turbo: for looks",
+        "cool-sign": "Stays cool",
+        "all-sign": "Uses 1% battery"
+      },
+      "shifts": {
+        "start-line": "Run. I will shout a number.",
+        "score-line": "Nine thousand! Of what? Nobody knows.",
+        "too-small": "I see a score! No, that is dust.",
+        "turbo-line": "Is that cheating? Do it again.",
+        "review-line": "The review is written. Now the test."
+      }
+    },
+    "world-14-level-09": {
+      "title": "Durability Test",
+      "description": "Dropped, bent and scratched. The phones too.",
+      "signs": {
+        "rain-odds-sign": "Rain: unlikely",
+        "bend-sign": "Never bends",
+        "scratch-off-sign": "Hard as a diamond",
+        "spare-sign": "Power to spare"
+      },
+      "shifts": {
+        "forecast": "Light rain today. Mostly phones.",
+        "it-bends": "OOF SHIFT! It bends. Now it is stairs.",
+        "soft-saw": "Scratch test. I took the soft saw.",
+        "all-fine": "Not a scratch! On me, I mean."
+      }
+    },
+    "world-14-level-10": {
+      "title": "Final Verdict",
+      "description": "Unbox it. Drop it. Judge it. Then look for the door.",
+      "signs": {
+        "piece-sign": "Ships in one piece",
+        "style-sign": "Falls in style",
+        "damp-sign": "Slightly damp",
+        "patient-sign": "Patient door",
+        "walk-sign": "Nice short walk",
+        "used-sign": "Exit: like new"
+      },
+      "shifts": {
+        "good-socks": "The last test. I wore my good socks.",
+        "downstairs": "Delivered! To somebody downstairs.",
+        "guests-only": "That one is for guests. I am the guest.",
+        "still-pouring": "So quick! My tea is still pouring.",
+        "no-door-line": "OOF SHIFT! The door comes in a separate parcel.",
+        "warm-line": "My favourite so far. Minus one star: too round."
+      }
+    },
+    "world-3-level-01": {
+      "title": "Ceiling Fan",
+      "description": "Welcome to the Glitch Dimension. Physics is on a short break. Nobody knows when it comes back.",
+      "signs": {
+        "gravity-on-duty": "Gravity: on duty",
+        "free-rides": "Free rides",
+        "puddle-dry": "Puddle (dry)",
+        "another-puddle": "Also dry"
+      }
+    },
+    "world-3-level-02": {
+      "title": "Upside Downstairs",
+      "description": "Five small rooms, back from the repair shop. Nobody checked which way up they go.",
+      "signs": {
+        "c1-ceiling-tested": "Ceiling: tested",
+        "c2-this-side-up": "This side up",
+        "c3-bridge-next-year": "Bridge: next year",
+        "c4-roof": "Roof: 100% roof",
+        "c5-almost-upright": "Almost upright"
+      }
+    },
+    "world-3-level-03": {
+      "title": "Copy, Paste, Oops",
+      "description": "Somebody copied this level and pasted it a little wrong. Then pressed undo. Then pasted again.",
+      "signs": {
+        "fast-travel": "Fast travel",
+        "elevator-beta": "Elevator (beta)",
+        "free-spikes": "Free spikes"
+      },
+      "shifts": {
+        "undo": "OOF SHIFT! Someone pressed undo."
+      }
+    },
+    "world-3-level-04": {
+      "title": "Drop the Beat",
+      "description": "Five rooms, one playlist. The DJ is gravity, and the DJ takes no requests.",
+      "signs": {
+        "c1-dance-floor": "Dance floor",
+        "c2-skylight": "Skylight",
+        "c3-staff-only": "Staff only",
+        "c4-easy-mode": "Easy mode",
+        "c5-encore": "Encore!"
+      }
+    },
+    "world-3-level-05": {
+      "title": "Turn It Off and On Again",
+      "description": "Support says to turn it off and on again. The level heard that and took it personally.",
+      "signs": {
+        "out-of-order": "Out of order",
+        "ticket-404": "Ticket #404",
+        "works-now": "It works now"
+      }
+    },
+    "world-3-level-06": {
+      "title": "Swap Meet",
+      "description": "The glitch runs a flea market now. Everything is up for trade and nothing comes with a receipt.",
+      "signs": {
+        "c1-like-new": "Bridge: like new",
+        "c2-barely-used": "Door, barely used",
+        "c3-plank-day": "Plank of the day",
+        "c4-two-for-one": "Two for one",
+        "c5-last-call": "Last call"
+      },
+      "shifts": {
+        "c1-swap": "OOF SHIFT! Everything must go!",
+        "c2-swap": "OOF SHIFT! Fair trade.",
+        "c3-swap": "OOF SHIFT! Plank delivered.",
+        "c3-undo": "OOF SHIFT! Return to sender.",
+        "c4-swap": "OOF SHIFT! Trade accepted.",
+        "c5-swap": "OOF SHIFT! Sold!",
+        "c5-undo": "OOF SHIFT! Refund approved."
+      }
+    },
+    "world-3-level-07": {
+      "title": "Paste Special",
+      "description": "Somebody copied the first half of this level and pasted it upside down. They swear it is the exact same level.",
+      "signs": {
+        "original": "Original",
+        "copy-below": "Copy: 100% same",
+        "undo-disabled": "Ctrl+Z: off"
+      }
+    },
+    "world-3-level-08": {
+      "title": "Reply All",
+      "description": "The pads in these rooms run on office email. Everybody gets forwarded and nobody reads the whole thread.",
+      "signs": {
+        "c1-inbox": "Inbox (3)",
+        "c2-out-of-office": "Out of office",
+        "c3-read-receipt": "Read receipt",
+        "c4-spam": "Spam folder",
+        "c5-inbox-zero": "Inbox zero"
+      }
+    },
+    "world-3-level-09": {
+      "title": "Lag Spike",
+      "description": "Five rooms hosted on the cheapest server in the dimension. Please do not press anything twice.",
+      "signs": {
+        "c1-ping": "Ping: 999",
+        "c2-buffering": "Buffering...",
+        "c3-please-wait": "Please wait",
+        "c4-frame-skip": "Frame skip",
+        "c5-wifi": "Wi-Fi: 1 bar"
+      }
+    },
+    "world-3-level-10": {
+      "title": "Ctrl+Alt+Defeat",
+      "description": "The final build of the Glitch Dimension. Every known bug made it in. The release notes just say: works on my machine.",
+      "signs": {
+        "final-build": "Final build",
+        "elevator-fixed": "Elevator (fixed)",
+        "bridge-v2": "Bridge v2.0",
+        "patch-notes": "Patch notes",
+        "just-walk-in": "Just walk in"
+      },
+      "shifts": {
+        "redo": "OOF SHIFT! Undoing the undo."
+      }
+    },
     "world-7-level-01": {
       "title": "Cold Feet",
       "description": "Five small rooms, freshly painted. Please wipe your feet on the way in.",
@@ -985,6 +1354,449 @@
         "c4-plan-d": "Plan D",
         "c5-plan-e": "Plan E",
         "c6-plan-z": "Plan Z"
+      }
+    },
+    "world-15-level-01": {
+      "title": "Let Him Win?",
+      "description": "Lag Bro is live. Chat has the remote. Nobody has a plan.",
+      "signs": {
+        "pro-sign": "Pro floor",
+        "wait-sign": "Waiting spot",
+        "fair-sign": "Fair vote",
+        "gg-sign": "Free win",
+        "vote-block.question": "What falls?",
+        "vote-block.a": "Block one",
+        "vote-block.b": "Block two",
+        "vote-again.question": "And now?",
+        "vote-again.a": "The other one",
+        "vote-again.b": "That one too",
+        "vote-half.question": "Which half goes?",
+        "vote-half.a": "Left half",
+        "vote-half.b": "Right half",
+        "vote-win.question": "Let him win?",
+        "vote-win.a": "Yes",
+        "vote-win.b": "No",
+        "vote-sorry.question": "Say sorry?",
+        "vote-sorry.a": "No",
+        "vote-sorry.b": "Fine, sorry"
+      },
+      "shifts": {
+        "bro-floor": "Lag Bro: that floor? 100% safe. I am a pro.",
+        "bro-gate": "Lag Bro: relax, chat is on our side.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (it was not)",
+        "cam.lag1": "Lag! You all saw that lag!",
+        "cam.lag2": "My mouse is wet. That was lag.",
+        "cam.lag3": "That spike was not on my screen.",
+        "cam.lag4": "Lag from the future. It happens."
+      }
+    },
+    "world-15-level-02": {
+      "title": "Chat Is Watching",
+      "description": "They vote on where you stand. Then on where you do not.",
+      "signs": {
+        "stand-sign": "Stand here",
+        "step-sign": "Step: soon",
+        "door-sign": "Door stays put",
+        "mid-sign": "Mid is boring",
+        "vote-stone.question": "Which stone goes?",
+        "vote-stone.a": "His",
+        "vote-stone.b": "His",
+        "vote-stone.c": "Also his",
+        "vote-step.question": "Where's the step?",
+        "vote-step.a": "Over here",
+        "vote-step.b": "Over there",
+        "vote-door-1.question": "Door goes where?",
+        "vote-door-1.a": "Left",
+        "vote-door-1.b": "Right",
+        "vote-door-2.question": "Door goes where?",
+        "vote-door-2.a": "Left",
+        "vote-door-2.b": "Right",
+        "vote-door-3.question": "Door goes where?",
+        "vote-door-3.a": "Left",
+        "vote-door-3.b": "Right",
+        "vote-door-4.question": "Door goes where?",
+        "vote-door-4.a": "Left",
+        "vote-door-4.b": "Right",
+        "vote-bored.question": "Bored now",
+        "vote-bored.a": "Leave it",
+        "vote-bored.b": "Whatever"
+      },
+      "shifts": {
+        "bro-stand": "Lag Bro: chat loves you. Just stand still.",
+        "bro-door": "Lag Bro: doors do not move. Basic science.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (again, not really)",
+        "cam.lag1": "My chair lagged.",
+        "cam.lag2": "The game heard me. Then it lagged.",
+        "cam.lag3": "I pressed jump tomorrow.",
+        "cam.lag4": "Lag, wind and one bad banana."
+      }
+    },
+    "world-15-level-03": {
+      "title": "Pip or the Floor",
+      "description": "The final poll. Your vote does not count.",
+      "signs": {
+        "down-sign": "This side up",
+        "hat-sign": "No hats needed",
+        "deck-sign": "Solid deck",
+        "vote-up.question": "Which way is down?",
+        "vote-up.a": "Down",
+        "vote-up.b": "Up",
+        "vote-slab.question": "Drop which one?",
+        "vote-slab.a": "On his head",
+        "vote-slab.b": "On his hat",
+        "vote-slab.c": "On his plans",
+        "vote-last.question": "Who wins?",
+        "vote-last.a": "Pip",
+        "vote-last.b": "The floor"
+      },
+      "shifts": {
+        "bro-gravity": "Lag Bro: gravity is only a suggestion.",
+        "bro-won": "Lag Bro: he won?! That is lag. Report him.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (chat did it)",
+        "cam.lag1": "Gravity lagged. Look it up.",
+        "cam.lag2": "I was winning until the losing part.",
+        "cam.lag3": "The replay is lagging too.",
+        "cam.lag4": "Even my excuse lagged."
+      }
+    },
+    "world-15-level-04": {
+      "title": "Reverse Psychology",
+      "description": "Chat breaks whatever Pip likes. Try to look bored.",
+      "signs": {
+        "vip-sign": "VIP area",
+        "hatch-sign": "Roof is fine",
+        "not-door-sign": "Not a door",
+        "vote-stairs.question": "Which one goes?",
+        "vote-stairs.a": "Upstairs",
+        "vote-stairs.b": "Downstairs",
+        "vote-hatch.question": "Which one goes?",
+        "vote-hatch.a": "Left hatch",
+        "vote-hatch.b": "Right hatch",
+        "vote-doors.question": "Which one goes?",
+        "vote-doors.a": "Left door",
+        "vote-doors.b": "Right door",
+        "vote-wise.question": "He figured us out",
+        "vote-wise.a": "Left door",
+        "vote-wise.b": "Right door"
+      },
+      "shifts": {
+        "bro-wait": "Lag Bro: wait right by the gate. Safest spot.",
+        "door-lags": "Lag Bro: the door lagged. Not my fault.",
+        "bro-same": "Lag Bro: same room, same trick. Trust me.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (cable is a noodle)",
+        "cam.lag1": "Somebody opened the fridge. Lag.",
+        "cam.lag2": "I blinked. The lag blinked back.",
+        "cam.lag3": "The floor loaded before I did.",
+        "cam.lag4": "My keyboard is in airplane mode."
+      }
+    },
+    "world-15-level-05": {
+      "title": "Chat Plays",
+      "description": "Chat has the controls. Chat has never held controls.",
+      "signs": {
+        "still-sign": "Please stand still",
+        "ride-sign": "Relaxing ride",
+        "button-sign": "There is no button",
+        "vote-help.question": "Help him cross?",
+        "vote-help.a": "Never",
+        "vote-help.b": "Fine, help",
+        "vote-help-2.question": "Help him cross?",
+        "vote-help-2.a": "Never",
+        "vote-help-2.b": "Fine, help",
+        "vote-belt-1.question": "Belt goes where?",
+        "vote-belt-1.a": "Left",
+        "vote-belt-1.b": "Right",
+        "vote-belt-2.question": "Belt goes where?",
+        "vote-belt-2.a": "Left",
+        "vote-belt-2.b": "Right",
+        "vote-belt-3.question": "Belt goes where?",
+        "vote-belt-3.a": "Left",
+        "vote-belt-3.b": "Right",
+        "vote-belt-4.question": "Belt goes where?",
+        "vote-belt-4.a": "Left",
+        "vote-belt-4.b": "Right",
+        "vote-belt-5.question": "Belt goes where?",
+        "vote-belt-5.a": "Left",
+        "vote-belt-5.b": "Right",
+        "vote-broke.question": "Who broke it?",
+        "vote-broke.a": "Not us",
+        "vote-broke.b": "Also not us",
+        "vote-button-1.question": "Press which one?",
+        "vote-button-1.a": "Left",
+        "vote-button-1.b": "Right",
+        "vote-button-1.c": "The big button",
+        "vote-button-2.question": "Press which one?",
+        "vote-button-2.a": "Left",
+        "vote-button-2.b": "Right",
+        "vote-button-2.c": "The big button",
+        "vote-button-3.question": "Press which one?",
+        "vote-button-3.a": "Left",
+        "vote-button-3.b": "Right",
+        "vote-button-3.c": "The big button",
+        "vote-button-4.question": "Press which one?",
+        "vote-button-4.a": "Left",
+        "vote-button-4.b": "Right",
+        "vote-button-4.c": "The big button",
+        "vote-button-5.question": "Fine. The button?",
+        "vote-button-5.a": "Left",
+        "vote-button-5.b": "Right",
+        "vote-button-5.c": "The big button"
+      },
+      "shifts": {
+        "bro-hop": "Lag Bro: just hop on. Chat is driving.",
+        "bro-belt": "Lag Bro: belts never turn around. Trust me.",
+        "bro-clip": "Lag Bro: that jump was mine. Clip it.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (chat sat on it)",
+        "cam.lag1": "My mouse pad expired yesterday.",
+        "cam.lag2": "The wifi went out for snacks.",
+        "cam.lag3": "On my screen I am still winning.",
+        "cam.lag4": "I pressed left. Left was lagging."
+      }
+    },
+    "world-15-level-06": {
+      "title": "Raid",
+      "description": "Another channel drops by. Then it drops on you.",
+      "signs": {
+        "fan-sign": "Meet and greet",
+        "hug-sign": "Free hugs",
+        "hall-sign": "After-party",
+        "vip-sign": "VIP area",
+        "vote-1.question": "Where do we land?",
+        "vote-1.a": "On Pip",
+        "vote-1.b": "Near Pip",
+        "vote-2.question": "Land again?",
+        "vote-2.a": "On Pip, again",
+        "vote-2.b": "Next to Pip",
+        "vote-3.question": "One more?",
+        "vote-3.a": "On Pip, please",
+        "vote-3.b": "Just past him",
+        "vote-4.question": "Encore?",
+        "vote-4.a": "Same as before",
+        "vote-4.b": "Where he runs",
+        "vote-5.question": "Which one drops?",
+        "vote-5.a": "The way in",
+        "vote-5.b": "The middle",
+        "vote-5.c": "The VIP area",
+        "vote-6.question": "Which one drops?",
+        "vote-6.a": "The way in",
+        "vote-6.b": "The middle",
+        "vote-6.c": "The VIP area",
+        "vote-7.question": "Which one stays?",
+        "vote-7.a": "The way in",
+        "vote-7.b": "The middle",
+        "vote-7.c": "The VIP area",
+        "vote-bye.question": "Raid who next?",
+        "vote-bye.a": "Somebody else",
+        "vote-bye.b": "Him again"
+      },
+      "shifts": {
+        "bro-raid": "Lag Bro: a raid! They all came for me.",
+        "bro-hug": "Lag Bro: raids are friendly. That was a hug.",
+        "bro-invite": "Lag Bro: who invited these people? Oh. Me.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (too many friends)",
+        "cam.lag1": "The raid sat on my cable.",
+        "cam.lag2": "More viewers, more lag. Do the sums.",
+        "cam.lag3": "I moved. My character voted no.",
+        "cam.lag4": "It was lag in a trench coat."
+      }
+    },
+    "world-15-level-07": {
+      "title": "Fake Poll",
+      "description": "Lag Bro runs the poll himself. He also does the counting.",
+      "signs": {
+        "poll-sign": "Polling station",
+        "vote-sign": "Votes: counted",
+        "left-sign": "Left side",
+        "right-sign": "Right side",
+        "sure-sign": "Results are final",
+        "poll-1.question": "Bridge for Pip?",
+        "poll-1.a": "Yes, he is nice",
+        "poll-1.b": "No",
+        "poll-2.question": "Open the gate?",
+        "poll-2.a": "Yes, help him",
+        "poll-2.b": "Drop the bridge",
+        "late-2.question": "Open the gate?",
+        "late-2.a": "Yes, help him",
+        "late-2.b": "Drop the bridge",
+        "poll-3.question": "Spikes where?",
+        "poll-3.a": "Left side",
+        "poll-3.b": "Right side",
+        "late-3.question": "Spikes where?",
+        "late-3.a": "Left side",
+        "late-3.b": "Right side",
+        "poll-4.question": "And now?",
+        "poll-4.a": "Left side",
+        "poll-4.b": "Right side",
+        "poll-5.question": "Bridge for Pip?",
+        "poll-5.a": "Never",
+        "poll-5.b": "Fine, one bridge",
+        "late-5.question": "Bridge for Pip?",
+        "late-5.a": "Never",
+        "late-5.b": "Fine, one bridge",
+        "poll-6.question": "Was it rigged?",
+        "poll-6.a": "No",
+        "poll-6.b": "Very"
+      },
+      "shifts": {
+        "bro-count": "Lag Bro: my poll is fair. I count it myself.",
+        "bro-ninety": "Lag Bro: wait on the bridge. They love you!",
+        "bro-jump": "Lag Bro: forget them. Just jump. I feel good.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (I counted it)",
+        "cam.lag1": "I won that. Count again.",
+        "cam.lag2": "My thumbs asked for a recount.",
+        "cam.lag3": "The lag voted twice. I saw it.",
+        "cam.lag4": "90% of that was lag. The rest too."
+      }
+    },
+    "world-15-level-08": {
+      "title": "Poll Order",
+      "description": "Two polls, one floor. What could go up?",
+      "signs": {
+        "left-sign": "Nothing to do here",
+        "right-sign": "Forever floor",
+        "joy-sign": "Jump for joy",
+        "slow-sign": "Take it slow",
+        "vote-turn-1.question": "Flip gravity?",
+        "vote-turn-1.a": "No",
+        "vote-turn-1.b": "Obviously",
+        "vote-floor.question": "Which floor goes?",
+        "vote-floor.a": "The one he is on",
+        "vote-floor.b": "That one, if he is",
+        "vote-turn-2.question": "Flip him back?",
+        "vote-turn-2.a": "No",
+        "vote-turn-2.b": "Down he goes",
+        "vote-back.question": "Floor back?",
+        "vote-back.a": "No",
+        "vote-back.b": "Ugh, fine",
+        "vote-wall.question": "Delete the wall?",
+        "vote-wall.a": "No",
+        "vote-wall.b": "By accident",
+        "vote-turn-3.question": "Up again?",
+        "vote-turn-3.a": "No",
+        "vote-turn-3.b": "Up, up, up",
+        "vote-undo.question": "Undo?",
+        "vote-undo.a": "Yes",
+        "vote-undo.b": "Also yes"
+      },
+      "shifts": {
+        "bro-right": "Lag Bro: go right. Right is always right.",
+        "bro-undo": "Lag Bro: chat has never pressed undo. Ever.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (chat pressed undo)",
+        "cam.lag1": "The floor left early. That is lag.",
+        "cam.lag2": "My down key was upside down.",
+        "cam.lag3": "I voted for me. The vote lagged.",
+        "cam.lag4": "I fell up the wrong way. Lag."
+      }
+    },
+    "world-15-level-09": {
+      "title": "Slow Mode",
+      "description": "The chat types slowly. It still wants a trap.",
+      "signs": {
+        "read-sign": "Vote here, stay",
+        "ground-sign": "Stay grounded",
+        "short-sign": "Tunnel: shortcut",
+        "lid-sign": "First one is best",
+        "ferry-sign": "Board early",
+        "vote-sprint.question": "Which trap?",
+        "vote-sprint.a": "Drop the floor",
+        "vote-sprint.b": "Same, but louder",
+        "vote-tick.question": "Delete what?",
+        "vote-tick.a": "What he stands on",
+        "vote-tick.b": "The gate, oops",
+        "vote-tunnel.question": "Spikes where?",
+        "vote-tunnel.a": "In the tunnel",
+        "vote-tunnel.b": "On the tunnel",
+        "vote-lid.question": "Which lid opens?",
+        "vote-lid.a": "The far one",
+        "vote-lid.b": "The other far one",
+        "vote-ferry.question": "Who gets off?",
+        "vote-ferry.a": "The ferry",
+        "vote-ferry.b": "Pip, right here",
+        "vote-late.question": "Stop him?",
+        "vote-late.a": "Yes",
+        "vote-late.b": "Still typing"
+      },
+      "shifts": {
+        "bro-read": "Lag Bro: a poll? Stop and read every word.",
+        "bro-ferry": "Lag Bro: get on early. This ferry never sinks.",
+        "ferry-sinks": "Lag Bro: it sank. Because of lag.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (please hold the line)",
+        "cam.lag1": "My jump is still in the mail.",
+        "cam.lag2": "Slow mode got my thumbs too.",
+        "cam.lag3": "I was early. The game was late.",
+        "cam.lag4": "My lag is in a queue behind other lag."
+      }
+    },
+    "world-15-level-10": {
+      "title": "Last Stream",
+      "description": "The last stream. Chat is bad at goodbyes.",
+      "signs": {
+        "end-sign": "Happy ending",
+        "calm-sign": "Calm part",
+        "ask-sign": "Queue here",
+        "vote-half.question": "Which half bites?",
+        "vote-half.a": "Left half",
+        "vote-half.b": "Right half",
+        "vote-gate.question": "And the gate?",
+        "vote-gate.a": "Shut, plus spikes",
+        "vote-gate.b": "Open it",
+        "vote-fine.question": "He is still here",
+        "vote-fine.a": "Shut it more",
+        "vote-fine.b": "Ugh, open it",
+        "vote-out.question": "Who drops first?",
+        "vote-out.a": "By the way in",
+        "vote-out.b": "By the way out",
+        "vote-in.question": "Make it cosy?",
+        "vote-in.a": "Yes, on the left",
+        "vote-in.b": "He has room",
+        "vote-mid.question": "Two spots left",
+        "vote-mid.a": "This one",
+        "vote-mid.b": "That one",
+        "poll-mid.question": "Same spot again?",
+        "poll-mid.a": "Yes, promise",
+        "poll-mid.b": "No, the other one",
+        "late-mid.question": "Same spot again?",
+        "late-mid.a": "Yes, promise",
+        "late-mid.b": "No, the other one",
+        "leave-1.question": "Let him leave?",
+        "leave-1.a": "Yes",
+        "leave-1.b": "No",
+        "leave-2.question": "Let him leave now?",
+        "leave-2.a": "Yes, be nice",
+        "leave-2.b": "No",
+        "leave-3.question": "Not even a bit?",
+        "leave-3.a": "One foot, maybe",
+        "leave-3.b": "Still no",
+        "leave-4.question": "He said please",
+        "leave-4.a": "Aww, fine",
+        "leave-4.b": "No, thank you",
+        "leave-5.question": "Vote forever?",
+        "leave-5.a": "No",
+        "leave-5.b": "Yes, all night",
+        "vote-miss.question": "Miss him already?",
+        "vote-miss.a": "No",
+        "vote-miss.b": "A little"
+      },
+      "shifts": {
+        "bro-belt": "Lag Bro: oops, I leaned on the belt button.",
+        "bro-ask": "Lag Bro: the way out? Just ask chat nicely.",
+        "walks-off": "Lag Bro: wait, you can just... leave?",
+        "bro-gg": "Lag Bro: no lag this time. You won. GG, Pip.",
+        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
+        "cam.lost": "Connection lost (for old times' sake)",
+        "cam.lag1": "I saved my best lag for today.",
+        "cam.lag2": "My router is tearing up.",
+        "cam.lag3": "Farewell lag. Very emotional.",
+        "cam.lag4": "One day you will miss this lag."
       }
     },
     "world-8-level-01": {
@@ -1135,6 +1947,244 @@
         "last-4": "FINAL final",
         "last-5": "FINAL, use this",
         "last-6": "Copy of FINAL"
+      }
+    },
+    "world-16-level-01": {
+      "title": "Open Mic",
+      "description": "Everybody gets five minutes. Pip gets insulted.",
+      "signs": {
+        "step-sign": "Safe step",
+        "stairs-sign": "Stairs: on strike",
+        "nice-sign": "Trust nice words",
+        "bow-sign": "Free red carpet"
+      },
+      "shifts": {
+        "ride.text": "You jump like wet bread",
+        "lift.text": "Stairs would beat you too",
+        "praise.text": "Great jump, superstar!",
+        "taxi.text": "A potato has better timing",
+        "bridge.text": "Take a bow, legend!"
+      }
+    },
+    "world-16-level-02": {
+      "title": "Burn",
+      "description": "Some jokes land. Some jokes land on you.",
+      "signs": {
+        "tall-sign": "Stand tall",
+        "calm-sign": "Laugh now",
+        "slow-sign": "No running"
+      },
+      "shifts": {
+        "ink-1.text": "I have seen faster puddles",
+        "burn-1.text": "Even your deaths are late",
+        "low.text": "The floor misses you",
+        "high.text": "Nice view. Shame about the jump",
+        "chase.text": "Run! It's your only trick"
+      }
+    },
+    "world-16-level-03": {
+      "title": "Comeback",
+      "description": "He has an answer for everything. Time you had one.",
+      "signs": {
+        "quiet-sign": "Never answer back",
+        "joke-sign": "He can take a joke",
+        "stool-sign": "Very safe stool",
+        "pad-1.reply": "No, you!",
+        "pad-2.reply": "Says the stool!",
+        "pad-3.reply": "You did!"
+      },
+      "shifts": {
+        "first.text": "Is that a jump or a sneeze?",
+        "bait.text": "My stool plays better",
+        "burn-2.text": "You lost to level one",
+        "burn-3.text": "Go on, press a button!",
+        "burn-4.text": "Hey, who taught you that?"
+      }
+    },
+    "world-16-level-04": {
+      "title": "Punchline",
+      "description": "The last word is always the heaviest.",
+      "signs": {
+        "seat-sign": "Best seat",
+        "light-sign": "Light jokes only",
+        "door-sign": "Door: easy",
+        "lunch.drop": "My sandwich",
+        "party.drop": "New Year!",
+        "skill-1.drop": "Falling",
+        "skill-2.drop": "Waiting",
+        "skill-3.drop": "Falling again",
+        "knock.drop": "Not you",
+        "encore.drop": "There's no door"
+      },
+      "shifts": {
+        "door-leaves": "OOF SHIFT! The door heard enough and left.",
+        "lunch.text": "You know who jumps higher?",
+        "party.text": "That climb took ages. Happy",
+        "skill-1.text": "Your top three skills:",
+        "skill-2.text": "Number two:",
+        "skill-3.text": "And your best one:",
+        "knock.text": "Knock knock. Who's there?",
+        "chase.text": "Don't run, it's only a joke",
+        "encore.text": "And the best part is"
+      }
+    },
+    "world-16-level-05": {
+      "title": "Heckler",
+      "description": "Now two people know better than you.",
+      "signs": {
+        "quiet-sign": "Quiet audience",
+        "rush-sign": "No need to rush",
+        "one-sign": "One at a time"
+      },
+      "shifts": {
+        "tired": "Even your battery is tired of you.",
+        "no-fast": "Slow is free. You are very good at slow.",
+        "too-fast": "Wow. Now you can fail faster.",
+        "host-burn.text": "Look who's back. Why?",
+        "heckle.text": "I want my money back!",
+        "ride.text": "Hold on tight. I won't",
+        "cross.text": "Wrong way, genius!",
+        "boo.text": "Booooooooooooo!",
+        "second.text": "Ignore him. I'm funny",
+        "leave.text": "Fine, I'm leaving!"
+      }
+    },
+    "world-16-level-06": {
+      "title": "Tight Five",
+      "description": "Five jokes in a row. He counted them himself.",
+      "signs": {
+        "front-sign": "Front row seats",
+        "five-sign": "Exactly five jokes",
+        "end-sign": "The end. Promise.",
+        "check.drop": "It is on!",
+        "five.drop": "Goodnight!"
+      },
+      "shifts": {
+        "check.text": "Is this thing on?",
+        "one.text": "Number one: your jump",
+        "two.text": "Number two: your plan",
+        "three.text": "Number three!",
+        "four.text": "Number four: bravo!",
+        "five.text": "Number five: still here?",
+        "six.text": "Number six!"
+      }
+    },
+    "world-16-level-07": {
+      "title": "Bad Crowd",
+      "description": "They came for a good laugh. Then Pip walked in.",
+      "signs": {
+        "free-sign": "Free entry",
+        "seat-sign": "Worst seat",
+        "crowd-sign": "Friendly crowd",
+        "out-sign": "Tell your friends"
+      },
+      "shifts": {
+        "ticket-paid": "Enjoy the show. No refunds.",
+        "ticket-again": "Back already? We kept your seat warm.",
+        "ticket-broke": "No ticket, no insults. Come back later.",
+        "back-row.text": "I paid for this?",
+        "front-row.text": "Watch out, behind you!",
+        "r1.text": "Look, he found the pit!",
+        "r2.text": "Boo! Do a flip!",
+        "r3.text": "He practised for this",
+        "r4.text": "Thank you, lovely crowd!",
+        "r5.text": "We would never lie!",
+        "r6.text": "Still no refunds!"
+      }
+    },
+    "world-16-level-08": {
+      "title": "Encore",
+      "description": "He always does one more. Nobody ever asks.",
+      "signs": {
+        "short-sign": "A short show",
+        "stairs-sign": "Stairs: soon",
+        "over-sign": "Show is over",
+        "real-sign": "Now it is over",
+        "pad-1.reply": "Not really!",
+        "pad-2.reply": "No!",
+        "pad-3.reply": "Still no!",
+        "pad-4.reply": "You first!",
+        "pad-5.reply": "Good night!"
+      },
+      "shifts": {
+        "more": "Encore! Nobody leaves before my best one.",
+        "one.text": "You jump like a typo",
+        "two.text": "I rehearsed. It shows",
+        "lane-1.text": "Mind the floor",
+        "lane-2.text": "Who let you up?",
+        "lane-3.text": "Get off my roof!",
+        "encore-1.text": "Leaving already?",
+        "encore-2.text": "One more for the road!",
+        "encore-3.text": "I have all night"
+      }
+    },
+    "world-16-level-09": {
+      "title": "Roast Battle",
+      "description": "Pip got a microphone. That was somebody's mistake.",
+      "signs": {
+        "fair-sign": "A fair fight",
+        "vip-sign": "Always open",
+        "late-sign": "Almost made it",
+        "quiet-sign": "Quiet corner",
+        "pad-1.reply": "Not any more!",
+        "pad-2.reply": "Your turn!",
+        "pad-left.reply": "Hush!",
+        "pad-right.reply": "You hush!"
+      },
+      "shifts": {
+        "no-vip": "No VIP today? Then walk. I love slow comedy.",
+        "vip-line": "A VIP! My fastest insult, just for you.",
+        "his-mic": "Hey! Who gave him a microphone?",
+        "ride.text": "Is this thing on?",
+        "boo-1.text": "Turn it off!",
+        "boo-2.text": "Who booked him?",
+        "boo-3.text": "This is my side!",
+        "limo.text": "Out of my way, slowpoke!",
+        "limo-2.text": "And one for latecomers!",
+        "trade-1.text": "You brought notes?",
+        "trade-2.text": "Nice timing, by the way",
+        "trade-3.text": "I was being polite",
+        "trade-4.text": "I brought a spare joke",
+        "mine.text": "Now it is my turn!",
+        "right-1.text": "Last round!",
+        "left-1.text": "Let me try one!",
+        "right-2.text": "Get your own show!",
+        "left-2.text": "I bought a ticket!"
+      }
+    },
+    "world-16-level-10": {
+      "title": "Mic Drop",
+      "description": "The last show. Three acts, one microphone, no refunds.",
+      "signs": {
+        "row-sign": "Pip: front row",
+        "safe-sign": "Best seat",
+        "crowd-sign": "Smart crowd",
+        "five-sign": "Five nice words",
+        "mic-sign": "Mic hangs safely",
+        "bye-sign": "No encore",
+        "ending.drop": "SPLAT!",
+        "last-word.drop": "OOF",
+        "pad-1.reply": "Finally!",
+        "pad-2.reply": "Good, stop!"
+      },
+      "shifts": {
+        "your-turn": "Fine! Take the microphone, then.",
+        "mine.text": "Tonight I go first!",
+        "praise.text": "Welcome back, champion!",
+        "taxi.text": "Still jumping like a sofa",
+        "ending.text": "Want to hear the ending?",
+        "front.text": "You duck like a giraffe",
+        "behind.text": "Wrong side, genius!",
+        "five-1.text": "One!",
+        "five-2.text": "Two!",
+        "five-3.text": "Three!",
+        "five-4.text": "Nope!",
+        "five-5.text": "Five!",
+        "final-1.text": "This is my last joke",
+        "heckle.text": "He always says that!",
+        "final-2.text": "This time I mean it",
+        "last-word.text": "And here is my last word:",
+        "bravo.text": "Fine. That was funny."
       }
     },
     "world-9-level-01": {
@@ -1742,1056 +2792,6 @@
       },
       "shifts": {
         "approved": "OOF SHIFT! Approved!"
-      }
-    },
-    "world-13-level-01": {
-      "title": "Voluntary Donation",
-      "description": "One gate, one coin, one very good cause.",
-      "signs": {
-        "lane-sign": "Free lane!",
-        "bump-sign": "No bumps here",
-        "cause-sign": "Sunset repairs",
-        "smooth-sign": "Smooth ahead!",
-        "road-sign": "New road!",
-        "exit-sign": "Exit. No charge."
-      },
-      "shifts": {
-        "bhai-hello": "Chanda Bhai: It's not a toll. It's a tradition.",
-        "bhai-thanks": "Thank you for your voluntary donation.",
-        "bhai-broke": "Empty pocket: come back later",
-        "bhai-again": "You again! My favourite volunteer.",
-        "exit-donates": "OOF SHIFT! The exit forgot to donate. It went back."
-      }
-    },
-    "world-13-level-02": {
-      "title": "Bridge Fund",
-      "description": "A whole bridge. Half of it is even real.",
-      "signs": {
-        "road-sign": "Road by committee",
-        "bridge-sign": "Grand Bridge",
-        "veranda-sign": "My new veranda",
-        "boat-sign": "My new boat",
-        "low-sign": "Grand Bridge 2",
-        "high-sign": "Grand Bridge 3",
-        "phase-sign": "Phase 3: done"
-      },
-      "shifts": {
-        "bhai-bridge": "Which bridge? The one I am planning.",
-        "bhai-broke": "Empty pocket: come back later",
-        "phase-1": "Phase 1 complete.",
-        "phase-2": "Phase 2 needs a small donation.",
-        "phase-1-again": "Your bridge again.",
-        "phase-2-again": "Still planning phase 2.",
-        "my-veranda": "My veranda. It only looks like a bridge.",
-        "boat-trip": "The boat is free. Getting off is phase 4."
-      }
-    },
-    "world-13-level-03": {
-      "title": "Family Rate",
-      "description": "The boys say you are family. Family pays double.",
-      "signs": {
-        "two-sign": "Two for one!",
-        "cousin-sign": "Hello, cousin!",
-        "boys-banner": "Welcome, family!",
-        "lunch-sign": "Free lunch!",
-        "family-exit-sign": "Family exit"
-      },
-      "shifts": {
-        "bhai-family": "Boys, is he one of us? Then our rate: double.",
-        "boys-paid": "Bhai! Bhai! Our cousin has paid!",
-        "bhai-broke": "Empty pocket: come back later"
-      }
-    },
-    "world-13-level-04": {
-      "title": "Annual Picnic",
-      "description": "Good food. The menu is mostly gates.",
-      "signs": {
-        "picnic-sign": "Free picnic!",
-        "economy-sign": "Economy class",
-        "vip-sign": "VIP lane",
-        "queue-sign": "Queue for rice",
-        "dessert-sign": "Dessert soon",
-        "rice-sign": "Rice: sold out"
-      },
-      "shifts": {
-        "bhai-menu": "Chanda Bhai: Entry is one coin. Prices are stable.",
-        "prices-up": "One more guest. Demand is up. So are the prices.",
-        "lunch": "Lunch is served!",
-        "broke-a": "Empty pocket: come back later",
-        "broke-b": "Empty pocket: come back later",
-        "broke-c": "Empty pocket: come back later"
-      }
-    },
-    "world-13-level-05": {
-      "title": "Keep the Receipt",
-      "description": "Paper is money. Except when it is paper.",
-      "signs": {
-        "paper-sign": "Paperwork ahead",
-        "copies-sign": "Free copies!",
-        "lost-sign": "Lost and found",
-        "office-sign": "Stamp office",
-        "pending-sign": "Approval pending",
-        "approved-sign": "Approved!"
-      },
-      "shifts": {
-        "bhai-hello": "Chanda Bhai: Keep the receipt. I keep the coins.",
-        "bhai-paid": "Your receipt. It is worth more than my word.",
-        "bhai-again": "Another receipt. My printer wants a day off.",
-        "bhai-real": "An original! I have never seen one before.",
-        "bhai-twice": "No receipt? Then we have never met.",
-        "bhai-broke": "Empty pocket: come back later",
-        "bhai-broke-b": "Empty pocket: come back later"
-      }
-    },
-    "world-13-level-06": {
-      "title": "Fixed Price",
-      "description": "One price. He has several.",
-      "signs": {
-        "half-sign": "Bridge: half off!",
-        "shop-sign": "No bargaining!",
-        "closing-sign": "Closing sale!",
-        "half-sign-2": "Other half off!",
-        "door-sign": "Fixed door"
-      },
-      "shifts": {
-        "bhai-fixed": "Chanda Bhai: Fixed price. Take your time.",
-        "bhai-sold": "Sold! Fixed means I fixed it just now.",
-        "bhai-broke": "Empty pocket: come back later",
-        "door-sale": "OOF SHIFT! The door is coming down in price."
-      }
-    },
-    "world-13-level-07": {
-      "title": "Meeting in Progress",
-      "description": "The speech is free. The chairs are not.",
-      "signs": {
-        "brief-sign": "Short meeting",
-        "applause-sign": "Clap here",
-        "seat-sign": "Front row seat",
-        "questions-sign": "No questions",
-        "chair-sign": "Chairs: sold out",
-        "end-sign": "The end (part 1)"
-      },
-      "shifts": {
-        "bhai-brief": "Chanda Bhai: I will be brief. Point one of ninety.",
-        "bhai-point": "Point two: why point one was so good.",
-        "bhai-last": "Thank you. That chair is taken. One last word.",
-        "bhai-broke": "Empty pocket: come back later"
-      }
-    },
-    "world-13-level-08": {
-      "title": "Donation Drive",
-      "description": "Want to donate? Catch him first.",
-      "signs": {
-        "donate-sign": "Donate here!",
-        "fast-sign": "Fast lane",
-        "plank-sign": "Strong plank",
-        "slow-sign": "Walk slowly",
-        "back-sign": "Back in 5 minutes",
-        "door-sign": "Doors need cardio"
-      },
-      "shifts": {
-        "bhai-bait": "Chanda Bhai: Donations here! Come closer.",
-        "bhai-drive": "I am not running away. This is a donation drive.",
-        "bhai-caught": "You caught me! Exercise is a noble cause.",
-        "bhai-again": "You again? My boys need a tea break.",
-        "bhai-broke": "Empty pocket: come back later",
-        "door-drive": "OOF SHIFT! The exit joined the donation drive."
-      }
-    },
-    "world-13-level-09": {
-      "title": "Rival Committee",
-      "description": "Two committees, one road and you in the middle.",
-      "signs": {
-        "cheap-sign": "Cheapest gate!",
-        "cheaper-sign": "Cheaper gate!",
-        "joint-sign": "Our joint road",
-        "door-sign": "One door, 2 hosts"
-      },
-      "shifts": {
-        "rival-psst": "The other Bhai: Psst! I am cheaper!",
-        "bid-5": "Chanda Bhai: Five! He has no gate.",
-        "bid-4": "The other Bhai: Four! And I wear a taller hat.",
-        "bid-3": "Chanda Bhai: Three! Final price until lunch.",
-        "merger": "We are one committee now. One price: six.",
-        "bhai-broke": "Empty pocket: come back later",
-        "rival-broke": "Empty pocket: come back later",
-        "door-tug": "OOF SHIFT! Both want to open the door for you."
-      }
-    },
-    "world-13-level-10": {
-      "title": "Election Day",
-      "description": "One day a year he gives. One day is enough.",
-      "signs": {
-        "vote-sign": "Vote for Bhai!",
-        "choice-sign": "Or for Bhai!",
-        "pit-sign": "Pit: next year",
-        "carpet-sign": "Red carpet",
-        "branch-sign": "Low promises",
-        "post-sign": "Fan mail",
-        "promise": "Free for everyone!",
-        "as-before": "Rates as before.",
-        "next-sign": "See you next vote"
-      },
-      "shifts": {
-        "bhai-vote": "Chanda Bhai: Today everything is free. Vote for me!",
-        "bhai-carry": "Boys! Our dear voter does not walk today.",
-        "election-over": "Elections over. Rates as before.",
-        "bhai-thanks": "Thank you for your vote. And for my coins.",
-        "bhai-broke": "Empty pocket: come back later"
-      }
-    },
-    "world-14-level-01": {
-      "title": "First Charge",
-      "description": "Pip is out of the box. The charger was extra.",
-      "signs": {
-        "days-sign": "Battery: 2 days",
-        "glass-sign": "Never breaks",
-        "drop-sign": "Drop proof",
-        "water-sign": "Loves water",
-        "charger-sign": "Charger included"
-      },
-      "shifts": {
-        "hello": "Today I review a small round thing.",
-        "notch-line": "All screen. You will not notice the notch.",
-        "score-line": "My score. The box alone lost you a star."
-      }
-    },
-    "world-14-level-02": {
-      "title": "Drop Test",
-      "description": "Four floors down. The lift is not part of the test.",
-      "signs": {
-        "sofa-sign": "Case not needed",
-        "roof-sign": "Survives 1 cm",
-        "scratch-sign": "Scratch proof",
-        "bench-sign": "Strong door"
-      },
-      "shifts": {
-        "test-1": "Test 1: from the sofa.",
-        "test-2": "Test 2: from the roof.",
-        "test-3": "Test 3: from a much better roof.",
-        "test-4": "OOF SHIFT! Test 4: the door."
-      }
-    },
-    "world-14-level-03": {
-      "title": "Sold Separately",
-      "description": "0 to 100 before the door shuts. In theory.",
-      "signs": {
-        "fast-sign": "Charges fast",
-        "speed-sign": "Speed: excellent",
-        "update-sign": "Now with charger",
-        "fold-sign": "Folds: just once",
-        "model-sign": "New: same door"
-      },
-      "shifts": {
-        "no-charger": "Not in the box. Nothing is in the box.",
-        "fast-line": "Zero to a hundred. I counted myself.",
-        "update-line": "Small update. It only needs your battery.",
-        "new-model": "That door is last year's model."
-      }
-    },
-    "world-14-level-04": {
-      "title": "Water Resistant",
-      "description": "Tested down to two metres. Of carpet.",
-      "signs": {
-        "rain-sign": "Sings in the rain",
-        "swim-sign": "Swims like a fish",
-        "bath-sign": "Bath mode: on",
-        "dry-sign": "Keeps water out",
-        "sea-sign": "Sea view included"
-      },
-      "shifts": {
-        "bath-time": "Water test today. I brought a towel. For me.",
-        "one-drop": "Water went in. The battery went out.",
-        "splash": "Wet feet open the door. New this year.",
-        "door-floats": "OOF SHIFT! The door floats. Good for the door."
-      }
-    },
-    "world-14-level-05": {
-      "title": "Charger Not Included",
-      "description": "There is a charger. It has other plans.",
-      "signs": {
-        "near-sign": "Charger: nearby",
-        "again-sign": "Reusable",
-        "still-sign": "Hold very still",
-        "wait-sign": "Zero waiting",
-        "full-sign": "Almost full",
-        "gym-sign": "Fitness mode"
-      },
-      "shifts": {
-        "saw-it": "The charger is real. I saw it once.",
-        "runs-off": "OOF SHIFT! The charger needs some space.",
-        "comes-back": "OOF SHIFT! Fine. It missed you too.",
-        "step-comes": "OOF SHIFT! Your step has arrived. Wrong address.",
-        "no-fast": "The fast one is only for display.",
-        "too-fast": "So fast that I forgot to film it.",
-        "all-here": "There they are! All the chargers."
-      }
-    },
-    "world-14-level-06": {
-      "title": "Unboxing",
-      "description": "It came in a box. The box came in a box.",
-      "signs": {
-        "extra-sign": "Box sold with box",
-        "light-sign": "Light packaging",
-        "assembly-sign": "Stairs: built in",
-        "stock-sign": "Exit: in stock"
-      },
-      "shifts": {
-        "hello": "First I review the box. Then the box inside it.",
-        "small-parts": "Careful. The label says small parts.",
-        "online": "Oh. It looked bigger online.",
-        "out-for-delivery": "OOF SHIFT! Your door is out for delivery."
-      }
-    },
-    "world-14-level-07": {
-      "title": "Small Update",
-      "description": "It installs itself. You restart yourself.",
-      "signs": {
-        "final-sign": "Version: final 4"
-      },
-      "shifts": {
-        "update-1": "OOF SHIFT! Update 1: moved the door. Cleaner look.",
-        "v1-line": "So tidy. Even I cannot reach it.",
-        "ask-2": "OOF SHIFT! Update 2: removed the floor. Nobody used it.",
-        "update-2": "OOF SHIFT! Update 2: removed the floor. Nobody used it.",
-        "v2-line": "Look, a hidden feature. It was under the floor.",
-        "ask-3": "OOF SHIFT! Update 3: brought the old door back.",
-        "update-3": "OOF SHIFT! Update 3: brought the old door back."
-      }
-    },
-    "world-14-level-08": {
-      "title": "Benchmark",
-      "description": "A very high score. Nobody knows what it counts.",
-      "signs": {
-        "score-sign": "Score: yes",
-        "smooth-sign": "Never stutters",
-        "turbo-sign": "Turbo: for looks",
-        "cool-sign": "Stays cool",
-        "all-sign": "Uses 1% battery"
-      },
-      "shifts": {
-        "start-line": "Run. I will shout a number.",
-        "score-line": "Nine thousand! Of what? Nobody knows.",
-        "too-small": "I see a score! No, that is dust.",
-        "turbo-line": "Is that cheating? Do it again.",
-        "review-line": "The review is written. Now the test."
-      }
-    },
-    "world-14-level-09": {
-      "title": "Durability Test",
-      "description": "Dropped, bent and scratched. The phones too.",
-      "signs": {
-        "rain-odds-sign": "Rain: unlikely",
-        "bend-sign": "Never bends",
-        "scratch-off-sign": "Hard as a diamond",
-        "spare-sign": "Power to spare"
-      },
-      "shifts": {
-        "forecast": "Light rain today. Mostly phones.",
-        "it-bends": "OOF SHIFT! It bends. Now it is stairs.",
-        "soft-saw": "Scratch test. I took the soft saw.",
-        "all-fine": "Not a scratch! On me, I mean."
-      }
-    },
-    "world-14-level-10": {
-      "title": "Final Verdict",
-      "description": "Unbox it. Drop it. Judge it. Then look for the door.",
-      "signs": {
-        "piece-sign": "Ships in one piece",
-        "style-sign": "Falls in style",
-        "damp-sign": "Slightly damp",
-        "patient-sign": "Patient door",
-        "walk-sign": "Nice short walk",
-        "used-sign": "Exit: like new"
-      },
-      "shifts": {
-        "good-socks": "The last test. I wore my good socks.",
-        "downstairs": "Delivered! To somebody downstairs.",
-        "guests-only": "That one is for guests. I am the guest.",
-        "still-pouring": "So quick! My tea is still pouring.",
-        "no-door-line": "OOF SHIFT! The door comes in a separate parcel.",
-        "warm-line": "My favourite so far. Minus one star: too round."
-      }
-    },
-    "world-15-level-01": {
-      "title": "Let Him Win?",
-      "description": "Lag Bro is live. Chat has the remote. Nobody has a plan.",
-      "signs": {
-        "pro-sign": "Pro floor",
-        "wait-sign": "Waiting spot",
-        "fair-sign": "Fair vote",
-        "gg-sign": "Free win",
-        "vote-block.question": "What falls?",
-        "vote-block.a": "Block one",
-        "vote-block.b": "Block two",
-        "vote-again.question": "And now?",
-        "vote-again.a": "The other one",
-        "vote-again.b": "That one too",
-        "vote-half.question": "Which half goes?",
-        "vote-half.a": "Left half",
-        "vote-half.b": "Right half",
-        "vote-win.question": "Let him win?",
-        "vote-win.a": "Yes",
-        "vote-win.b": "No",
-        "vote-sorry.question": "Say sorry?",
-        "vote-sorry.a": "No",
-        "vote-sorry.b": "Fine, sorry"
-      },
-      "shifts": {
-        "bro-floor": "Lag Bro: that floor? 100% safe. I am a pro.",
-        "bro-gate": "Lag Bro: relax, chat is on our side.",
-        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
-        "cam.lost": "Connection lost (it was not)",
-        "cam.lag1": "Lag! You all saw that lag!",
-        "cam.lag2": "My mouse is wet. That was lag.",
-        "cam.lag3": "That spike was not on my screen.",
-        "cam.lag4": "Lag from the future. It happens."
-      }
-    },
-    "world-15-level-02": {
-      "title": "Chat Is Watching",
-      "description": "They vote on where you stand. Then on where you do not.",
-      "signs": {
-        "stand-sign": "Stand here",
-        "step-sign": "Step: soon",
-        "door-sign": "Door stays put",
-        "mid-sign": "Mid is boring",
-        "vote-stone.question": "Which stone goes?",
-        "vote-stone.a": "His",
-        "vote-stone.b": "His",
-        "vote-stone.c": "Also his",
-        "vote-step.question": "Where's the step?",
-        "vote-step.a": "Over here",
-        "vote-step.b": "Over there",
-        "vote-door-1.question": "Door goes where?",
-        "vote-door-1.a": "Left",
-        "vote-door-1.b": "Right",
-        "vote-door-2.question": "Door goes where?",
-        "vote-door-2.a": "Left",
-        "vote-door-2.b": "Right",
-        "vote-door-3.question": "Door goes where?",
-        "vote-door-3.a": "Left",
-        "vote-door-3.b": "Right",
-        "vote-door-4.question": "Door goes where?",
-        "vote-door-4.a": "Left",
-        "vote-door-4.b": "Right",
-        "vote-bored.question": "Bored now",
-        "vote-bored.a": "Leave it",
-        "vote-bored.b": "Whatever"
-      },
-      "shifts": {
-        "bro-stand": "Lag Bro: chat loves you. Just stand still.",
-        "bro-door": "Lag Bro: doors do not move. Basic science.",
-        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
-        "cam.lost": "Connection lost (again, not really)",
-        "cam.lag1": "My chair lagged.",
-        "cam.lag2": "The game heard me. Then it lagged.",
-        "cam.lag3": "I pressed jump tomorrow.",
-        "cam.lag4": "Lag, wind and one bad banana."
-      }
-    },
-    "world-15-level-03": {
-      "title": "Pip or the Floor",
-      "description": "The final poll. Your vote does not count.",
-      "signs": {
-        "down-sign": "This side up",
-        "hat-sign": "No hats needed",
-        "deck-sign": "Solid deck",
-        "vote-up.question": "Which way is down?",
-        "vote-up.a": "Down",
-        "vote-up.b": "Up",
-        "vote-slab.question": "Drop which one?",
-        "vote-slab.a": "On his head",
-        "vote-slab.b": "On his hat",
-        "vote-slab.c": "On his plans",
-        "vote-last.question": "Who wins?",
-        "vote-last.a": "Pip",
-        "vote-last.b": "The floor"
-      },
-      "shifts": {
-        "bro-gravity": "Lag Bro: gravity is only a suggestion.",
-        "bro-won": "Lag Bro: he won?! That is lag. Report him.",
-        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
-        "cam.lost": "Connection lost (chat did it)",
-        "cam.lag1": "Gravity lagged. Look it up.",
-        "cam.lag2": "I was winning until the losing part.",
-        "cam.lag3": "The replay is lagging too.",
-        "cam.lag4": "Even my excuse lagged."
-      }
-    },
-    "world-15-level-04": {
-      "title": "Reverse Psychology",
-      "description": "Chat breaks whatever Pip likes. Try to look bored.",
-      "signs": {
-        "vip-sign": "VIP area",
-        "hatch-sign": "Roof is fine",
-        "not-door-sign": "Not a door",
-        "vote-stairs.question": "Which one goes?",
-        "vote-stairs.a": "Upstairs",
-        "vote-stairs.b": "Downstairs",
-        "vote-hatch.question": "Which one goes?",
-        "vote-hatch.a": "Left hatch",
-        "vote-hatch.b": "Right hatch",
-        "vote-doors.question": "Which one goes?",
-        "vote-doors.a": "Left door",
-        "vote-doors.b": "Right door",
-        "vote-wise.question": "He figured us out",
-        "vote-wise.a": "Left door",
-        "vote-wise.b": "Right door"
-      },
-      "shifts": {
-        "bro-wait": "Lag Bro: wait right by the gate. Safest spot.",
-        "door-lags": "Lag Bro: the door lagged. Not my fault.",
-        "bro-same": "Lag Bro: same room, same trick. Trust me.",
-        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
-        "cam.lost": "Connection lost (cable is a noodle)",
-        "cam.lag1": "Somebody opened the fridge. Lag.",
-        "cam.lag2": "I blinked. The lag blinked back.",
-        "cam.lag3": "The floor loaded before I did.",
-        "cam.lag4": "My keyboard is in airplane mode."
-      }
-    },
-    "world-15-level-05": {
-      "title": "Chat Plays",
-      "description": "Chat has the controls. Chat has never held controls.",
-      "signs": {
-        "still-sign": "Please stand still",
-        "ride-sign": "Relaxing ride",
-        "button-sign": "There is no button",
-        "vote-help.question": "Help him cross?",
-        "vote-help.a": "Never",
-        "vote-help.b": "Fine, help",
-        "vote-help-2.question": "Help him cross?",
-        "vote-help-2.a": "Never",
-        "vote-help-2.b": "Fine, help",
-        "vote-belt-1.question": "Belt goes where?",
-        "vote-belt-1.a": "Left",
-        "vote-belt-1.b": "Right",
-        "vote-belt-2.question": "Belt goes where?",
-        "vote-belt-2.a": "Left",
-        "vote-belt-2.b": "Right",
-        "vote-belt-3.question": "Belt goes where?",
-        "vote-belt-3.a": "Left",
-        "vote-belt-3.b": "Right",
-        "vote-belt-4.question": "Belt goes where?",
-        "vote-belt-4.a": "Left",
-        "vote-belt-4.b": "Right",
-        "vote-belt-5.question": "Belt goes where?",
-        "vote-belt-5.a": "Left",
-        "vote-belt-5.b": "Right",
-        "vote-broke.question": "Who broke it?",
-        "vote-broke.a": "Not us",
-        "vote-broke.b": "Also not us",
-        "vote-button-1.question": "Press which one?",
-        "vote-button-1.a": "Left",
-        "vote-button-1.b": "Right",
-        "vote-button-1.c": "The big button",
-        "vote-button-2.question": "Press which one?",
-        "vote-button-2.a": "Left",
-        "vote-button-2.b": "Right",
-        "vote-button-2.c": "The big button",
-        "vote-button-3.question": "Press which one?",
-        "vote-button-3.a": "Left",
-        "vote-button-3.b": "Right",
-        "vote-button-3.c": "The big button",
-        "vote-button-4.question": "Press which one?",
-        "vote-button-4.a": "Left",
-        "vote-button-4.b": "Right",
-        "vote-button-4.c": "The big button",
-        "vote-button-5.question": "Fine. The button?",
-        "vote-button-5.a": "Left",
-        "vote-button-5.b": "Right",
-        "vote-button-5.c": "The big button"
-      },
-      "shifts": {
-        "bro-hop": "Lag Bro: just hop on. Chat is driving.",
-        "bro-belt": "Lag Bro: belts never turn around. Trust me.",
-        "bro-clip": "Lag Bro: that jump was mine. Clip it.",
-        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
-        "cam.lost": "Connection lost (chat sat on it)",
-        "cam.lag1": "My mouse pad expired yesterday.",
-        "cam.lag2": "The wifi went out for snacks.",
-        "cam.lag3": "On my screen I am still winning.",
-        "cam.lag4": "I pressed left. Left was lagging."
-      }
-    },
-    "world-15-level-06": {
-      "title": "Raid",
-      "description": "Another channel drops by. Then it drops on you.",
-      "signs": {
-        "fan-sign": "Meet and greet",
-        "hug-sign": "Free hugs",
-        "hall-sign": "After-party",
-        "vip-sign": "VIP area",
-        "vote-1.question": "Where do we land?",
-        "vote-1.a": "On Pip",
-        "vote-1.b": "Near Pip",
-        "vote-2.question": "Land again?",
-        "vote-2.a": "On Pip, again",
-        "vote-2.b": "Next to Pip",
-        "vote-3.question": "One more?",
-        "vote-3.a": "On Pip, please",
-        "vote-3.b": "Just past him",
-        "vote-4.question": "Encore?",
-        "vote-4.a": "Same as before",
-        "vote-4.b": "Where he runs",
-        "vote-5.question": "Which one drops?",
-        "vote-5.a": "The way in",
-        "vote-5.b": "The middle",
-        "vote-5.c": "The VIP area",
-        "vote-6.question": "Which one drops?",
-        "vote-6.a": "The way in",
-        "vote-6.b": "The middle",
-        "vote-6.c": "The VIP area",
-        "vote-7.question": "Which one stays?",
-        "vote-7.a": "The way in",
-        "vote-7.b": "The middle",
-        "vote-7.c": "The VIP area",
-        "vote-bye.question": "Raid who next?",
-        "vote-bye.a": "Somebody else",
-        "vote-bye.b": "Him again"
-      },
-      "shifts": {
-        "bro-raid": "Lag Bro: a raid! They all came for me.",
-        "bro-hug": "Lag Bro: raids are friendly. That was a hug.",
-        "bro-invite": "Lag Bro: who invited these people? Oh. Me.",
-        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
-        "cam.lost": "Connection lost (too many friends)",
-        "cam.lag1": "The raid sat on my cable.",
-        "cam.lag2": "More viewers, more lag. Do the sums.",
-        "cam.lag3": "I moved. My character voted no.",
-        "cam.lag4": "It was lag in a trench coat."
-      }
-    },
-    "world-15-level-07": {
-      "title": "Fake Poll",
-      "description": "Lag Bro runs the poll himself. He also does the counting.",
-      "signs": {
-        "poll-sign": "Polling station",
-        "vote-sign": "Votes: counted",
-        "left-sign": "Left side",
-        "right-sign": "Right side",
-        "sure-sign": "Results are final",
-        "poll-1.question": "Bridge for Pip?",
-        "poll-1.a": "Yes, he is nice",
-        "poll-1.b": "No",
-        "poll-2.question": "Open the gate?",
-        "poll-2.a": "Yes, help him",
-        "poll-2.b": "Drop the bridge",
-        "late-2.question": "Open the gate?",
-        "late-2.a": "Yes, help him",
-        "late-2.b": "Drop the bridge",
-        "poll-3.question": "Spikes where?",
-        "poll-3.a": "Left side",
-        "poll-3.b": "Right side",
-        "late-3.question": "Spikes where?",
-        "late-3.a": "Left side",
-        "late-3.b": "Right side",
-        "poll-4.question": "And now?",
-        "poll-4.a": "Left side",
-        "poll-4.b": "Right side",
-        "poll-5.question": "Bridge for Pip?",
-        "poll-5.a": "Never",
-        "poll-5.b": "Fine, one bridge",
-        "late-5.question": "Bridge for Pip?",
-        "late-5.a": "Never",
-        "late-5.b": "Fine, one bridge",
-        "poll-6.question": "Was it rigged?",
-        "poll-6.a": "No",
-        "poll-6.b": "Very"
-      },
-      "shifts": {
-        "bro-count": "Lag Bro: my poll is fair. I count it myself.",
-        "bro-ninety": "Lag Bro: wait on the bridge. They love you!",
-        "bro-jump": "Lag Bro: forget them. Just jump. I feel good.",
-        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
-        "cam.lost": "Connection lost (I counted it)",
-        "cam.lag1": "I won that. Count again.",
-        "cam.lag2": "My thumbs asked for a recount.",
-        "cam.lag3": "The lag voted twice. I saw it.",
-        "cam.lag4": "90% of that was lag. The rest too."
-      }
-    },
-    "world-15-level-08": {
-      "title": "Poll Order",
-      "description": "Two polls, one floor. What could go up?",
-      "signs": {
-        "left-sign": "Nothing to do here",
-        "right-sign": "Forever floor",
-        "joy-sign": "Jump for joy",
-        "slow-sign": "Take it slow",
-        "vote-turn-1.question": "Flip gravity?",
-        "vote-turn-1.a": "No",
-        "vote-turn-1.b": "Obviously",
-        "vote-floor.question": "Which floor goes?",
-        "vote-floor.a": "The one he is on",
-        "vote-floor.b": "That one, if he is",
-        "vote-turn-2.question": "Flip him back?",
-        "vote-turn-2.a": "No",
-        "vote-turn-2.b": "Down he goes",
-        "vote-back.question": "Floor back?",
-        "vote-back.a": "No",
-        "vote-back.b": "Ugh, fine",
-        "vote-wall.question": "Delete the wall?",
-        "vote-wall.a": "No",
-        "vote-wall.b": "By accident",
-        "vote-turn-3.question": "Up again?",
-        "vote-turn-3.a": "No",
-        "vote-turn-3.b": "Up, up, up",
-        "vote-undo.question": "Undo?",
-        "vote-undo.a": "Yes",
-        "vote-undo.b": "Also yes"
-      },
-      "shifts": {
-        "bro-right": "Lag Bro: go right. Right is always right.",
-        "bro-undo": "Lag Bro: chat has never pressed undo. Ever.",
-        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
-        "cam.lost": "Connection lost (chat pressed undo)",
-        "cam.lag1": "The floor left early. That is lag.",
-        "cam.lag2": "My down key was upside down.",
-        "cam.lag3": "I voted for me. The vote lagged.",
-        "cam.lag4": "I fell up the wrong way. Lag."
-      }
-    },
-    "world-15-level-09": {
-      "title": "Slow Mode",
-      "description": "The chat types slowly. It still wants a trap.",
-      "signs": {
-        "read-sign": "Vote here, stay",
-        "ground-sign": "Stay grounded",
-        "short-sign": "Tunnel: shortcut",
-        "lid-sign": "First one is best",
-        "ferry-sign": "Board early",
-        "vote-sprint.question": "Which trap?",
-        "vote-sprint.a": "Drop the floor",
-        "vote-sprint.b": "Same, but louder",
-        "vote-tick.question": "Delete what?",
-        "vote-tick.a": "What he stands on",
-        "vote-tick.b": "The gate, oops",
-        "vote-tunnel.question": "Spikes where?",
-        "vote-tunnel.a": "In the tunnel",
-        "vote-tunnel.b": "On the tunnel",
-        "vote-lid.question": "Which lid opens?",
-        "vote-lid.a": "The far one",
-        "vote-lid.b": "The other far one",
-        "vote-ferry.question": "Who gets off?",
-        "vote-ferry.a": "The ferry",
-        "vote-ferry.b": "Pip, right here",
-        "vote-late.question": "Stop him?",
-        "vote-late.a": "Yes",
-        "vote-late.b": "Still typing"
-      },
-      "shifts": {
-        "bro-read": "Lag Bro: a poll? Stop and read every word.",
-        "bro-ferry": "Lag Bro: get on early. This ferry never sinks.",
-        "ferry-sinks": "Lag Bro: it sank. Because of lag.",
-        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
-        "cam.lost": "Connection lost (please hold the line)",
-        "cam.lag1": "My jump is still in the mail.",
-        "cam.lag2": "Slow mode got my thumbs too.",
-        "cam.lag3": "I was early. The game was late.",
-        "cam.lag4": "My lag is in a queue behind other lag."
-      }
-    },
-    "world-15-level-10": {
-      "title": "Last Stream",
-      "description": "The last stream. Chat is bad at goodbyes.",
-      "signs": {
-        "end-sign": "Happy ending",
-        "calm-sign": "Calm part",
-        "ask-sign": "Queue here",
-        "vote-half.question": "Which half bites?",
-        "vote-half.a": "Left half",
-        "vote-half.b": "Right half",
-        "vote-gate.question": "And the gate?",
-        "vote-gate.a": "Shut, plus spikes",
-        "vote-gate.b": "Open it",
-        "vote-fine.question": "He is still here",
-        "vote-fine.a": "Shut it more",
-        "vote-fine.b": "Ugh, open it",
-        "vote-out.question": "Who drops first?",
-        "vote-out.a": "By the way in",
-        "vote-out.b": "By the way out",
-        "vote-in.question": "Make it cosy?",
-        "vote-in.a": "Yes, on the left",
-        "vote-in.b": "He has room",
-        "vote-mid.question": "Two spots left",
-        "vote-mid.a": "This one",
-        "vote-mid.b": "That one",
-        "poll-mid.question": "Same spot again?",
-        "poll-mid.a": "Yes, promise",
-        "poll-mid.b": "No, the other one",
-        "late-mid.question": "Same spot again?",
-        "late-mid.a": "Yes, promise",
-        "late-mid.b": "No, the other one",
-        "leave-1.question": "Let him leave?",
-        "leave-1.a": "Yes",
-        "leave-1.b": "No",
-        "leave-2.question": "Let him leave now?",
-        "leave-2.a": "Yes, be nice",
-        "leave-2.b": "No",
-        "leave-3.question": "Not even a bit?",
-        "leave-3.a": "One foot, maybe",
-        "leave-3.b": "Still no",
-        "leave-4.question": "He said please",
-        "leave-4.a": "Aww, fine",
-        "leave-4.b": "No, thank you",
-        "leave-5.question": "Vote forever?",
-        "leave-5.a": "No",
-        "leave-5.b": "Yes, all night",
-        "vote-miss.question": "Miss him already?",
-        "vote-miss.a": "No",
-        "vote-miss.b": "A little"
-      },
-      "shifts": {
-        "bro-belt": "Lag Bro: oops, I leaned on the belt button.",
-        "bro-ask": "Lag Bro: the way out? Just ask chat nicely.",
-        "walks-off": "Lag Bro: wait, you can just... leave?",
-        "bro-gg": "Lag Bro: no lag this time. You won. GG, Pip.",
-        "cam.viewers": "PotatoKnight, SleepyGoat, Sir Oops, Tofu99, MomSaysHi",
-        "cam.lost": "Connection lost (for old times' sake)",
-        "cam.lag1": "I saved my best lag for today.",
-        "cam.lag2": "My router is tearing up.",
-        "cam.lag3": "Farewell lag. Very emotional.",
-        "cam.lag4": "One day you will miss this lag."
-      }
-    },
-    "world-16-level-01": {
-      "title": "Open Mic",
-      "description": "Everybody gets five minutes. Pip gets insulted.",
-      "signs": {
-        "step-sign": "Safe step",
-        "stairs-sign": "Stairs: on strike",
-        "nice-sign": "Trust nice words",
-        "bow-sign": "Free red carpet"
-      },
-      "shifts": {
-        "ride.text": "You jump like wet bread",
-        "lift.text": "Stairs would beat you too",
-        "praise.text": "Great jump, superstar!",
-        "taxi.text": "A potato has better timing",
-        "bridge.text": "Take a bow, legend!"
-      }
-    },
-    "world-16-level-02": {
-      "title": "Burn",
-      "description": "Some jokes land. Some jokes land on you.",
-      "signs": {
-        "tall-sign": "Stand tall",
-        "calm-sign": "Laugh now",
-        "slow-sign": "No running"
-      },
-      "shifts": {
-        "ink-1.text": "I have seen faster puddles",
-        "burn-1.text": "Even your deaths are late",
-        "low.text": "The floor misses you",
-        "high.text": "Nice view. Shame about the jump",
-        "chase.text": "Run! It's your only trick"
-      }
-    },
-    "world-16-level-03": {
-      "title": "Comeback",
-      "description": "He has an answer for everything. Time you had one.",
-      "signs": {
-        "quiet-sign": "Never answer back",
-        "joke-sign": "He can take a joke",
-        "stool-sign": "Very safe stool",
-        "pad-1.reply": "No, you!",
-        "pad-2.reply": "Says the stool!",
-        "pad-3.reply": "You did!"
-      },
-      "shifts": {
-        "first.text": "Is that a jump or a sneeze?",
-        "bait.text": "My stool plays better",
-        "burn-2.text": "You lost to level one",
-        "burn-3.text": "Go on, press a button!",
-        "burn-4.text": "Hey, who taught you that?"
-      }
-    },
-    "world-16-level-04": {
-      "title": "Punchline",
-      "description": "The last word is always the heaviest.",
-      "signs": {
-        "seat-sign": "Best seat",
-        "light-sign": "Light jokes only",
-        "door-sign": "Door: easy",
-        "lunch.drop": "My sandwich",
-        "party.drop": "New Year!",
-        "skill-1.drop": "Falling",
-        "skill-2.drop": "Waiting",
-        "skill-3.drop": "Falling again",
-        "knock.drop": "Not you",
-        "encore.drop": "There's no door"
-      },
-      "shifts": {
-        "door-leaves": "OOF SHIFT! The door heard enough and left.",
-        "lunch.text": "You know who jumps higher?",
-        "party.text": "That climb took ages. Happy",
-        "skill-1.text": "Your top three skills:",
-        "skill-2.text": "Number two:",
-        "skill-3.text": "And your best one:",
-        "knock.text": "Knock knock. Who's there?",
-        "chase.text": "Don't run, it's only a joke",
-        "encore.text": "And the best part is"
-      }
-    },
-    "world-16-level-05": {
-      "title": "Heckler",
-      "description": "Now two people know better than you.",
-      "signs": {
-        "quiet-sign": "Quiet audience",
-        "rush-sign": "No need to rush",
-        "one-sign": "One at a time"
-      },
-      "shifts": {
-        "tired": "Even your battery is tired of you.",
-        "no-fast": "Slow is free. You are very good at slow.",
-        "too-fast": "Wow. Now you can fail faster.",
-        "host-burn.text": "Look who's back. Why?",
-        "heckle.text": "I want my money back!",
-        "ride.text": "Hold on tight. I won't",
-        "cross.text": "Wrong way, genius!",
-        "boo.text": "Booooooooooooo!",
-        "second.text": "Ignore him. I'm funny",
-        "leave.text": "Fine, I'm leaving!"
-      }
-    },
-    "world-16-level-06": {
-      "title": "Tight Five",
-      "description": "Five jokes in a row. He counted them himself.",
-      "signs": {
-        "front-sign": "Front row seats",
-        "five-sign": "Exactly five jokes",
-        "end-sign": "The end. Promise.",
-        "check.drop": "It is on!",
-        "five.drop": "Goodnight!"
-      },
-      "shifts": {
-        "check.text": "Is this thing on?",
-        "one.text": "Number one: your jump",
-        "two.text": "Number two: your plan",
-        "three.text": "Number three!",
-        "four.text": "Number four: bravo!",
-        "five.text": "Number five: still here?",
-        "six.text": "Number six!"
-      }
-    },
-    "world-16-level-07": {
-      "title": "Bad Crowd",
-      "description": "They came for a good laugh. Then Pip walked in.",
-      "signs": {
-        "free-sign": "Free entry",
-        "seat-sign": "Worst seat",
-        "crowd-sign": "Friendly crowd",
-        "out-sign": "Tell your friends"
-      },
-      "shifts": {
-        "ticket-paid": "Enjoy the show. No refunds.",
-        "ticket-again": "Back already? We kept your seat warm.",
-        "ticket-broke": "No ticket, no insults. Come back later.",
-        "back-row.text": "I paid for this?",
-        "front-row.text": "Watch out, behind you!",
-        "r1.text": "Look, he found the pit!",
-        "r2.text": "Boo! Do a flip!",
-        "r3.text": "He practised for this",
-        "r4.text": "Thank you, lovely crowd!",
-        "r5.text": "We would never lie!",
-        "r6.text": "Still no refunds!"
-      }
-    },
-    "world-16-level-08": {
-      "title": "Encore",
-      "description": "He always does one more. Nobody ever asks.",
-      "signs": {
-        "short-sign": "A short show",
-        "stairs-sign": "Stairs: soon",
-        "over-sign": "Show is over",
-        "real-sign": "Now it is over",
-        "pad-1.reply": "Not really!",
-        "pad-2.reply": "No!",
-        "pad-3.reply": "Still no!",
-        "pad-4.reply": "You first!",
-        "pad-5.reply": "Good night!"
-      },
-      "shifts": {
-        "more": "Encore! Nobody leaves before my best one.",
-        "one.text": "You jump like a typo",
-        "two.text": "I rehearsed. It shows",
-        "lane-1.text": "Mind the floor",
-        "lane-2.text": "Who let you up?",
-        "lane-3.text": "Get off my roof!",
-        "encore-1.text": "Leaving already?",
-        "encore-2.text": "One more for the road!",
-        "encore-3.text": "I have all night"
-      }
-    },
-    "world-16-level-09": {
-      "title": "Roast Battle",
-      "description": "Pip got a microphone. That was somebody's mistake.",
-      "signs": {
-        "fair-sign": "A fair fight",
-        "vip-sign": "Always open",
-        "late-sign": "Almost made it",
-        "quiet-sign": "Quiet corner",
-        "pad-1.reply": "Not any more!",
-        "pad-2.reply": "Your turn!",
-        "pad-left.reply": "Hush!",
-        "pad-right.reply": "You hush!"
-      },
-      "shifts": {
-        "no-vip": "No VIP today? Then walk. I love slow comedy.",
-        "vip-line": "A VIP! My fastest insult, just for you.",
-        "his-mic": "Hey! Who gave him a microphone?",
-        "ride.text": "Is this thing on?",
-        "boo-1.text": "Turn it off!",
-        "boo-2.text": "Who booked him?",
-        "boo-3.text": "This is my side!",
-        "limo.text": "Out of my way, slowpoke!",
-        "limo-2.text": "And one for latecomers!",
-        "trade-1.text": "You brought notes?",
-        "trade-2.text": "Nice timing, by the way",
-        "trade-3.text": "I was being polite",
-        "trade-4.text": "I brought a spare joke",
-        "mine.text": "Now it is my turn!",
-        "right-1.text": "Last round!",
-        "left-1.text": "Let me try one!",
-        "right-2.text": "Get your own show!",
-        "left-2.text": "I bought a ticket!"
-      }
-    },
-    "world-16-level-10": {
-      "title": "Mic Drop",
-      "description": "The last show. Three acts, one microphone, no refunds.",
-      "signs": {
-        "row-sign": "Pip: front row",
-        "safe-sign": "Best seat",
-        "crowd-sign": "Smart crowd",
-        "five-sign": "Five nice words",
-        "mic-sign": "Mic hangs safely",
-        "bye-sign": "No encore",
-        "ending.drop": "SPLAT!",
-        "last-word.drop": "OOF",
-        "pad-1.reply": "Finally!",
-        "pad-2.reply": "Good, stop!"
-      },
-      "shifts": {
-        "your-turn": "Fine! Take the microphone, then.",
-        "mine.text": "Tonight I go first!",
-        "praise.text": "Welcome back, champion!",
-        "taxi.text": "Still jumping like a sofa",
-        "ending.text": "Want to hear the ending?",
-        "front.text": "You duck like a giraffe",
-        "behind.text": "Wrong side, genius!",
-        "five-1.text": "One!",
-        "five-2.text": "Two!",
-        "five-3.text": "Three!",
-        "five-4.text": "Nope!",
-        "five-5.text": "Five!",
-        "final-1.text": "This is my last joke",
-        "heckle.text": "He always says that!",
-        "final-2.text": "This time I mean it",
-        "last-word.text": "And here is my last word:",
-        "bravo.text": "Fine. That was funny."
       }
     },
     "world-17-level-01": {
