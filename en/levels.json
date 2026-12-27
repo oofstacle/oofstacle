@@ -68,6 +68,10 @@
     "world-17": {
       "name": "Chemistry 101",
       "description": "Heat it, cool it, do not lick it. Today it is you."
+    },
+    "world-18": {
+      "name": "Shh",
+      "description": "Everybody here is asleep. You are the noise."
     }
   },
   "levels": {
@@ -2914,6 +2918,33 @@
         "part-three": "Part three. The examiner has left the building.",
         "back-page": "Wait. There is a back page.",
         "graded": "Your paper is wet. That counts as an answer."
+      }
+    },
+    "world-18-level-01": {
+      "title": "Quiet Please",
+      "description": "Somebody finally fell asleep. Then you came in.",
+      "signs": {
+        "sign-start": "Shhh",
+        "sign-giant": "Bruno is napping",
+        "sign-phone": "Phones off"
+      }
+    },
+    "world-18-level-02": {
+      "title": "Tiptoe",
+      "description": "The floor has a lot to say about you.",
+      "signs": {
+        "sign-start": "Old house",
+        "sign-b": "Mind the gaps",
+        "sign-mat": "Welcome"
+      }
+    },
+    "world-18-level-03": {
+      "title": "Do Not Disturb",
+      "description": "Five stars for the beds. One star for the neighbours.",
+      "signs": {
+        "sign-start": "Night shift",
+        "sign-plug": "One at a time",
+        "sign-pit": "Quiet zone"
       }
     }
   }
