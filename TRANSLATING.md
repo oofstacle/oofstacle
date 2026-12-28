@@ -170,16 +170,16 @@ native speaker: if you speak one of them, please improve them.
 
 ## Lines of one world
 
-Worlds 8 to 12 and 14 to 17 can have lines of their own, in `voice.json` and `roast.json`
+Worlds 8 to 12 and 14 to 18 can have lines of their own, in `voice.json` and `roast.json`
 under the same category names (roast ids start with `roast-`). They only play
 in that world, 48 characters at most. A category without lines is fine: the
 usual lines play, or nothing does. Only use ids that `en/` already has.
 
 | Category | When it shows |
 | --- | --- |
-| `w8-open`, `w9-open`, `w10-open`, `w11-open`, `w12-open`, `w14-open`, `w15-open`, `w16-open`, `w17-open` | The first level of a visit to that world starts. |
+| `w8-open`, `w9-open`, `w10-open`, `w11-open`, `w12-open`, `w14-open`, `w15-open`, `w16-open`, `w17-open`, `w18-open` | The first level of a visit to that world starts. |
 | `w8-clear`, `w9-clear`, `w10-clear`, `w11-clear`, `w12-clear`, `w14-clear`, `w15-clear` | Reaching the exit in that world. |
-| `w16-clear`, `w17-clear` | Reaching the exit of the last level of that world. |
+| `w16-clear`, `w17-clear`, `w18-clear` | Reaching the exit of the last level of that world. |
 | `w8-lap` | A lap of the same room is cleared. |
 | `w8-death`, `w8-repeated-deaths` | Dying in world 8, and five or more times in a row. |
 | `w9-ink-close`, `w9-ink-fast` | The rising ink gets close, or speeds up. |
@@ -201,6 +201,10 @@ usual lines play, or nothing does. Only use ids that `en/` already has.
 | `w17-boil`, `w17-freeze` | Pip gets so hot that he turns to steam, or so cold that he turns to ice. |
 | `w17-bang` | A block of metal that reacts with water blew up and got Pip. |
 | `w17-death` | Dying of anything else in world 17. |
+| `w18-loud` | The noise meter reaches its top: it cannot get any louder. |
+| `w18-wake` | Something that was asleep wakes up. Pip talks to it. |
+| `w18-caught` | Something that woke up got Pip. |
+| `w18-death` | Dying of anything else in world 18. |
 
 ## ui.json
 

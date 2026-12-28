@@ -248,5 +248,23 @@
   },
   "w17-clear": {
     "w17-clear-01": "I passed! A solid pass. Or liquid."
+  },
+  "w18-open": {
+    "w18-open-01": "Shh. Everyone's asleep. I'll be so quiet."
+  },
+  "w18-loud": {
+    "w18-loud-01": "That sounded quieter in my head."
+  },
+  "w18-wake": {
+    "w18-wake-01": "Sorry! Go back to sleep!"
+  },
+  "w18-caught": {
+    "w18-caught-01": "I was whispering, I promise!"
+  },
+  "w18-death": {
+    "w18-death-01": "Ow. Quietly. Ow."
+  },
+  "w18-clear": {
+    "w18-clear-01": "Done! And nobody woke up. Mostly."
   }
 }

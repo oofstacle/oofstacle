@@ -240,5 +240,23 @@
   },
   "w17-clear": {
     "roast-w17-clear-01": "You passed? The exam was broken."
+  },
+  "w18-open": {
+    "roast-w18-open-01": "A quiet level. And they sent you."
+  },
+  "w18-loud": {
+    "roast-w18-loud-01": "The loudest thing here is you. Again."
+  },
+  "w18-wake": {
+    "roast-w18-wake-01": "Great. It's awake and you're still slow."
+  },
+  "w18-caught": {
+    "roast-w18-caught-01": "You tiptoe like a falling fridge."
+  },
+  "w18-death": {
+    "roast-w18-death-01": "You even fail loudly."
+  },
+  "w18-clear": {
+    "roast-w18-clear-01": "Peace at last. Now leave quietly."
   }
 }
