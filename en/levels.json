@@ -68,6 +68,10 @@
     "world-17": {
       "name": "Chemistry 101",
       "description": "Heat it, cool it, do not lick it. Today it is you."
+    },
+    "world-18": {
+      "name": "Shh",
+      "description": "Everybody here is asleep. You are the noise."
     }
   },
   "levels": {
@@ -2914,6 +2918,118 @@
         "part-three": "Part three. The examiner has left the building.",
         "back-page": "Wait. There is a back page.",
         "graded": "Your paper is wet. That counts as an answer."
+      }
+    },
+    "world-18-level-01": {
+      "title": "Quiet Please",
+      "description": "Somebody finally fell asleep. Then you came in.",
+      "signs": {
+        "sign-start": "Shhh",
+        "sign-giant": "Bruno is napping",
+        "sign-phone": "Phones off"
+      }
+    },
+    "world-18-level-02": {
+      "title": "Tiptoe",
+      "description": "The floor has a lot to say about you.",
+      "signs": {
+        "sign-start": "Old house",
+        "sign-b": "Mind the gaps",
+        "sign-mat": "Welcome"
+      }
+    },
+    "world-18-level-03": {
+      "title": "Do Not Disturb",
+      "description": "Five stars for the beds. One star for the neighbours.",
+      "signs": {
+        "sign-start": "Night shift",
+        "sign-plug": "One at a time",
+        "sign-pit": "Quiet zone"
+      }
+    },
+    "world-18-level-04": {
+      "title": "Bubble Wrap",
+      "description": "Fragile: the floor, the mood and the neighbours.",
+      "signs": {
+        "sign-slippers": "Slipper rental",
+        "sign-fragile": "Fragile: my sleep",
+        "sign-pop": "Please do not pop",
+        "sign-ground": "Solid ground"
+      },
+      "shifts": {
+        "slippers-paid": "Slippers rented. We are out of slippers.",
+        "slippers-short": "Your pocket is very quiet. Too quiet.",
+        "slippers-again": "You again? Still no slippers."
+      }
+    },
+    "world-18-level-05": {
+      "title": "Snooze",
+      "description": "Everyone set an alarm. Nobody plans to get up.",
+      "signs": {
+        "sign-start": "Five more minutes",
+        "sign-boards": "Beauty sleep",
+        "sign-row": "All alarms off"
+      }
+    },
+    "world-18-level-06": {
+      "title": "Chain Reaction",
+      "description": "One yawn is catching. One scream is worse.",
+      "signs": {
+        "sign-start": "Choir resting",
+        "sign-ledge": "Aww, so tiny",
+        "sign-row": "Encore? No thanks"
+      }
+    },
+    "world-18-level-07": {
+      "title": "Sound Check",
+      "description": "One, two. One, two. Three just woke up.",
+      "signs": {
+        "desk-sign": "Bars of silence",
+        "sign-rug": "Quiet carpet",
+        "sign-clap": "No applause",
+        "sign-duck": "Not a toy",
+        "sign-air": "Fresh air",
+        "sign-friend": "Bring a friend"
+      },
+      "shifts": {
+        "desk-paid": "One, two. One, two. What a lovely sound.",
+        "desk-short": "One, two. Hello? Is this thing on?",
+        "desk-again": "Back again? Your echo never left."
+      }
+    },
+    "world-18-level-08": {
+      "title": "Light Sleeper",
+      "description": "He heard you read this.",
+      "signs": {
+        "sign-call": "On call",
+        "sign-cellar": "No basement",
+        "sign-log": "Sleeps like a log"
+      }
+    },
+    "world-18-level-09": {
+      "title": "Recording",
+      "description": "Everything you do can and will be played back.",
+      "signs": {
+        "sign-start": "Testing, testing",
+        "sign-snacks": "Free snacks",
+        "sign-plug": "He never wakes up",
+        "sign-stairs": "Please use stairs",
+        "sign-end": "One more take?"
+      },
+      "shifts": {
+        "studio-paid": "Studio booked. The walls are thrilled.",
+        "studio-short": "No budget, no album.",
+        "studio-again": "Paid already. Take two."
+      }
+    },
+    "world-18-level-10": {
+      "title": "Silent Finale",
+      "description": "Everyone is asleep. Even the way out.",
+      "signs": {
+        "sign-start": "Last take",
+        "sign-chain": "Inside voices",
+        "sign-tape": "Nothing is taped",
+        "sign-exit": "Exit is resting"
       }
     }
   }
