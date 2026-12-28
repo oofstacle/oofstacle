@@ -230,5 +230,23 @@
   },
   "w16-clear": {
     "w16-clear-01": "Thank you, I'm here all week!"
+  },
+  "w17-open": {
+    "w17-open-01": "A lab! I only failed chemistry once."
+  },
+  "w17-boil": {
+    "w17-boil-01": "I'm steam! Where did my legs go?"
+  },
+  "w17-freeze": {
+    "w17-freeze-01": "S-so c-cold. I'm an ice cube!"
+  },
+  "w17-bang": {
+    "w17-bang-01": "Who puts that next to water?!"
+  },
+  "w17-death": {
+    "w17-death-01": "That was not in the textbook."
+  },
+  "w17-clear": {
+    "w17-clear-01": "I passed! A solid pass. Or liquid."
   }
 }

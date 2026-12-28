@@ -222,5 +222,23 @@
   },
   "w16-clear": {
     "roast-w16-clear-01": "You won. The host is shocked."
+  },
+  "w17-open": {
+    "roast-w17-open-01": "Lab rule one: keep you away."
+  },
+  "w17-boil": {
+    "roast-w17-boil-01": "Hot air. So nothing changed."
+  },
+  "w17-freeze": {
+    "roast-w17-freeze-01": "Frozen. Your reflexes got there first."
+  },
+  "w17-bang": {
+    "roast-w17-bang-01": "Don't add water. You ARE water."
+  },
+  "w17-death": {
+    "roast-w17-death-01": "Experiment failed. So did you."
+  },
+  "w17-clear": {
+    "roast-w17-clear-01": "You passed? The exam was broken."
   }
 }
