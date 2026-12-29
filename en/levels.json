@@ -3064,6 +3064,103 @@
         "sign-swap": "Seats are taken",
         "sign-end": "The odd one is you"
       }
+    },
+    "world-19-level-04": {
+      "title": "Times Table",
+      "description": "Two times trouble is double trouble.",
+      "signs": {
+        "sign-hire": "Calculator hire",
+        "sign-easy": "Easy marks",
+        "sign-three": "I count to three",
+        "sign-once": "Once is enough",
+        "sign-rush": "No need to rush",
+        "sign-end": "Now do it again"
+      },
+      "shifts": {
+        "calculator-paid": "Hired! Batteries not included.",
+        "calculator-short": "I counted your pocket. Twice. Oh dear.",
+        "calculator-again": "You again? Still no batteries."
+      }
+    },
+    "world-19-level-05": {
+      "title": "Greater Than",
+      "description": "More than five. No, five is not more than five.",
+      "signs": {
+        "sign-start": "Nearly is wrong",
+        "sign-bridge": "Chin up, eyes down",
+        "sign-lid": "13 is lucky",
+        "sign-cellar": "Bottom of class",
+        "sign-end": "Greater than most"
+      }
+    },
+    "world-19-level-06": {
+      "title": "Back to Zero",
+      "description": "Mistakes get wiped. So does everything else.",
+      "signs": {
+        "sign-start": "9 out of 10",
+        "sign-effort": "Zero effort",
+        "sign-desk": "Tidy desks only",
+        "sign-eight": "8 o'clock sharp",
+        "sign-end": "Expected less"
+      }
+    },
+    "world-19-level-07": {
+      "title": "Show Your Working",
+      "description": "Five questions. Last week's answers won't help.",
+      "signs": {
+        "desk-sign": "Quiet, exam",
+        "sign-order": "Left to right",
+        "sign-zero": "Worth nothing",
+        "sign-cupboard": "Broom cupboard",
+        "sign-17": "17, not one more",
+        "sign-end": "Full marks: 0"
+      },
+      "shifts": {
+        "desk-paid": "Sit down. No talking, not even to yourself.",
+        "desk-short": "I checked your answer. It was a shrug.",
+        "desk-again": "You again. Your chair is still warm."
+      }
+    },
+    "world-19-level-08": {
+      "title": "Below Zero",
+      "description": "Sums can go down. Some of you will go up.",
+      "signs": {
+        "sign-start": "Feet on the floor",
+        "sign-seat": "Stay in your seat",
+        "sign-falls": "Nobody falls here",
+        "sign-coats": "Hang coats here",
+        "sign-end": "You are grounded"
+      }
+    },
+    "world-19-level-09": {
+      "title": "Countdown",
+      "description": "The clock takes a mark off you. Then another one.",
+      "signs": {
+        "sign-hire": "Clocks for hire",
+        "sign-time": "Plenty of time",
+        "sign-room": "Room 6 won't wait",
+        "sign-busy": "Look busy",
+        "sign-home": "Home time is 7",
+        "sign-end": "Pens down!"
+      },
+      "shifts": {
+        "clock-paid": "One clock, yours. It only goes down.",
+        "clock-short": "Time is money. You are out of both.",
+        "clock-again": "Still ticking. No extra charge."
+      }
+    },
+    "world-19-level-10": {
+      "title": "Last Bell",
+      "description": "One last lesson. The answer may change before the bell.",
+      "signs": {
+        "sign-start": "Eyes on your own",
+        "sign-again": "Same again",
+        "sign-zero": "Zero is harmless",
+        "sign-room": "Room 3 is open",
+        "sign-bell": "I ring the bell",
+        "sign-answer": "Answer: 4",
+        "sign-end": "See you Monday"
+      }
     }
   }
 }
