@@ -72,6 +72,10 @@
     "world-18": {
       "name": "Shh",
       "description": "Everybody here is asleep. You are the noise."
+    },
+    "world-19": {
+      "name": "Maths 101",
+      "description": "Easy sums. The floor checks your answers."
     }
   },
   "levels": {
@@ -3030,6 +3034,35 @@
         "sign-chain": "Inside voices",
         "sign-tape": "Nothing is taped",
         "sign-exit": "Exit is resting"
+      }
+    },
+    "world-19-level-01": {
+      "title": "Count to Ten",
+      "description": "You have ten fingers. Use them.",
+      "signs": {
+        "sign-start": "Room 101",
+        "sign-tunnel": "Full marks ahead",
+        "sign-stones": "20 or detention",
+        "sign-bonus": "Extra credit"
+      }
+    },
+    "world-19-level-02": {
+      "title": "Take Away",
+      "description": "What goes up must be taken away.",
+      "signs": {
+        "sign-start": "Bring a pencil",
+        "sign-farm": "7 is plenty",
+        "sign-pen": "Eyes on paper",
+        "sign-end": "Nothing left"
+      }
+    },
+    "world-19-level-03": {
+      "title": "Odd One Out",
+      "description": "Somebody here does not fit. Guess who.",
+      "signs": {
+        "sign-start": "Line up in pairs",
+        "sign-swap": "Seats are taken",
+        "sign-end": "The odd one is you"
       }
     }
   }
