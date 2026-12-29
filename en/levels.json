@@ -72,6 +72,10 @@
     "world-18": {
       "name": "Shh",
       "description": "Everybody here is asleep. You are the noise."
+    },
+    "world-20": {
+      "name": "Sorry, After You",
+      "description": "Mr. Ever-Sorry runs this street. He is sorry about the traps."
     }
   },
   "levels": {
@@ -3030,6 +3034,50 @@
         "sign-chain": "Inside voices",
         "sign-tape": "Nothing is taped",
         "sign-exit": "Exit is resting"
+      }
+    },
+    "world-20-level-01": {
+      "title": "Mind the Queue",
+      "description": "Three doors. Three lines. One of you.",
+      "signs": {
+        "queue-sign": "Please queue",
+        "express-sign": "Express lane",
+        "nearly-sign": "Almost there"
+      },
+      "shifts": {
+        "hello": "Sorry about the wait. And the rain. And the traps.",
+        "back-1": "So sorry! The line starts at the back. It always has.",
+        "back-2": "Sorry! The back is lovely. I lived there for years.",
+        "again": "Sorry, me again. Nice weather. Sorry, that was a lie."
+      }
+    },
+    "world-20-level-02": {
+      "title": "After You",
+      "description": "No, after you. No, really. After you.",
+      "signs": {
+        "sign-1": "After you",
+        "sign-2": "No, after you",
+        "sign-3": "No, I insist",
+        "sign-4": "Oh, go on then"
+      },
+      "shifts": {
+        "hello": "Sorry, there are doors today. Do go first. Or last.",
+        "fell": "Sorry about the street. It was only being polite.",
+        "spring": "Sorry about those two. They got here in spring."
+      }
+    },
+    "world-20-level-03": {
+      "title": "Tea Break",
+      "description": "Everything stops for tea. Then it does not.",
+      "signs": {
+        "sign-tea": "Tea at any minute",
+        "sign-post": "Express post",
+        "sign-light": "Back to work"
+      },
+      "shifts": {
+        "hello": "Sorry, the crushers get a break. It is in the contract.",
+        "post": "Sorry about the post. It is early today. All of it.",
+        "cold": "I made you a cup too. Sorry, it went cold."
       }
     }
   }
