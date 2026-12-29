@@ -3079,6 +3079,142 @@
         "post": "Sorry about the post. It is early today. All of it.",
         "cold": "I made you a cup too. Sorry, it went cold."
       }
+    },
+    "world-20-level-04": {
+      "title": "The Other Queue",
+      "description": "The other one is faster. It always is. Until you join it.",
+      "signs": {
+        "sign-tickets": "Queue tickets",
+        "sign-short": "Lovely view",
+        "sign-way": "Wrong way, sorry",
+        "sign-this": "Nearly your turn",
+        "sign-again": "Not this again",
+        "sign-free": "No queue here!"
+      },
+      "shifts": {
+        "ticket-paid": "Thank you. That was the queue for the queues.",
+        "ticket-short": "So sorry! No ticket, no standing about. House rules.",
+        "ticket-again": "Sorry, you again! Your ticket is still damp. Go on.",
+        "late": "So sorry! It was open a moment ago. It was lovely.",
+        "moved": "Sorry, they were waiting for you to stop waiting.",
+        "last": "Sorry about that lot. They simply like queues."
+      }
+    },
+    "world-20-level-05": {
+      "title": "Drizzle",
+      "description": "A little rain. A lot of floor.",
+      "signs": {
+        "sign-dry": "Slippery when dry",
+        "sign-beach": "Beach this way",
+        "sign-paint": "Wet paint",
+        "sign-sun": "Sunny spells"
+      },
+      "shifts": {
+        "hello": "Sorry about the rain. I did ask it to wait its turn.",
+        "skid": "Sorry! The floor pushed in. You were only on it.",
+        "ducks": "Sorry about the puddles. The ducks had a vote.",
+        "drop-in": "Sorry! So kind of you to drop in. At the back, please.",
+        "soaked": "You are soaked! Sorry, I had a spare umbrella all along."
+      }
+    },
+    "world-20-level-06": {
+      "title": "Timetable",
+      "description": "The bus is always on time. You are not the bus.",
+      "signs": {
+        "sign-desk": "Tickets to nowhere",
+        "sign-quiet": "Quiet street",
+        "sign-back": "Back in 5 minutes",
+        "sign-free": "Free umbrellas",
+        "sign-open": "Always open"
+      },
+      "shifts": {
+        "desk-paid": "Lovely, thank you. Sorry, the seats are all taken.",
+        "desk-short": "Sorry! It is not you. The gate is just very shy.",
+        "desk-again": "You again! Sorry, I kept your seat. It is still taken.",
+        "long": "Sorry about the long road. It was cheaper by the metre.",
+        "delayed": "Sorry, the bus is delayed. The driver is having tea.",
+        "office": "Sorry, he drinks tea very fast. The post office does not."
+      }
+    },
+    "world-20-level-07": {
+      "title": "Good Manners",
+      "description": "Say please. Say thank you. Say sorry to the bus.",
+      "signs": {
+        "sign-back": "No way back",
+        "sign-now": "Now or never",
+        "sign-showers": "Light showers",
+        "sign-last": "Last bus today",
+        "sign-auto": "Automatic door"
+      },
+      "shifts": {
+        "hello": "Sorry, five rooms today. Do mind your manners in all six.",
+        "rude": "How rude! Sorry. I did not mean to say that out loud.",
+        "lights-out": "Sorry, he turns off every light. He once did the moon.",
+        "hail": "Sorry about the hail. We did order drizzle.",
+        "gloves": "Sorry about the bus. It forgot its gloves.",
+        "new-door": "Sorry, are you the new door? The old one never smiled.",
+        "tip": "Thank you! Sorry, we do not tip doors."
+      }
+    },
+    "world-20-level-08": {
+      "title": "Queue Jumper",
+      "description": "He is very sorry. He is not sorry at all.",
+      "signs": {
+        "sign-line": "One line, please",
+        "sign-complaints": "Complaints",
+        "sign-quiet": "A quiet street",
+        "sign-minute": "Back in a minute",
+        "sign-two": "Two lines, no wait"
+      },
+      "shifts": {
+        "that-man": "So sorry about that gentleman. He is new to queues.",
+        "two-now": "Sorry! One gentleman at a time, please.",
+        "counter": "Sorry, a complaint about the queue? Lovely. Noted.",
+        "brother": "Sorry, that gentleman has a brother. Same manners.",
+        "after-you": "He just said \"after you\"! Sorry, I need to sit down."
+      }
+    },
+    "world-20-level-09": {
+      "title": "Rush Hour",
+      "description": "Sorry about the hour. It is in such a rush.",
+      "signs": {
+        "sign-toll": "Beat the traffic",
+        "sign-walk": "Walk, don't run",
+        "sign-side": "Quiet side street",
+        "sign-moving": "Nearly moving",
+        "sign-free": "Bus-free zone"
+      },
+      "shifts": {
+        "kiosk-paid": "Thank you. Sorry, the rush is extra. So is the hour.",
+        "kiosk-short": "So sorry! It is far too busy in there. And out here.",
+        "kiosk-again": "Sorry, you again! The rush has kept your place.",
+        "hurry": "Sorry! In a hurry? Lovely. The back has plenty of time.",
+        "early": "Sorry about the traffic. It is early for being late.",
+        "turn": "Sorry! That was a lovely turn. Just not a long one.",
+        "blush": "Sorry, the bus is not angry. It just blushes a lot.",
+        "tuesday": "Sorry, it is rush hour. It has been since Tuesday.",
+        "stroll": "You made it! Sorry, the rush just ended."
+      }
+    },
+    "world-20-level-10": {
+      "title": "Last Orders",
+      "description": "The shop is closing. Everyone is far too polite to leave.",
+      "signs": {
+        "sign-last": "Last orders!",
+        "sign-bow": "Push, pull or bow",
+        "sign-dry": "Dry since Monday",
+        "sign-famous": "Famous people only",
+        "sign-kettle": "The kettle is on"
+      },
+      "shifts": {
+        "hello": "Sorry, we are closing. We have been closing since noon.",
+        "back": "Sorry! One last flight. The umbrella will miss you.",
+        "goodbye": "Sorry about the rain. It came to say goodbye.",
+        "own-queue": "You have your own queue! Sorry, there is rain in my eye.",
+        "grow-up": "Look at them, all in a row. Sorry, I need a tissue.",
+        "once-more": "Sorry! They are fine. They would like to go again.",
+        "not-sorry": "After you, Pip. And for once, I am not sorry at all."
+      }
     }
   }
 }
