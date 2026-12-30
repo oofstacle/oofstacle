@@ -258,5 +258,41 @@
   },
   "w18-clear": {
     "roast-w18-clear-01": "Peace at last. Now leave quietly."
+  },
+  "w19-open": {
+    "roast-w19-open-01": "Easy sums. So you'll need help."
+  },
+  "w19-right": {
+    "roast-w19-right-01": "Correct. Even you get lucky."
+  },
+  "w19-below": {
+    "roast-w19-below-01": "Below zero. Like your score."
+  },
+  "w19-pen": {
+    "roast-w19-pen-01": "Red pen. Your oldest friend."
+  },
+  "w19-death": {
+    "roast-w19-death-01": "You can't even count your deaths."
+  },
+  "w19-clear": {
+    "roast-w19-clear-01": "You passed. The maths is wrong."
+  },
+  "w20-open": {
+    "roast-w20-open-01": "A queue. Finally you're last on purpose."
+  },
+  "w20-back": {
+    "roast-w20-back-01": "Back of the line. Your usual spot."
+  },
+  "w20-tea": {
+    "roast-w20-tea-01": "Even the traps need a break from you."
+  },
+  "w20-bus": {
+    "roast-w20-bus-01": "The bus was on time. Unlike your jump."
+  },
+  "w20-death": {
+    "roast-w20-death-01": "Sorry. No, really. Sorry for you."
+  },
+  "w20-clear": {
+    "roast-w20-clear-01": "Done. The queue clapped when you left."
   }
 }

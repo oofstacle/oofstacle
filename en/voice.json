@@ -266,5 +266,41 @@
   },
   "w18-clear": {
     "w18-clear-01": "Done! And nobody woke up. Mostly."
+  },
+  "w19-open": {
+    "w19-open-01": "Maths! I can count to ten. Mostly."
+  },
+  "w19-right": {
+    "w19-right-01": "I got one right! Write that down!"
+  },
+  "w19-below": {
+    "w19-below-01": "I'm negative. And upside down!"
+  },
+  "w19-pen": {
+    "w19-pen-01": "Wrong? I showed my working!"
+  },
+  "w19-death": {
+    "w19-death-01": "Carry the one. Carry me too."
+  },
+  "w19-clear": {
+    "w19-clear-01": "Top marks! Well, marks."
+  },
+  "w20-open": {
+    "w20-open-01": "A queue! I love waiting. No I don't."
+  },
+  "w20-back": {
+    "w20-back-01": "Sorry! Sorry. I said sorry!"
+  },
+  "w20-tea": {
+    "w20-tea-01": "Tea break? I don't even have a cup!"
+  },
+  "w20-bus": {
+    "w20-bus-01": "It was on time. I was not."
+  },
+  "w20-death": {
+    "w20-death-01": "After you, I said. Not after me!"
+  },
+  "w20-clear": {
+    "w20-clear-01": "I waited my turn. All of them!"
   }
 }
