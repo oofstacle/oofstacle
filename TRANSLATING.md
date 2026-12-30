@@ -46,7 +46,7 @@ groups it uses: most levels have no `questions`, `answers` or `facts`.
 | `levels.<id>.title` | Level cards (two short lines), the in-game title pill at the top, the intro card when a level starts, the pause screen and "Next up: …" in the main menu. Titles are puns; translate the joke, not the words. | 40 |
 | `levels.<id>.description` | The intro card at the start of a level (about five short lines) and the info line on the level select screen. It hints at the level's trick without spoiling it. | 200 |
 | `levels.<id>.signs.<id>` | A small wooden sign standing in the level, about 70 points wide: two very short lines. In some levels it is a pencil note written straight on the page, on one line. Arrows such as → and ↑ point at real things in the level; keep them. The game breaks the line at a space wherever the first line fills up, so join words that must stay on one line with a no-break space (U+00A0, written `\u00a0` in the file): an arrow and its word (`"→\u00a0walk ↑\u00a0jump"`), or two words that read wrong apart (`"لا\u00a0بأس"`: "لا" alone at the end of a line reads "no"). It counts as one character. | 18 |
-| `levels.<id>.shifts.<id>` | A banner across the top of the screen when an OOF SHIFT happens (the level suddenly changes). Keep "OOF SHIFT!" as it is at the start. A long banner is made smaller, then split onto two lines at a space, preferably after punctuation ("OOF SHIFT!", a colon, a full stop); a no-break space (U+00A0) keeps two words together. Shorter reads bigger. | 60 |
+| `levels.<id>.shifts.<id>` | A banner across the top of the screen when an OOF SHIFT happens (the level suddenly changes). Keep "OOF SHIFT!" as it is at the start. A long banner is made smaller, then split onto two lines at a space, preferably after punctuation ("OOF SHIFT!", a colon, a full stop); a no-break space (U+00A0) keeps two words together. Shorter reads bigger. In world 20 these lines are also spoken by the host, so write them the way he would say them. | 60 |
 | `levels.<id>.questions.<id>` | Quiz levels only. A question card at the top of the screen while Pip stands near a quiz host. The player answers by running through one of two or three doorways, so the question has to make sense on its own, in one or two lines. | 90 |
 | `levels.<id>.answers.<id>` | Quiz levels only. A short label on a plate above a doorway: one answer to the question. These are short labels where clarity beats a joke: the player must be able to tell the answers apart at a glance while running. Keep numbers and units exact. | 16 |
 | `levels.<id>.facts.<id>` | Quiz levels only. One line shown in the question card for a few seconds after a correct answer: the real fact behind the question. | 60 |
@@ -211,7 +211,7 @@ usual lines play, or nothing does. Only use ids that `en/` already has.
 | `w19-death` | Dying of anything else in world 19. "Carry the one" is the step in a written sum: use the words of your school maths. |
 | `w20-back` | Pip pushed in. A whistle goes and he is carried to the back of the line. |
 | `w20-tea` | The tea bell rings and all the traps stop for a break. |
-| `w20-bus` | A bus or a trolley got Pip. |
+| `w20-bus` | A bus got Pip. |
 | `w20-death` | Dying of anything else in world 20. "After you" is the name of the world in `levels.json`: use the same words. |
 
 ## ui.json
